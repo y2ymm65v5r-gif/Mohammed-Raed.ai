@@ -1,0 +1,3361 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>رائد للصناعات الإلكترونية | بيع وصيانة العاكسات والشاحنات ورافعات القدرة وأجهزة UPS</title>
+  <meta name="description" content="رائد للصناعات الإلكترونية — تأسست عام 1995 بإدارة رائد عبد الأمير الخاقاني. متخصصة في العاكسات والشاحنات ورافعات القدرة وأجهزة UPS للبيع والصيانة. النجف، شارع المدينة، عمود 16، داخل الفرع. هاتف: 07801276019" />
+  <meta name="keywords" content="رائد للصناعات الإلكترونية, عاكسات, شاحنات, رافعات قدرة, UPS, صيانة إلكترونية, النجف, 07801276019" />
+  <meta name="author" content="رائد للصناعات الإلكترونية" />
+  <meta name="theme-color" content="#0B63F6" id="themeColorMeta" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="ar_IQ" />
+  <meta property="og:title" content="رائد للصناعات الإلكترونية | حلول طاقة وبيع وصيانة" />
+  <meta property="og:description" content="عاكسات، شاحنات، رافعات قدرة، أجهزة UPS — بيع وصيانة متخصصة منذ 1995. النجف، شارع المدينة، عمود 16." />
+  <meta property="og:image" content="inverters-ups.jpg" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "رائد للصناعات الإلكترونية",
+    "description": "بيع وصيانة العاكسات والشاحنات ورافعات القدرة وأجهزة UPS.",
+    "foundingDate": "1995",
+    "founder": { "@type": "Person", "name": "رائد عبد الأمير الخاقاني" },
+    "telephone": "+9647801276019",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "شارع المدينة، عمود 16، داخل الفرع",
+      "addressLocality": "النجف",
+      "addressCountry": "IQ"
+    },
+    "areaServed": "العراق",
+    "makesOffer": [
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "بيع وصيانة العاكسات" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "بيع وصيانة الشاحنات" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "بيع وصيانة رافعات القدرة" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "بيع وصيانة أجهزة UPS" } }
+    ]
+  }
+  </script>
+
+  <style>
+    :root{
+      --blue:#0B63F6;
+      --cyan:#16C7F5;
+      --blue-ink:#0B63F6;
+      --navy:#0B1B33;
+      --gold:#D9A441;
+      --green:#12A150;
+      --red:#E5484D;
+      --bg:#F5F9FF;
+      --surface:#FFFFFF;
+      --surface-2:#F0F6FF;
+      --surface-3:#E8F2FF;
+      --text:#0B1B33;
+      --muted:#5A6B85;
+      --line:#DCE8FA;
+      --line-strong:#C5DBFA;
+      --header-bg:rgba(255,255,255,.86);
+      --section-alt:linear-gradient(180deg, rgba(11,99,246,0), rgba(11,99,246,.045));
+      --grid-line:rgba(11,99,246,.045);
+      --shadow:0 18px 50px rgba(11,99,246,.10);
+      --shadow-lg:0 30px 80px rgba(11,99,246,.16);
+      --kicker-bg:#EAF2FF;
+      --kicker-color:#0B63F6;
+      --input-bg:#F8FBFF;
+      --input-border:#DCE8FA;
+      --glass:rgba(255,255,255,.72);
+    }
+
+    [data-theme="dark"]{
+      --bg:#060F1E;
+      --surface:#0B1B33;
+      --surface-2:#0F2544;
+      --surface-3:#12305C;
+      --text:#EAF3FF;
+      --muted:#9FB3D1;
+      --line:rgba(255,255,255,.10);
+      --line-strong:rgba(255,255,255,.18);
+      --header-bg:rgba(6,15,30,.82);
+      --section-alt:linear-gradient(180deg, rgba(22,199,245,0), rgba(22,199,245,.06));
+      --grid-line:rgba(255,255,255,.035);
+      --shadow:0 18px 50px rgba(0,0,0,.35);
+      --shadow-lg:0 30px 80px rgba(0,0,0,.5);
+      --kicker-bg:rgba(11,99,246,.18);
+      --kicker-color:#7FC4FF;
+      --blue-ink:#7FC4FF;
+      --input-bg:#08162B;
+      --input-border:rgba(255,255,255,.12);
+      --glass:rgba(11,27,51,.72);
+    }
+
+    *{ box-sizing:border-box; }
+    html{ scroll-behavior:smooth; }
+    body{
+      margin:0;
+      font-family:'Cairo', Tahoma, Arial, sans-serif;
+      background:var(--bg);
+      color:var(--text);
+      line-height:1.75;
+      overflow-x:hidden;
+      transition:background .3s ease, color .3s ease;
+    }
+
+    a{ color:inherit; text-decoration:none; }
+    img, svg{ max-width:100%; display:block; }
+    button, input, select, textarea{ font-family:inherit; }
+    [hidden]{ display:none !important; }
+    .ltr{ direction:ltr; unicode-bidi:isolate; display:inline-block; }
+
+    .container{ width:min(1200px, 92%); margin-inline:auto; }
+    section[id]{ scroll-margin-top:96px; }
+
+    .icon{
+      width:1.25em; height:1.25em; flex:none;
+      stroke:currentColor; fill:none;
+      stroke-width:2; stroke-linecap:round; stroke-linejoin:round;
+    }
+
+    /* ===== Preloader ===== */
+    .preloader{
+      position:fixed; inset:0; z-index:2000;
+      background:var(--bg);
+      display:grid; place-items:center;
+      transition:opacity .5s ease, visibility .5s ease;
+    }
+    .preloader.hidden{ opacity:0; visibility:hidden; pointer-events:none; }
+    .preloader-inner{ text-align:center; }
+    .preloader-logo{ width:78px; height:78px; margin:0 auto 8px; }
+    .preloader-inner strong{ display:block; font-weight:800; font-size:1rem; }
+    .preloader-inner span{ display:block; font-size:.78rem; color:var(--muted); }
+    .loader-bar{ width:170px; height:4px; border-radius:99px; background:var(--line); overflow:hidden; margin:16px auto 0; }
+    .loader-bar i{ display:block; width:42%; height:100%; border-radius:99px; background:linear-gradient(90deg,var(--blue),var(--cyan)); animation:loadMove 1.1s infinite ease-in-out; }
+    @keyframes loadMove{ 0%{transform:translateX(120%)} 100%{transform:translateX(-260%)} }
+
+    /* ===== Scroll progress ===== */
+    .scroll-progress{
+      position:fixed; top:0; right:0; height:3px; width:0;
+      background:linear-gradient(90deg,var(--blue),var(--cyan));
+      z-index:500; border-radius:0 0 0 4px;
+      transition:width .08s linear;
+    }
+
+    /* ===== Topbar ===== */
+    .topbar{
+      background:#07162C; color:#CFE2FF;
+      font-size:.78rem; padding:7px 0;
+      position:relative; z-index:130;
+    }
+    .topbar-inner{ display:flex; justify-content:center; align-items:center; gap:10px; flex-wrap:wrap; }
+    .topbar .sep{ opacity:.45; }
+    .topbar a{ color:#fff; font-weight:700; }
+    .topbar a:hover{ color:#7FE3FF; }
+
+    /* ===== Header ===== */
+    .site-header{
+      position:sticky; top:0; z-index:120;
+      background:var(--header-bg);
+      backdrop-filter:blur(16px);
+      border-bottom:1px solid var(--line);
+      transition:box-shadow .25s ease, background .25s ease;
+    }
+    .site-header.scrolled{ box-shadow:0 12px 34px rgba(11,27,51,.10); }
+    .header-inner{
+      position:relative;
+      display:flex; align-items:center; justify-content:space-between;
+      gap:16px; padding:11px 0; min-height:72px;
+    }
+    .brand{ display:flex; align-items:center; gap:11px; min-width:0; }
+    .logo-badge{
+      width:52px; height:52px; flex:none;
+      border-radius:16px; background:#fff;
+      border:1px solid var(--line);
+      display:grid; place-items:center;
+      box-shadow:0 8px 22px rgba(11,99,246,.12);
+    }
+    .logo-badge svg{ width:42px; height:42px; }
+    .brand-text strong{
+      display:block; font-size:1.02rem; font-weight:900; line-height:1.25; white-space:nowrap;
+    }
+    .brand-text span{ display:block; font-size:.72rem; color:var(--muted); font-weight:500; }
+
+    .nav{ display:flex; align-items:center; gap:15px; }
+    .nav a{
+      font-size:.86rem; font-weight:700; color:var(--text);
+      position:relative; transition:color .2s ease; white-space:nowrap;
+    }
+    .nav a:hover, .nav a.active{ color:var(--blue-ink); }
+    .nav a::after{
+      content:""; position:absolute; right:0; bottom:-7px;
+      width:0; height:2px; border-radius:2px;
+      background:linear-gradient(90deg,var(--blue),var(--cyan));
+      transition:width .25s ease;
+    }
+    .nav a:hover::after, .nav a.active::after{ width:100%; }
+
+    .header-actions{ display:flex; align-items:center; gap:9px; flex:none; }
+    .icon-btn, .menu-btn{
+      width:43px; height:43px; flex:none;
+      border:1px solid var(--line); border-radius:14px;
+      background:var(--surface); color:var(--text);
+      display:inline-flex; align-items:center; justify-content:center;
+      cursor:pointer; transition:.2s ease;
+    }
+    .icon-btn:hover, .menu-btn:hover{ border-color:var(--blue); color:var(--blue-ink); transform:translateY(-2px); }
+    .icon-btn .icon{ width:19px; height:19px; }
+    .icon-sun{ display:none; }
+    [data-theme="dark"] .icon-sun{ display:block; }
+    [data-theme="dark"] .icon-moon{ display:none; }
+    .menu-btn{ display:none; font-size:1.3rem; }
+
+    /* ===== Buttons ===== */
+    .btn{
+      display:inline-flex; align-items:center; justify-content:center; gap:8px;
+      padding:12px 19px; border-radius:14px;
+      font-weight:800; font-size:.92rem; line-height:1.2;
+      border:1px solid transparent; cursor:pointer;
+      transition:.22s ease; white-space:nowrap;
+    }
+    .btn .icon{ width:18px; height:18px; }
+    .btn-primary{
+      color:#fff; background:linear-gradient(135deg,var(--blue),var(--cyan));
+      box-shadow:0 12px 28px rgba(11,99,246,.25);
+    }
+    .btn-primary:hover{ transform:translateY(-2px); box-shadow:0 16px 34px rgba(11,99,246,.34); }
+    .btn-outline{
+      background:var(--surface); color:var(--text); border-color:var(--line);
+    }
+    .btn-outline:hover{ border-color:var(--blue); color:var(--blue-ink); transform:translateY(-2px); }
+    .btn-whatsapp{
+      background:#EAFBF2; color:#128C4A; border-color:#C9F0DA;
+    }
+    [data-theme="dark"] .btn-whatsapp{
+      background:rgba(18,140,74,.18); color:#6BE0A5; border-color:rgba(18,140,74,.35);
+    }
+    .btn-whatsapp:hover{ transform:translateY(-2px); background:#DDF7E8; }
+    [data-theme="dark"] .btn-whatsapp:hover{ background:rgba(18,140,74,.28); }
+    .btn-danger{ background:#FFF1F1; color:var(--red); border-color:#F8D4D4; }
+    [data-theme="dark"] .btn-danger{ background:rgba(229,72,77,.15); border-color:rgba(229,72,77,.35); color:#FF9A9D; }
+    .btn-danger:hover{ background:#FFE4E4; }
+    .btn-sm{ padding:8px 13px; font-size:.8rem; border-radius:11px; }
+    .btn-block{ width:100%; }
+
+    /* ===== Hero ===== */
+    .hero{
+      position:relative; overflow:hidden; isolation:isolate;
+      padding:64px 0 46px;
+    }
+    .hero::before{
+      content:""; position:absolute; inset:0; z-index:-3;
+      background:
+        radial-gradient(circle at 14% 18%, rgba(22,199,245,.18), transparent 32%),
+        radial-gradient(circle at 86% 10%, rgba(11,99,246,.15), transparent 36%),
+        linear-gradient(180deg, var(--surface) 0%, var(--bg) 92%);
+    }
+    .hero::after{
+      content:""; position:absolute; inset:0; z-index:-2;
+      background-image:
+        linear-gradient(var(--grid-line) 1px, transparent 1px),
+        linear-gradient(90deg, var(--grid-line) 1px, transparent 1px);
+      background-size:44px 44px;
+      mask-image:linear-gradient(to bottom, rgba(0,0,0,.78), transparent 82%);
+      -webkit-mask-image:linear-gradient(to bottom, rgba(0,0,0,.78), transparent 82%);
+    }
+    #energyCanvas{
+      position:absolute; inset:0; width:100%; height:100%;
+      z-index:-1; pointer-events:none; opacity:.9;
+    }
+    .hero-grid{
+      display:grid; grid-template-columns:1.06fr .94fr;
+      gap:42px; align-items:center; position:relative; z-index:1;
+    }
+    .badge{
+      display:inline-flex; align-items:center; gap:8px;
+      background:var(--surface); border:1px solid var(--line);
+      color:var(--blue-ink); border-radius:999px;
+      padding:7px 14px; font-size:.82rem; font-weight:800;
+      box-shadow:0 8px 22px rgba(11,99,246,.07);
+    }
+    .badge i{ width:9px; height:9px; border-radius:50%; background:var(--gold); display:inline-block; }
+    .hero h1{
+      font-size:clamp(2rem, 4.8vw, 3.4rem);
+      line-height:1.28; margin:17px 0 14px;
+      font-weight:900; letter-spacing:-.5px;
+    }
+    .hero h1 span{
+      background:linear-gradient(135deg,var(--blue),var(--cyan));
+      -webkit-background-clip:text; background-clip:text;
+      -webkit-text-fill-color:transparent; color:var(--blue);
+    }
+    .hero p{ margin:0; max-width:620px; color:var(--muted); font-size:1.02rem; }
+    .hero-actions{ display:flex; flex-wrap:wrap; gap:11px; margin-top:25px; }
+    .trust-row{ display:flex; flex-wrap:wrap; gap:9px; margin-top:22px; }
+    .trust-row span{
+      display:inline-flex; align-items:center; gap:6px;
+      font-size:.8rem; font-weight:700; color:var(--muted);
+      background:var(--surface); border:1px solid var(--line);
+      padding:6px 11px; border-radius:999px;
+    }
+    .trust-row .icon{ width:15px; height:15px; color:var(--green); }
+
+    .stats{ display:grid; grid-template-columns:repeat(4,1fr); gap:12px; margin-top:30px; }
+    .stat{
+      background:var(--surface); border:1px solid var(--line);
+      border-radius:18px; padding:14px 10px; text-align:center;
+      box-shadow:0 10px 28px rgba(11,99,246,.05);
+    }
+    .stat strong{ display:block; font-size:1.25rem; font-weight:900; color:var(--blue-ink); line-height:1.2; }
+    .stat span{ display:block; font-size:.73rem; color:var(--muted); font-weight:700; margin-top:4px; }
+
+    .hero-visual{ position:relative; }
+    .hero-visual::before{
+      content:""; position:absolute; inset:8% 4%;
+      background:radial-gradient(circle, rgba(22,199,245,.28), transparent 68%);
+      filter:blur(30px); z-index:-1; border-radius:50%;
+    }
+    .visual-card{
+      position:relative;
+      background:linear-gradient(145deg,var(--surface),var(--surface-3));
+      border:1px solid var(--line);
+      border-radius:32px; padding:13px;
+      box-shadow:var(--shadow-lg);
+      transform-style:preserve-3d;
+      will-change:transform;
+      transition:transform .35s ease;
+    }
+    .visual-photo{
+      width:100%; height:400px; object-fit:cover;
+      border-radius:24px; background:var(--surface-3);
+    }
+    .floating{
+      position:absolute; z-index:3;
+      background:var(--glass); border:1px solid var(--line);
+      border-radius:16px; padding:9px 13px;
+      font-size:.78rem; font-weight:800;
+      box-shadow:0 12px 30px rgba(11,27,51,.14);
+      display:flex; align-items:center; gap:8px;
+      backdrop-filter:blur(10px);
+    }
+    .floating-dot{
+      width:9px; height:9px; border-radius:50%; background:var(--cyan);
+      box-shadow:0 0 0 5px rgba(22,199,245,.16);
+    }
+    .floating.one{ top:22px; right:20px; }
+    .floating.two{ bottom:22px; left:20px; }
+
+    /* ===== Marquee ===== */
+    .marquee{
+      overflow:hidden; background:var(--surface);
+      border-top:1px solid var(--line); border-bottom:1px solid var(--line);
+      padding:13px 0; direction:ltr;
+    }
+    .marquee-track{
+      display:flex; gap:34px; width:max-content;
+      animation:marqueeMove 34s linear infinite;
+    }
+    .marquee:hover .marquee-track{ animation-play-state:paused; }
+    .marquee-item{
+      direction:rtl; display:inline-flex; align-items:center; gap:10px;
+      color:var(--muted); font-weight:800; font-size:.86rem; white-space:nowrap;
+    }
+    .marquee-item i{ width:7px; height:7px; border-radius:50%; background:var(--cyan); display:inline-block; }
+    @keyframes marqueeMove{ from{transform:translateX(0)} to{transform:translateX(-50%)} }
+
+    /* ===== Sections ===== */
+    .section{ padding:72px 0; }
+    .section.alt{ background:var(--section-alt); }
+    .section-head{ max-width:780px; margin-bottom:30px; }
+    .kicker{
+      display:inline-block; color:var(--kicker-color); background:var(--kicker-bg);
+      border-radius:999px; padding:5px 13px; font-size:.8rem; font-weight:900; margin-bottom:10px;
+    }
+    h2{
+      font-size:clamp(1.6rem, 3vw, 2.35rem);
+      line-height:1.35; margin:0 0 10px; font-weight:900;
+    }
+    .section-head p{ margin:0; color:var(--muted); font-size:.98rem; }
+
+    .card{
+      background:var(--surface); border:1px solid var(--line);
+      border-radius:24px; padding:26px; box-shadow:var(--shadow);
+    }
+
+    /* ===== About ===== */
+    .about-grid{ display:grid; grid-template-columns:1.12fr .88fr; gap:24px; align-items:start; }
+    .about-card p{ margin:0 0 13px; color:var(--text); opacity:.9; }
+    .about-card p:last-child{ margin-bottom:0; }
+    .about-quote{
+      margin-top:18px; padding:14px 16px;
+      border-radius:16px; background:var(--surface-2);
+      border:1px solid var(--line);
+      display:flex; align-items:center; gap:12px;
+    }
+    .about-quote .avatar{
+      width:44px; height:44px; border-radius:50%; flex:none;
+      background:linear-gradient(135deg,var(--blue),var(--cyan));
+      display:grid; place-items:center; color:#fff; font-weight:900;
+    }
+    .about-quote strong{ display:block; font-size:.92rem; }
+    .about-quote span{ font-size:.78rem; color:var(--muted); }
+    .info-list{ list-style:none; margin:0; padding:0; display:grid; gap:11px; }
+    .info-list li{
+      display:flex; align-items:flex-start; gap:11px;
+      background:var(--surface-2); border:1px solid var(--line);
+      border-radius:15px; padding:12px 13px;
+      font-size:.9rem; font-weight:700;
+    }
+    .info-list .ico{
+      width:34px; height:34px; border-radius:10px; flex:none;
+      background:linear-gradient(135deg,var(--blue),var(--cyan));
+      color:#fff; display:grid; place-items:center;
+    }
+    .info-list .ico .icon{ width:17px; height:17px; }
+
+    .timeline{ display:grid; grid-template-columns:repeat(4,1fr); gap:14px; margin-top:24px; }
+    .timeline-item{
+      background:var(--surface); border:1px solid var(--line);
+      border-radius:20px; padding:18px; position:relative;
+      box-shadow:0 10px 28px rgba(11,99,246,.05);
+    }
+    .timeline-item::before{
+      content:""; position:absolute; top:0; right:18px; left:18px; height:3px;
+      border-radius:0 0 6px 6px; background:linear-gradient(90deg,var(--blue),var(--cyan));
+    }
+    .timeline-num{
+      width:34px; height:34px; border-radius:10px;
+      background:var(--kicker-bg); color:var(--kicker-color);
+      display:grid; place-items:center; font-weight:900; font-size:.85rem; margin-bottom:10px;
+    }
+    .timeline-item h3{ margin:0 0 5px; font-size:.98rem; font-weight:900; }
+    .timeline-item p{ margin:0; font-size:.83rem; color:var(--muted); }
+
+    .values-grid{ display:grid; grid-template-columns:repeat(4,1fr); gap:16px; margin-top:24px; }
+    .value-card{
+      background:var(--surface); border:1px solid var(--line);
+      border-radius:20px; padding:20px;
+      box-shadow:0 10px 28px rgba(11,99,246,.05);
+    }
+    .value-icon{
+      width:46px; height:46px; border-radius:14px;
+      background:linear-gradient(135deg,var(--blue),var(--cyan));
+      color:#fff; display:grid; place-items:center; margin-bottom:12px;
+      box-shadow:0 10px 22px rgba(11,99,246,.2);
+    }
+    .value-card h3{ margin:0 0 6px; font-size:1rem; font-weight:900; }
+    .value-card p{ margin:0; font-size:.85rem; color:var(--muted); }
+
+    /* ===== Services ===== */
+    .services-grid{ display:grid; grid-template-columns:repeat(4,1fr); gap:17px; }
+    .service-card{
+      background:var(--surface); border:1px solid var(--line);
+      border-radius:24px; padding:22px 20px;
+      box-shadow:0 12px 34px rgba(11,99,246,.06);
+      transition:.25s ease; position:relative; overflow:hidden;
+      display:flex; flex-direction:column;
+    }
+    .service-card::after{
+      content:""; position:absolute; left:-34px; top:-34px;
+      width:100px; height:100px; border-radius:50%;
+      background:rgba(22,199,245,.08);
+    }
+    .service-card:hover{
+      transform:translateY(-6px); border-color:var(--line-strong);
+      box-shadow:0 24px 54px rgba(11,99,246,.13);
+    }
+    .service-icon{
+      width:52px; height:52px; border-radius:16px;
+      background:linear-gradient(135deg,var(--blue),var(--cyan));
+      color:#fff; display:grid; place-items:center;
+      box-shadow:0 10px 22px rgba(11,99,246,.22);
+      margin-bottom:14px; position:relative; z-index:1;
+    }
+    .service-icon .icon{ width:24px; height:24px; }
+    .service-card h3{ margin:0 0 7px; font-size:1.08rem; font-weight:900; position:relative; z-index:1; }
+    .service-card p{ margin:0 0 12px; font-size:.88rem; color:var(--muted); position:relative; z-index:1; }
+    .feature-list{ list-style:none; margin:0 0 16px; padding:0; display:grid; gap:7px; position:relative; z-index:1; }
+    .feature-list li{ display:flex; align-items:flex-start; gap:7px; font-size:.82rem; font-weight:700; color:var(--text); opacity:.9; }
+    .feature-list .icon{ width:15px; height:15px; color:var(--green); margin-top:3px; }
+    .service-card .btn{ margin-top:auto; position:relative; z-index:1; }
+
+    /* ===== Products ===== */
+    .filter-bar{ display:flex; flex-wrap:wrap; gap:9px; margin-bottom:22px; }
+    .filter-btn{
+      border:1px solid var(--line); background:var(--surface);
+      color:var(--text); border-radius:999px;
+      padding:8px 15px; font-size:.83rem; font-weight:800;
+      cursor:pointer; transition:.2s ease;
+    }
+    .filter-btn:hover{ border-color:var(--blue); color:var(--blue-ink); }
+    .filter-btn.active{
+      background:linear-gradient(135deg,var(--blue),var(--cyan));
+      color:#fff; border-color:transparent;
+      box-shadow:0 10px 22px rgba(11,99,246,.22);
+    }
+    .products-grid{ display:grid; grid-template-columns:repeat(2,1fr); gap:22px; }
+    .product-card{
+      background:var(--surface); border:1px solid var(--line);
+      border-radius:26px; overflow:hidden;
+      box-shadow:var(--shadow);
+      display:flex; flex-direction:column;
+      transition:.25s ease;
+    }
+    .product-card:hover{ transform:translateY(-5px); box-shadow:var(--shadow-lg); }
+    .product-card.hide{ display:none; }
+    .product-media{ position:relative; overflow:hidden; background:var(--surface-3); aspect-ratio:16 / 10; }
+    .product-media img{ width:100%; height:100%; object-fit:cover; transition:transform .45s ease; }
+    .product-card:hover .product-media img{ transform:scale(1.05); }
+    .product-badge{
+      position:absolute; top:13px; right:13px; z-index:2;
+      background:linear-gradient(135deg,var(--blue),var(--cyan));
+      color:#fff; font-size:.75rem; font-weight:900;
+      padding:6px 12px; border-radius:999px;
+      box-shadow:0 8px 18px rgba(11,99,246,.28);
+    }
+    .product-body{ padding:20px 22px 22px; display:flex; flex-direction:column; gap:9px; flex:1; }
+    .product-body h3{ margin:0; font-size:1.15rem; font-weight:900; }
+    .product-body p{ margin:0; color:var(--muted); font-size:.88rem; }
+    .spec-pills{ display:flex; flex-wrap:wrap; gap:7px; margin-top:3px; }
+    .spec-pill{
+      background:var(--surface-2); border:1px solid var(--line);
+      color:var(--text); border-radius:999px;
+      padding:4px 10px; font-size:.75rem; font-weight:800;
+    }
+    .product-actions{ display:flex; flex-wrap:wrap; gap:9px; margin-top:auto; padding-top:10px; }
+
+    /* ===== Calculator ===== */
+    .calc-layout{ display:grid; grid-template-columns:1.05fr .95fr; gap:24px; align-items:start; }
+    .calc-card{ background:var(--surface); border:1px solid var(--line); border-radius:24px; padding:24px; box-shadow:var(--shadow); }
+    .calc-section-title{ font-size:.92rem; font-weight:900; margin:0 0 10px; display:flex; align-items:center; gap:7px; }
+    .appliance-list{ display:grid; grid-template-columns:1fr 1fr; gap:9px; margin-bottom:16px; }
+    .appliance-row{
+      display:flex; align-items:center; justify-content:space-between; gap:10px;
+      background:var(--surface-2); border:1px solid var(--line);
+      border-radius:14px; padding:9px 11px;
+    }
+    .appliance-info{ display:flex; align-items:center; gap:8px; min-width:0; }
+    .appliance-emoji{ font-size:1.15rem; flex:none; }
+    .appliance-info strong{ display:block; font-size:.8rem; font-weight:800; line-height:1.2; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+    .appliance-info small{ display:block; font-size:.7rem; color:var(--muted); }
+    .qty-control{ display:flex; align-items:center; gap:5px; flex:none; }
+    .qty-control button{
+      width:26px; height:26px; border-radius:8px;
+      border:1px solid var(--line); background:var(--surface);
+      color:var(--text); font-weight:900; cursor:pointer; line-height:1;
+      display:grid; place-items:center; transition:.15s ease;
+    }
+    .qty-control button:hover{ border-color:var(--blue); color:var(--blue-ink); }
+    .qty-val{ min-width:18px; text-align:center; font-weight:900; font-size:.82rem; }
+
+    .calc-controls{ display:grid; grid-template-columns:1fr 1fr; gap:14px; margin-bottom:16px; }
+    .field{ display:flex; flex-direction:column; gap:6px; }
+    .field.full{ grid-column:1 / -1; }
+    .field label{ font-size:.84rem; font-weight:800; color:var(--text); display:flex; align-items:center; gap:5px; }
+    .field label .req{ color:var(--red); }
+    .field input, .field select, .field textarea{
+      width:100%; font-size:.9rem; color:var(--text);
+      background:var(--input-bg); border:1.5px solid var(--input-border);
+      border-radius:13px; padding:10px 12px; outline:none;
+      transition:.2s ease;
+    }
+    .field textarea{ min-height:96px; resize:vertical; }
+    .field input:focus, .field select:focus, .field textarea:focus{
+      border-color:var(--blue); background:var(--surface);
+      box-shadow:0 0 0 4px rgba(11,99,246,.10);
+    }
+    .field .hint{ font-size:.73rem; color:var(--muted); }
+    input[type="range"]{ accent-color:var(--blue); width:100%; }
+
+    .calc-results{
+      background:var(--surface); border:1px solid var(--line);
+      border-radius:24px; padding:22px; box-shadow:var(--shadow);
+      position:sticky; top:96px;
+    }
+    .result-cards{ display:grid; grid-template-columns:repeat(3,1fr); gap:9px; margin-bottom:16px; }
+    .result-card{
+      background:var(--surface-2); border:1px solid var(--line);
+      border-radius:15px; padding:12px 10px; text-align:center;
+    }
+    .result-card span{ display:block; font-size:.7rem; color:var(--muted); font-weight:700; margin-bottom:3px; }
+    .result-card strong{ display:block; font-size:1.02rem; font-weight:900; color:var(--blue-ink); line-height:1.2; }
+    .result-card small{ display:block; font-size:.64rem; color:var(--muted); margin-top:3px; }
+
+    .gauge-row{ display:flex; align-items:center; gap:16px; margin-bottom:14px; }
+    .gauge{
+      --p:0;
+      width:118px; height:118px; flex:none; border-radius:50%;
+      background:conic-gradient(var(--cyan) calc(var(--p) * 1%), var(--line) 0);
+      display:grid; place-items:center; position:relative;
+    }
+    .gauge::before{
+      content:""; position:absolute; inset:11px; border-radius:50%; background:var(--surface);
+    }
+    .gauge-inner{ position:relative; text-align:center; line-height:1.15; }
+    .gauge-inner strong{ display:block; font-size:1.15rem; font-weight:900; color:var(--blue-ink); }
+    .gauge-inner span{ display:block; font-size:.64rem; color:var(--muted); font-weight:700; }
+
+    .recommendation{
+      flex:1; background:var(--surface-2); border:1px solid var(--line);
+      border-radius:16px; padding:13px 14px; min-height:100px;
+    }
+    .recommendation strong{ display:block; font-size:.9rem; font-weight:900; margin-bottom:4px; color:var(--text); }
+    .recommendation p{ margin:0; font-size:.8rem; color:var(--muted); }
+    .calc-note{ margin:12px 0 0; font-size:.74rem; color:var(--muted); }
+    .calc-actions{ display:flex; flex-wrap:wrap; gap:9px; margin-top:14px; }
+
+    /* ===== Repair Wizard ===== */
+    .repair-layout{ display:grid; grid-template-columns:1.08fr .92fr; gap:24px; align-items:start; }
+    .wizard-card{ background:var(--surface); border:1px solid var(--line); border-radius:24px; padding:24px; box-shadow:var(--shadow); }
+    .stepper{ display:flex; justify-content:space-between; position:relative; margin-bottom:22px; }
+    .stepper::before{
+      content:""; position:absolute; top:18px; right:12%; left:12%; height:2px;
+      background:var(--line); z-index:0;
+    }
+    .step{ flex:1; text-align:center; position:relative; z-index:1; }
+    .step-circle{
+      width:36px; height:36px; border-radius:50%;
+      background:var(--surface); border:2px solid var(--line);
+      color:var(--muted); display:grid; place-items:center;
+      font-weight:900; font-size:.85rem; margin:0 auto 5px;
+      transition:.25s ease;
+    }
+    .step-label{ font-size:.75rem; font-weight:800; color:var(--muted); }
+    .step.active .step-circle{
+      background:linear-gradient(135deg,var(--blue),var(--cyan));
+      border-color:transparent; color:#fff;
+      box-shadow:0 8px 18px rgba(11,99,246,.28);
+    }
+    .step.active .step-label{ color:var(--blue-ink); }
+    .step.done .step-circle{
+      background:var(--green); border-color:var(--green); color:#fff;
+    }
+    .step.done .step-label{ color:var(--green); }
+
+    .wizard-step{ display:none; animation:fadeUp .25s ease; }
+    .wizard-step.active{ display:block; }
+    @keyframes fadeUp{ from{opacity:0; transform:translateY(6px)} to{opacity:1; transform:none} }
+
+    .form-grid{ display:grid; grid-template-columns:1fr 1fr; gap:14px; }
+    .form-error{
+      display:none; margin-top:12px;
+      background:#FFF1F1; color:var(--red);
+      border:1px solid #F8D4D4; border-radius:12px;
+      padding:10px 13px; font-size:.84rem; font-weight:700;
+    }
+    [data-theme="dark"] .form-error{ background:rgba(229,72,77,.12); border-color:rgba(229,72,77,.35); color:#FF9A9D; }
+    .form-error.show{ display:block; }
+
+    .wizard-actions{ display:flex; flex-wrap:wrap; gap:9px; margin-top:17px; }
+
+    .upload-box{
+      border:1.5px dashed var(--line-strong); border-radius:16px;
+      background:var(--surface-2); padding:14px;
+    }
+    .upload-label{
+      display:flex; flex-direction:column; align-items:center; gap:5px;
+      cursor:pointer; text-align:center; color:var(--muted); font-size:.84rem; font-weight:700;
+    }
+    .upload-label .icon{ width:26px; height:26px; color:var(--blue-ink); }
+    .upload-label small{ font-size:.7rem; font-weight:500; }
+    .upload-preview{ display:flex; align-items:center; gap:12px; }
+    .upload-preview img{
+      width:78px; height:78px; object-fit:cover;
+      border-radius:12px; border:1px solid var(--line); flex:none;
+    }
+    .upload-preview .file-info{ flex:1; min-width:0; font-size:.78rem; color:var(--muted); word-break:break-word; }
+    .upload-box.has-image .upload-label{ display:none; }
+
+    .ticket-card{
+      position:sticky; top:96px;
+      background:linear-gradient(145deg,#0B1B33,#12305C);
+      color:#fff; border-radius:24px; padding:22px;
+      overflow:hidden; box-shadow:0 24px 60px rgba(11,27,51,.25);
+    }
+    .ticket-card::before{
+      content:""; position:absolute; width:220px; height:220px; border-radius:50%;
+      background:rgba(22,199,245,.14); top:-80px; left:-60px;
+    }
+    .ticket-head{
+      position:relative; z-index:1; display:flex; align-items:center; justify-content:space-between;
+      gap:10px; padding-bottom:11px; margin-bottom:12px;
+      border-bottom:1px dashed rgba(255,255,255,.22);
+    }
+    .ticket-head h3{ margin:0; font-size:1.05rem; }
+    .ticket-id{
+      background:rgba(255,255,255,.10); border:1px solid rgba(255,255,255,.18);
+      border-radius:999px; padding:4px 10px; font-size:.74rem; font-weight:900;
+      color:#7FE3FF; direction:ltr;
+    }
+    .ticket-rows{ position:relative; z-index:1; display:grid; gap:8px; }
+    .ticket-row{
+      display:flex; justify-content:space-between; gap:10px;
+      background:rgba(255,255,255,.06); border:1px solid rgba(255,255,255,.10);
+      border-radius:11px; padding:8px 11px; font-size:.8rem;
+    }
+    .ticket-row span:first-child{ color:#A9C3E6; font-weight:700; flex:none; }
+    .ticket-row span:last-child{ font-weight:800; text-align:left; word-break:break-word; }
+    .ticket-image{ position:relative; z-index:1; margin-top:10px; }
+    .ticket-image img{ width:100%; max-height:130px; object-fit:cover; border-radius:12px; border:1px solid rgba(255,255,255,.15); }
+    .ticket-note{ position:relative; z-index:1; margin:12px 0 0; font-size:.73rem; color:#A9C3E6; }
+
+    /* ===== Saved / Tracking ===== */
+    .saved-card{ margin-top:24px; background:var(--surface); border:1px solid var(--line); border-radius:24px; padding:24px; box-shadow:var(--shadow); }
+    .track-box{ display:flex; gap:9px; margin-bottom:10px; }
+    .track-box input{
+      flex:1; min-width:0; font-size:.88rem; color:var(--text);
+      background:var(--input-bg); border:1.5px solid var(--input-border);
+      border-radius:13px; padding:10px 12px; outline:none;
+    }
+    .track-box input:focus{ border-color:var(--blue); box-shadow:0 0 0 4px rgba(11,99,246,.10); }
+    .track-hint{ font-size:.73rem; color:var(--muted); margin:0 0 14px; }
+    .track-empty{ background:var(--surface-2); border:1px dashed var(--line-strong); border-radius:14px; padding:14px; font-size:.84rem; color:var(--muted); text-align:center; }
+    .track-card{ background:var(--surface-2); border:1px solid var(--line); border-radius:16px; padding:14px; margin-bottom:14px; }
+    .track-card-head{ display:flex; justify-content:space-between; align-items:center; gap:10px; flex-wrap:wrap; margin-bottom:6px; }
+    .track-card p{ margin:0 0 12px; font-size:.82rem; color:var(--muted); }
+    .track-steps{ display:grid; grid-template-columns:repeat(5,1fr); gap:7px; }
+    .track-step{
+      background:var(--surface); border:1px solid var(--line);
+      border-radius:11px; padding:8px 7px; font-size:.68rem; font-weight:800; color:var(--muted);
+      display:flex; gap:6px; align-items:flex-start; min-height:58px;
+    }
+    .track-step .dot{ width:9px; height:9px; border-radius:50%; background:var(--line-strong); margin-top:4px; flex:none; }
+    .track-step strong{ display:block; font-size:.7rem; line-height:1.3; }
+    .track-step small{ display:block; font-size:.6rem; font-weight:500; margin-top:2px; color:var(--muted); }
+    .track-step.done{ border-color:#BFE9D3; color:#128C4A; }
+    .track-step.done .dot{ background:var(--green); }
+    .track-step.active{ border-color:var(--blue); color:var(--blue-ink); background:var(--kicker-bg); }
+    .track-step.active .dot{ background:var(--blue); box-shadow:0 0 0 4px rgba(11,99,246,.15); }
+    [data-theme="dark"] .track-step.done{ border-color:rgba(18,140,74,.45); color:#6BE0A5; }
+    [data-theme="dark"] .track-step.active{ background:rgba(11,99,246,.18); }
+
+    .saved-head{ display:flex; justify-content:space-between; align-items:center; gap:12px; flex-wrap:wrap; margin:18px 0 12px; padding-top:16px; border-top:1px solid var(--line); }
+    .saved-head h3{ margin:0; font-size:1.08rem; display:flex; align-items:center; gap:7px; }
+    .count-badge{ background:var(--kicker-bg); color:var(--kicker-color); border-radius:999px; padding:2px 10px; font-size:.76rem; font-weight:900; }
+    .saved-tools{ display:flex; gap:9px; flex-wrap:wrap; margin-bottom:14px; }
+    .saved-tools input, .saved-tools select{
+      font-size:.84rem; color:var(--text); background:var(--input-bg);
+      border:1.5px solid var(--input-border); border-radius:12px; padding:9px 11px; outline:none;
+    }
+    .saved-tools input{ flex:1; min-width:190px; }
+    .saved-tools input:focus, .saved-tools select:focus{ border-color:var(--blue); box-shadow:0 0 0 4px rgba(11,99,246,.10); }
+    .saved-list{ display:grid; gap:13px; }
+    .empty-state{ background:var(--surface-2); border:1px dashed var(--line-strong); border-radius:16px; padding:22px; text-align:center; color:var(--muted); font-size:.88rem; }
+    .saved-item{ background:var(--surface-2); border:1px solid var(--line); border-radius:18px; padding:15px; display:grid; gap:9px; }
+    .saved-item-top{ display:flex; justify-content:space-between; align-items:center; gap:10px; flex-wrap:wrap; }
+    .saved-item-top strong{ font-size:.95rem; }
+    .status-pill{
+      background:#EAF2FF; color:#0B63F6; border:1px solid #CFE2FF;
+      border-radius:999px; padding:3px 10px; font-size:.72rem; font-weight:900; white-space:nowrap;
+    }
+    .st-received{ background:#EAF2FF; color:#0B63F6; border-color:#CFE2FF; }
+    .st-checking{ background:#FFF6E5; color:#A66A00; border-color:#F3DDB0; }
+    .st-repair{ background:#F1ECFF; color:#5B3FD6; border-color:#DDD2FF; }
+    .st-ready{ background:#EAFBF2; color:#128C4A; border-color:#C9F0DA; }
+    .st-delivered{ background:#EEF2F7; color:#4A5B75; border-color:#D8E2F0; }
+    [data-theme="dark"] .st-received{ background:rgba(11,99,246,.18); color:#7FC4FF; border-color:rgba(11,99,246,.35); }
+    [data-theme="dark"] .st-checking{ background:rgba(217,164,65,.15); color:#F1C978; border-color:rgba(217,164,65,.35); }
+    [data-theme="dark"] .st-repair{ background:rgba(91,63,214,.20); color:#B7A4FF; border-color:rgba(91,63,214,.4); }
+    [data-theme="dark"] .st-ready{ background:rgba(18,140,74,.18); color:#6BE0A5; border-color:rgba(18,140,74,.35); }
+    [data-theme="dark"] .st-delivered{ background:rgba(148,163,184,.15); color:#C4D2E4; border-color:rgba(148,163,184,.3); }
+    .saved-meta{ display:flex; flex-wrap:wrap; gap:7px; font-size:.78rem; color:var(--muted); }
+    .saved-meta span{ background:var(--surface); border:1px solid var(--line); border-radius:999px; padding:3px 9px; }
+    .saved-desc{ font-size:.84rem; color:var(--text); background:var(--surface); border:1px solid var(--line); border-radius:12px; padding:10px 12px; }
+    .saved-thumb{ width:100%; max-width:220px; max-height:130px; object-fit:cover; border-radius:12px; border:1px solid var(--line); }
+    .saved-controls{ display:flex; justify-content:space-between; align-items:center; gap:10px; flex-wrap:wrap; }
+    .status-control{ display:flex; align-items:center; gap:6px; font-size:.78rem; font-weight:800; color:var(--muted); }
+    .status-control select{
+      font-size:.78rem; color:var(--text); background:var(--input-bg);
+      border:1px solid var(--input-border); border-radius:10px; padding:6px 9px; outline:none;
+    }
+    .saved-actions{ display:flex; flex-wrap:wrap; gap:7px; }
+
+    /* ===== Process ===== */
+    .process-grid{ display:grid; grid-template-columns:repeat(5,1fr); gap:14px; }
+    .process-card{
+      background:var(--surface); border:1px solid var(--line);
+      border-radius:20px; padding:18px; text-align:center;
+      box-shadow:0 10px 28px rgba(11,99,246,.05);
+    }
+    .process-num{
+      width:44px; height:44px; border-radius:50%; margin:0 auto 10px;
+      background:linear-gradient(135deg,var(--blue),var(--cyan));
+      color:#fff; display:grid; place-items:center; font-weight:900;
+      box-shadow:0 10px 22px rgba(11,99,246,.22);
+    }
+    .process-card h3{ margin:0 0 5px; font-size:.94rem; font-weight:900; }
+    .process-card p{ margin:0; font-size:.8rem; color:var(--muted); }
+
+    /* ===== FAQ ===== */
+    .faq-wrap{ max-width:880px; margin-inline:auto; display:grid; gap:11px; }
+    .faq-item{ background:var(--surface); border:1px solid var(--line); border-radius:18px; overflow:hidden; box-shadow:0 8px 24px rgba(11,99,246,.04); }
+    .faq-btn{
+      width:100%; background:transparent; border:none; color:var(--text);
+      display:flex; justify-content:space-between; align-items:center; gap:12px;
+      padding:17px 18px; font-size:.94rem; font-weight:900; cursor:pointer; text-align:right;
+    }
+    .faq-btn .icon{ transition:transform .25s ease; color:var(--blue-ink); }
+    .faq-item.open .faq-btn .icon{ transform:rotate(180deg); }
+    .faq-panel{ display:grid; grid-template-rows:0fr; transition:grid-template-rows .28s ease; }
+    .faq-item.open .faq-panel{ grid-template-rows:1fr; }
+    .faq-panel-inner{ overflow:hidden; }
+    .faq-panel p{ margin:0; padding:0 18px 17px; color:var(--muted); font-size:.88rem; }
+
+    /* ===== Contact ===== */
+    .contact-grid{ display:grid; grid-template-columns:1fr 1fr; gap:22px; align-items:stretch; }
+    .contact-card{ background:var(--surface); border:1px solid var(--line); border-radius:24px; padding:24px; box-shadow:var(--shadow); }
+    .contact-list{ display:grid; gap:11px; margin-top:16px; }
+    .contact-item{
+      display:flex; gap:12px; align-items:flex-start;
+      background:var(--surface-2); border:1px solid var(--line);
+      border-radius:15px; padding:12px 13px;
+    }
+    .contact-item .ico{
+      width:40px; height:40px; border-radius:12px; flex:none;
+      background:linear-gradient(135deg,var(--blue),var(--cyan));
+      color:#fff; display:grid; place-items:center;
+    }
+    .contact-item .ico .icon{ width:19px; height:19px; }
+    .contact-item strong{ display:block; font-size:.86rem; margin-bottom:1px; }
+    .contact-item span, .contact-item a{ color:var(--muted); font-size:.84rem; }
+    .contact-item a:hover{ color:var(--blue-ink); }
+
+    .map-card{
+      background:linear-gradient(145deg,#0B1B33,#12305C);
+      color:#fff; border-radius:24px; padding:24px;
+      position:relative; overflow:hidden;
+      display:flex; flex-direction:column; justify-content:space-between;
+      box-shadow:0 24px 60px rgba(11,27,51,.25);
+    }
+    .map-card::before{
+      content:""; position:absolute; width:260px; height:260px; border-radius:50%;
+      background:rgba(22,199,245,.13); top:-90px; left:-70px;
+    }
+    .map-card::after{
+      content:""; position:absolute; width:180px; height:180px; border-radius:50%;
+      background:rgba(217,164,65,.12); bottom:-70px; right:-50px;
+    }
+    .map-card h3{ position:relative; z-index:1; margin:0 0 8px; font-size:1.25rem; }
+    .map-card p{ position:relative; z-index:1; color:#C8D8F0; margin:0 0 14px; font-size:.88rem; }
+    .map-visual{
+      position:relative; z-index:1; height:170px; border-radius:18px;
+      background:
+        linear-gradient(rgba(255,255,255,.06) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,255,255,.06) 1px, transparent 1px),
+        #0F2544;
+      background-size:26px 26px, 26px 26px, auto;
+      border:1px solid rgba(255,255,255,.12);
+      display:flex; flex-direction:column; align-items:center; justify-content:center;
+      gap:7px; margin-bottom:16px; overflow:hidden;
+    }
+    .map-pin-big{
+      width:50px; height:50px; border-radius:50%;
+      background:linear-gradient(135deg,var(--blue),var(--cyan));
+      display:grid; place-items:center; color:#fff;
+      box-shadow:0 0 0 10px rgba(22,199,245,.14), 0 12px 26px rgba(0,0,0,.25);
+    }
+    .map-pin-big .icon{ width:24px; height:24px; }
+    .map-visual span{ font-size:.8rem; font-weight:800; color:#DCEBFF; }
+    .map-card .actions{ position:relative; z-index:1; display:flex; flex-wrap:wrap; gap:9px; }
+    .map-card .btn-outline{ background:rgba(255,255,255,.08); border-color:rgba(255,255,255,.18); color:#fff; }
+    .map-card .btn-outline:hover{ background:rgba(255,255,255,.14); color:#fff; border-color:rgba(255,255,255,.3); }
+
+    /* ===== Footer ===== */
+    .footer{ background:#071326; color:#C8D8F0; padding:46px 0 22px; }
+    .footer-grid{ display:grid; grid-template-columns:1.5fr 1fr 1fr 1.2fr; gap:26px; }
+    .footer h4{ color:#fff; margin:0 0 12px; font-size:.98rem; font-weight:900; }
+    .footer p{ margin:0 0 10px; font-size:.84rem; color:#9FB3D1; }
+    .footer-links{ list-style:none; margin:0; padding:0; display:grid; gap:8px; font-size:.84rem; }
+    .footer-links a:hover{ color:#fff; }
+    .footer-contact{ display:grid; gap:9px; font-size:.84rem; }
+    .footer-contact a{ display:flex; align-items:center; gap:8px; color:#C8D8F0; }
+    .footer-contact a:hover{ color:#fff; }
+    .footer-contact .icon{ width:17px; height:17px; color:#7FE3FF; }
+    .footer-bottom{
+      margin-top:30px; padding-top:16px; border-top:1px solid rgba(255,255,255,.09);
+      display:flex; justify-content:space-between; gap:12px; flex-wrap:wrap;
+      font-size:.78rem; color:#8EA4C4;
+    }
+
+    /* ===== FAB ===== */
+    .fab-stack{
+      position:fixed; left:18px; bottom:18px; z-index:90;
+      display:flex; flex-direction:column; gap:9px; align-items:center;
+    }
+    .fab{
+      width:50px; height:50px; border-radius:50%;
+      border:none; cursor:pointer; color:#fff;
+      display:grid; place-items:center;
+      box-shadow:0 14px 34px rgba(0,0,0,.22);
+      transition:.22s ease;
+    }
+    .fab:hover{ transform:translateY(-3px) scale(1.03); }
+    .fab .icon{ width:22px; height:22px; }
+    .fab-wa{ background:linear-gradient(135deg,#1FAF5A,#128C4A); }
+    .fab-call{ background:linear-gradient(135deg,var(--blue),var(--cyan)); }
+    .fab-top{
+      background:var(--surface); color:var(--text); border:1px solid var(--line);
+      opacity:0; pointer-events:none; transform:translateY(10px);
+    }
+    .fab-top.show{ opacity:1; pointer-events:auto; transform:none; }
+
+    /* ===== Toast ===== */
+    .toast{
+      position:fixed; bottom:24px; left:50%;
+      transform:translate(-50%, 16px);
+      background:#0B1B33; color:#fff;
+      padding:11px 19px; border-radius:14px;
+      font-size:.86rem; font-weight:800;
+      box-shadow:0 18px 40px rgba(0,0,0,.28);
+      opacity:0; pointer-events:none; transition:.3s ease; z-index:1400;
+      max-width:90vw; text-align:center;
+    }
+    .toast.show{ opacity:1; transform:translate(-50%, 0); }
+
+    /* ===== Modals ===== */
+    .modal{
+      position:fixed; inset:0; z-index:1000;
+      display:none; align-items:center; justify-content:center; padding:18px;
+    }
+    .modal.open{ display:flex; }
+    .modal-backdrop{
+      position:absolute; inset:0; background:rgba(4,12,26,.72);
+      backdrop-filter:blur(8px);
+    }
+    .modal-dialog{
+      position:relative; z-index:1; width:100%;
+      background:var(--surface); border:1px solid var(--line);
+      border-radius:26px; box-shadow:var(--shadow-lg);
+      max-height:92vh; overflow:auto;
+      animation:modalIn .25s ease;
+    }
+    @keyframes modalIn{ from{opacity:0; transform:translateY(14px) scale(.98)} to{opacity:1; transform:none} }
+    .modal-close{
+      position:absolute; top:13px; inset-inline-end:13px; z-index:5;
+      width:40px; height:40px; border-radius:50%;
+      border:1px solid rgba(255,255,255,.25);
+      background:rgba(11,27,51,.72); color:#fff;
+      display:grid; place-items:center; cursor:pointer;
+      backdrop-filter:blur(8px); transition:.2s ease;
+    }
+    .modal-close:hover{ background:rgba(11,27,51,.9); transform:rotate(90deg); }
+
+    .product-modal .modal-dialog{ max-width:960px; padding:0; overflow:auto; }
+    .product-modal-grid{ display:grid; grid-template-columns:.95fr 1.05fr; min-height:480px; }
+    .product-modal-media{ background:var(--surface-3); position:relative; }
+    .product-modal-media img{ width:100%; height:100%; min-height:320px; object-fit:cover; }
+    .product-modal-content{ padding:28px; display:flex; flex-direction:column; gap:11px; }
+    .product-modal-content h3{ margin:0; font-size:1.4rem; font-weight:900; }
+    .product-modal-content > p{ margin:0; color:var(--muted); font-size:.92rem; }
+    .spec-table{ width:100%; border-collapse:collapse; margin-top:4px; font-size:.84rem; }
+    .spec-table th, .spec-table td{ padding:9px 10px; border:1px solid var(--line); text-align:right; }
+    .spec-table th{ background:var(--surface-2); width:42%; font-weight:800; }
+    .modal-features{ list-style:none; margin:0; padding:0; display:grid; gap:6px; }
+    .modal-features li{ display:flex; gap:7px; align-items:flex-start; font-size:.84rem; font-weight:700; }
+    .modal-features .icon{ width:16px; height:16px; color:var(--green); margin-top:3px; }
+    .modal-actions{ display:flex; flex-wrap:wrap; gap:9px; margin-top:8px; }
+
+    .success-dialog{ max-width:580px; padding:30px; text-align:center; }
+    .success-icon{
+      width:64px; height:64px; border-radius:50%; margin:0 auto 12px;
+      background:linear-gradient(135deg,#1FAF5A,#128C4A);
+      color:#fff; display:grid; place-items:center;
+      box-shadow:0 14px 34px rgba(18,140,74,.28);
+    }
+    .success-icon .icon{ width:30px; height:30px; }
+    .success-dialog h3{ margin:0 0 4px; font-size:1.25rem; font-weight:900; }
+    .success-sub{ margin:0; color:var(--muted); font-size:.86rem; }
+    .success-id{
+      display:inline-block; margin:11px 0 16px;
+      background:var(--kicker-bg); color:var(--kicker-color);
+      border-radius:999px; padding:7px 18px;
+      font-size:1.25rem; font-weight:900; direction:ltr; letter-spacing:.5px;
+    }
+    .success-rows{ text-align:right; display:grid; gap:7px; margin-bottom:16px; }
+    .success-row{ display:flex; justify-content:space-between; gap:10px; background:var(--surface-2); border:1px solid var(--line); border-radius:11px; padding:8px 11px; font-size:.82rem; }
+    .success-row span:first-child{ color:var(--muted); font-weight:700; flex:none; }
+    .success-row span:last-child{ font-weight:800; text-align:left; word-break:break-word; }
+    .success-actions{ display:flex; flex-wrap:wrap; gap:8px; justify-content:center; }
+    .success-note{ margin:13px 0 0; font-size:.74rem; color:var(--muted); }
+
+    /* ===== Reveal ===== */
+    .reveal{ opacity:0; transform:translateY(18px); transition:opacity .6s ease, transform .6s ease; }
+    .reveal.visible{ opacity:1; transform:none; }
+
+    /* ===== Responsive ===== */
+    @media (max-width: 1120px){
+      .nav{ gap:11px; }
+      .nav a{ font-size:.82rem; }
+      .services-grid{ grid-template-columns:repeat(2,1fr); }
+      .process-grid{ grid-template-columns:repeat(3,1fr); }
+    }
+
+    @media (max-width: 980px){
+      .topbar{ display:none; }
+      .nav{
+        position:absolute; top:calc(100% + 10px); right:0; left:0;
+        display:none; flex-direction:column; align-items:stretch; gap:3px;
+        background:var(--surface); border:1px solid var(--line);
+        border-radius:18px; padding:11px;
+        box-shadow:0 22px 50px rgba(11,27,51,.14);
+      }
+      .nav.open{ display:flex; }
+      .nav a{ padding:10px 12px; border-radius:10px; font-size:.9rem; }
+      .nav a:hover{ background:var(--surface-2); }
+      .nav a::after{ display:none; }
+      .menu-btn{ display:inline-flex; }
+      .header-call{ display:none; }
+
+      .hero-grid, .about-grid, .calc-layout, .repair-layout,
+      .contact-grid, .product-modal-grid{ grid-template-columns:1fr; }
+      .hero-visual{ max-width:620px; margin-inline:auto; }
+      .ticket-card, .calc-results{ position:static; }
+      .product-modal-media img{ height:270px; min-height:0; }
+      .footer-grid{ grid-template-columns:1fr 1fr; }
+      .timeline, .values-grid{ grid-template-columns:repeat(2,1fr); }
+      .track-steps{ grid-template-columns:repeat(3,1fr); }
+    }
+
+    @media (max-width: 720px){
+      .section{ padding:56px 0; }
+      .products-grid{ grid-template-columns:1fr; }
+      .stats{ grid-template-columns:repeat(2,1fr); }
+      .appliance-list{ grid-template-columns:1fr; }
+      .process-grid{ grid-template-columns:repeat(2,1fr); }
+      .result-cards{ grid-template-columns:1fr 1fr 1fr; }
+      .gauge-row{ flex-direction:column; align-items:stretch; }
+      .gauge{ margin:0 auto; }
+      .track-steps{ grid-template-columns:1fr 1fr; }
+    }
+
+    @media (max-width: 560px){
+      .brand-text span{ display:none; }
+      .brand-text strong{ font-size:.9rem; }
+      .logo-badge{ width:46px; height:46px; }
+      .logo-badge svg{ width:37px; height:37px; }
+      .hero{ padding-top:42px; }
+      .hero-actions .btn{ flex:1 1 100%; }
+      .stats{ grid-template-columns:1fr 1fr; }
+      .timeline, .values-grid, .process-grid{ grid-template-columns:1fr; }
+      .form-grid, .calc-controls{ grid-template-columns:1fr; }
+      .result-cards{ grid-template-columns:1fr; }
+      .saved-tools{ flex-direction:column; }
+      .saved-tools input, .saved-tools select{ width:100%; }
+      .track-box{ flex-direction:column; }
+      .track-steps{ grid-template-columns:1fr; }
+      .visual-photo{ height:260px; }
+      .floating{ font-size:.68rem; padding:7px 10px; }
+      .footer-grid{ grid-template-columns:1fr; }
+      .modal{ padding:10px; }
+      .product-modal-content{ padding:20px; }
+      .success-dialog{ padding:22px; }
+      .fab{ width:44px; height:44px; }
+      .fab-stack{ left:12px; bottom:12px; }
+      .card, .calc-card, .wizard-card, .saved-card, .contact-card, .map-card, .ticket-card{ padding:18px; }
+    }
+
+    @media (prefers-reduced-motion: reduce){
+      *{ animation-duration:.01ms !important; animation-iteration-count:1 !important; transition-duration:.01ms !important; scroll-behavior:auto !important; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- SVG Icons -->
+  <svg style="display:none" aria-hidden="true">
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+    <symbol id="i-map" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></symbol>
+    <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></symbol>
+    <symbol id="i-battery" viewBox="0 0 24 24"><rect x="2" y="7" width="16" height="10" rx="2"/><line x1="22" y1="11" x2="22" y2="13"/><line x1="6" y1="11" x2="10" y2="11"/></symbol>
+    <symbol id="i-plug" viewBox="0 0 24 24"><path d="M9 2v6"/><path d="M15 2v6"/><path d="M6 8h12v3a6 6 0 0 1-12 0V8z"/><path d="M12 17v5"/></symbol>
+    <symbol id="i-activity" viewBox="0 0 24 24"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></symbol>
+    <symbol id="i-wrench" viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><line x1="12" y1="2" x2="12" y2="4"/><line x1="12" y1="20" x2="12" y2="22"/><line x1="4.93" y1="4.93" x2="6.34" y2="6.34"/><line x1="17.66" y1="17.66" x2="19.07" y2="19.07"/><line x1="2" y1="12" x2="4" y2="12"/><line x1="20" y1="12" x2="22" y2="12"/><line x1="4.93" y1="19.07" x2="6.34" y2="17.66"/><line x1="17.66" y1="6.34" x2="19.07" y2="4.93"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></symbol>
+    <symbol id="i-calc" viewBox="0 0 24 24"><rect x="4" y="2" width="16" height="20" rx="2"/><line x1="8" y1="6" x2="16" y2="6"/><line x1="8" y1="11" x2="8" y2="11.01"/><line x1="12" y1="11" x2="12" y2="11.01"/><line x1="16" y1="11" x2="16" y2="11.01"/><line x1="8" y1="15" x2="8" y2="15.01"/><line x1="12" y1="15" x2="12" y2="15.01"/><line x1="16" y1="15" x2="16" y2="15.01"/><line x1="8" y1="19" x2="12" y2="19"/></symbol>
+    <symbol id="i-send" viewBox="0 0 24 24"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></symbol>
+    <symbol id="i-trash" viewBox="0 0 24 24"><polyline points="3 6 5 6 21 6"/><path d="M19 6l-1 14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L5 6"/><path d="M10 11v6"/><path d="M14 11v6"/><path d="M9 6V4a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2"/></symbol>
+    <symbol id="i-print" viewBox="0 0 24 24"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></symbol>
+    <symbol id="i-arrow-up" viewBox="0 0 24 24"><line x1="12" y1="19" x2="12" y2="5"/><polyline points="5 12 12 5 19 12"/></symbol>
+    <symbol id="i-upload" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></symbol>
+    <symbol id="i-message" viewBox="0 0 24 24"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></symbol>
+    <symbol id="i-cpu" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><line x1="9" y1="1" x2="9" y2="4"/><line x1="15" y1="1" x2="15" y2="4"/><line x1="9" y1="20" x2="9" y2="23"/><line x1="15" y1="20" x2="15" y2="23"/><line x1="20" y1="9" x2="23" y2="9"/><line x1="20" y1="14" x2="23" y2="14"/><line x1="1" y1="9" x2="4" y2="9"/><line x1="1" y1="14" x2="4" y2="14"/></symbol>
+    <symbol id="i-refresh" viewBox="0 0 24 24"><polyline points="1 4 1 10 7 10"/><path d="M3.51 15a9 9 0 1 0 2.13-9.36L1 10"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></symbol>
+    <symbol id="i-award" viewBox="0 0 24 24"><circle cx="12" cy="8" r="6"/><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"/></symbol>
+  </svg>
+
+  <!-- Preloader -->
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <div class="preloader-inner">
+      <svg class="preloader-logo" viewBox="0 0 64 64" aria-hidden="true">
+        <circle cx="32" cy="32" r="28" fill="none" stroke="#0B63F6" stroke-width="5" stroke-dasharray="150 30" stroke-linecap="round"/>
+        <circle cx="32" cy="32" r="21" fill="none" stroke="#0B1B33" stroke-width="4" stroke-dasharray="88 32" stroke-linecap="round"/>
+        <rect x="23" y="21" width="25" height="25" rx="6" fill="#0B1B33"/>
+        <rect x="28" y="26" width="15" height="15" rx="2" fill="#16C7F5"/>
+        <rect x="48" y="28" width="5" height="11" rx="2" fill="#0B1B33"/>
+        <path d="M35 7 L20 34 H30 L26 57 L45 28 H35 Z" fill="#0B63F6"/>
+        <path d="M35 7 L28 22" stroke="#D9A441" stroke-width="2.5" stroke-linecap="round"/>
+      </svg>
+      <strong>رائد للصناعات الإلكترونية</strong>
+      <span>بيع • صيانة • حلول طاقة</span>
+      <div class="loader-bar"><i></i></div>
+    </div>
+  </div>
+  <noscript><style>.preloader{display:none !important}</style></noscript>
+
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <a href="#main" class="skip-link" style="position:absolute;right:-9999px;top:8px;background:#0B63F6;color:#fff;padding:8px 12px;border-radius:8px;z-index:3000;" onfocus="this.style.right='12px'" onblur="this.style.right='-9999px'">تخطي إلى المحتوى</a>
+
+  <!-- Topbar -->
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <span>خدمة بيع وصيانة متخصصة منذ عام 1995</span>
+      <span class="sep">•</span>
+      <span>النجف — شارع المدينة — عمود 16، داخل الفرع</span>
+      <span class="sep">•</span>
+      <a href="tel:+9647801276019" class="ltr">07801276019</a>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#home" class="brand" aria-label="رائد للصناعات الإلكترونية">
+        <span class="logo-badge">
+          <svg viewBox="0 0 64 64" aria-hidden="true">
+            <circle cx="32" cy="32" r="28" fill="none" stroke="#0B63F6" stroke-width="5" stroke-dasharray="150 30" stroke-linecap="round"/>
+            <circle cx="32" cy="32" r="21" fill="none" stroke="#0B1B33" stroke-width="4" stroke-dasharray="88 32" stroke-linecap="round"/>
+            <rect x="23" y="21" width="25" height="25" rx="6" fill="#0B1B33"/>
+            <rect x="28" y="26" width="15" height="15" rx="2" fill="#16C7F5"/>
+            <rect x="48" y="28" width="5" height="11" rx="2" fill="#0B1B33"/>
+            <path d="M35 7 L20 34 H30 L26 57 L45 28 H35 Z" fill="#0B63F6"/>
+            <path d="M35 7 L28 22" stroke="#D9A441" stroke-width="2.5" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <strong>رائد للصناعات الإلكترونية</strong>
+          <span>بيع • صيانة • حلول طاقة</span>
+        </span>
+      </a>
+
+      <nav class="nav" id="mainNav" aria-label="القائمة الرئيسية">
+        <a href="#home" class="active">الرئيسية</a>
+        <a href="#about">من نحن</a>
+        <a href="#services">الخدمات</a>
+        <a href="#products">المنتجات</a>
+        <a href="#calculator">حاسبة الطاقة</a>
+        <a href="#repair">طلب صيانة</a>
+        <a href="#contact">تواصل</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn" id="themeToggle" aria-label="تبديل المظهر" title="تبديل المظهر">
+          <svg class="icon icon-moon"><use href="#i-moon"/></svg>
+          <svg class="icon icon-sun"><use href="#i-sun"/></svg>
+        </button>
+        <a class="btn btn-primary btn-sm header-call" href="tel:+9647801276019">
+          <svg class="icon"><use href="#i-phone"/></svg>
+          اتصل الآن
+        </a>
+        <button class="menu-btn" id="menuBtn" aria-label="فتح القائمة" aria-expanded="false">
+          <svg class="icon"><use href="#i-menu"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero" id="home">
+      <canvas id="energyCanvas" aria-hidden="true"></canvas>
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="badge"><i></i> منذ عام 1995 — النجف</div>
+          <h1>
+            رائد للصناعات <span>الإلكترونية</span><br>
+            حلول طاقة موثوقة للبيع والصيانة
+          </h1>
+          <p>
+            شركة متخصصة في مجال العاكسات والشاحنات ورافعات القدرة وأجهزة UPS،
+            نقدم خدمات البيع والصيانة بجودة عالية وخبرة تمتد منذ عام 1995 بإدارة رائد عبد الأمير الخاقاني.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#repair">
+              <svg class="icon"><use href="#i-wrench"/></svg>
+              أضف جهازك لطلب الصيانة
+            </a>
+            <a class="btn btn-whatsapp" href="https://wa.me/9647801276019?text=مرحبا%20أرغب%20بالاستفسار%20عن%20خدمات%20رائد%20للصناعات%20الإلكترونية" target="_blank" rel="noopener">
+              <svg class="icon"><use href="#i-message"/></svg>
+              واتساب
+            </a>
+            <a class="btn btn-outline" href="#calculator">
+              <svg class="icon"><use href="#i-calc"/></svg>
+              احسب احتياجك
+            </a>
+          </div>
+
+          <div class="trust-row">
+            <span><svg class="icon"><use href="#i-check"/></svg> خبرة منذ 1995</span>
+            <span><svg class="icon"><use href="#i-check"/></svg> بيع وصيانة متخصصة</span>
+            <span><svg class="icon"><use href="#i-check"/></svg> النجف — شارع المدينة</span>
+          </div>
+
+          <div class="stats">
+            <div class="stat">
+              <strong data-count="1995" data-start="1900">1995</strong>
+              <span>سنة التأسيس</span>
+            </div>
+            <div class="stat">
+              <strong data-count="30" data-suffix="+">+30</strong>
+              <span>سنة خبرة</span>
+            </div>
+            <div class="stat">
+              <strong data-count="4">4</strong>
+              <span>مجالات تخصص</span>
+            </div>
+            <div class="stat">
+              <strong data-count="1">1</strong>
+              <span>فرع في النجف</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="visual-card tilt">
+            <div class="floating one"><span class="floating-dot"></span> عاكسات و UPS</div>
+            <div class="floating two"><span class="floating-dot"></span> رافعات قدرة</div>
+            <img
+              src="inverters-ups.jpg"
+              alt="عاكسات وشواحن وأجهزة UPS من رائد للصناعات الإلكترونية"
+              class="visual-photo"
+              fetchpriority="high"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Marquee -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span class="marquee-item"><i></i> عاكسات كهربائية</span>
+        <span class="marquee-item"><i></i> شاحنات إلكترونية</span>
+        <span class="marquee-item"><i></i> أجهزة UPS</span>
+        <span class="marquee-item"><i></i> رافعات قدرة أوتوماتيكية</span>
+        <span class="marquee-item"><i></i> صيانة متخصصة</span>
+        <span class="marquee-item"><i></i> بيع وصيانة</span>
+        <span class="marquee-item"><i></i> تشخيص أعطال</span>
+        <span class="marquee-item"><i></i> منذ 1995</span>
+        <span class="marquee-item"><i></i> عاكسات كهربائية</span>
+        <span class="marquee-item"><i></i> شاحنات إلكترونية</span>
+        <span class="marquee-item"><i></i> أجهزة UPS</span>
+        <span class="marquee-item"><i></i> رافعات قدرة أوتوماتيكية</span>
+        <span class="marquee-item"><i></i> صيانة متخصصة</span>
+        <span class="marquee-item"><i></i> بيع وصيانة</span>
+        <span class="marquee-item"><i></i> تشخيص أعطال</span>
+        <span class="marquee-item"><i></i> منذ 1995</span>
+      </div>
+    </div>
+
+    <!-- About -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="kicker">نبذة عن الشركة</span>
+          <h2>خبرة صناعية وإلكترونية منذ 1995</h2>
+          <p>رائد للصناعات الإلكترونية — شركة نجفية تجمع بين الخبرة الطويلة والخدمة المتخصصة في حلول الطاقة الإلكترونية.</p>
+        </div>
+
+        <div class="about-grid">
+          <article class="card about-card reveal">
+            <p>
+              تأسست شركة <strong>رائد للصناعات الإلكترونية</strong> عام <strong>1995</strong>
+              بإدارة <strong>رائد عبد الأمير الخاقاني</strong>، لتكون من الشركات المختصة
+              في مجال العاكسات والشاحنات ورافعات القدرة وأجهزة <strong>UPS</strong>.
+            </p>
+            <p>
+              نعمل على تقديم خدمات <strong>البيع والصيانة</strong> بأعلى معايير الجودة،
+              مع الاهتمام بتوفير حلول عملية وموثوقة تلبي احتياجات الأفراد والشركات
+              في مجال الطاقة الإلكترونية.
+            </p>
+            <p>
+              يقع مقر الشركة في <strong>النجف، شارع المدينة، عمود 16، داخل الفرع</strong>،
+              ونرحب بجميع الاستفسارات عبر الهاتف أو الواتساب.
+            </p>
+            <div class="about-quote">
+              <span class="avatar">ر</span>
+              <div>
+                <strong>رائد عبد الأمير الخاقاني</strong>
+                <span>المدير — رائد للصناعات الإلكترونية</span>
+              </div>
+            </div>
+          </article>
+
+          <aside class="card reveal" aria-label="معلومات الشركة">
+            <ul class="info-list">
+              <li><span class="ico"><svg class="icon"><use href="#i-award"/></svg></span><span><strong>التأسيس:</strong> عام 1995</span></li>
+              <li><span class="ico"><svg class="icon"><use href="#i-users"/></svg></span><span><strong>الإدارة:</strong> رائد عبد الأمير الخاقاني</span></li>
+              <li><span class="ico"><svg class="icon"><use href="#i-bolt"/></svg></span><span><strong>التخصص:</strong> العاكسات، الشاحنات، رافعات القدرة، أجهزة UPS</span></li>
+              <li><span class="ico"><svg class="icon"><use href="#i-wrench"/></svg></span><span><strong>الخدمات:</strong> البيع والصيانة</span></li>
+              <li><span class="ico"><svg class="icon"><use href="#i-map"/></svg></span><span><strong>الموقع:</strong> النجف، شارع المدينة، عمود 16، داخل الفرع</span></li>
+              <li><span class="ico"><svg class="icon"><use href="#i-phone"/></svg></span><span><strong>الهاتف:</strong> <a href="tel:+9647801276019" class="ltr">07801276019</a></span></li>
+            </ul>
+          </aside>
+        </div>
+
+        <div class="timeline">
+          <div class="timeline-item reveal">
+            <div class="timeline-num">1995</div>
+            <h3>الانطلاقة</h3>
+            <p>تأسيس الشركة بإدارة رائد عبد الأمير الخاقاني في النجف.</p>
+          </div>
+          <div class="timeline-item reveal">
+            <div class="timeline-num">01</div>
+            <h3>التخصص</h3>
+            <p>التركيز على العاكسات والشاحنات وأجهزة UPS وحلول الطاقة.</p>
+          </div>
+          <div class="timeline-item reveal">
+            <div class="timeline-num">02</div>
+            <h3>التوسع</h3>
+            <p>إضافة رافعات القدرة ومنظمات الفولتية وخدمات الصيانة المتخصصة.</p>
+          </div>
+          <div class="timeline-item reveal">
+            <div class="timeline-num">03</div>
+            <h3>اليوم</h3>
+            <p>خدمة العملاء في النجف مع دعم فني واستشارات قبل وبعد البيع.</p>
+          </div>
+        </div>
+
+        <div class="values-grid">
+          <div class="value-card reveal">
+            <div class="value-icon"><svg class="icon"><use href="#i-shield"/></svg></div>
+            <h3>جودة وموثوقية</h3>
+            <p>نهتم بجودة العمل المنفذ واختبار الجهاز قبل التسليم.</p>
+          </div>
+          <div class="value-card reveal">
+            <div class="value-icon"><svg class="icon"><use href="#i-award"/></svg></div>
+            <h3>خبرة طويلة</h3>
+            <p>خبرة تمتد منذ عام 1995 في الأجهزة الإلكترونية وحلول الطاقة.</p>
+          </div>
+          <div class="value-card reveal">
+            <div class="value-icon"><svg class="icon"><use href="#i-wrench"/></svg></div>
+            <h3>صيانة متخصصة</h3>
+            <p>تشخيص دقيق وإصلاح احترافي للعاكسات والشواحن وأجهزة UPS.</p>
+          </div>
+          <div class="value-card reveal">
+            <div class="value-icon"><svg class="icon"><use href="#i-message"/></svg></div>
+            <h3>خدمة عملاء</h3>
+            <p>تواصل مباشر عبر الهاتف والواتساب وتتبع لطلب الصيانة.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section class="section alt" id="services">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="kicker">خدماتنا</span>
+          <h2>تخصصاتنا في حلول الطاقة الإلكترونية</h2>
+          <p>نقدم البيع والصيانة لمجموعة من الأجهزة والمعدات الإلكترونية الأساسية.</p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card reveal">
+            <div class="service-icon"><svg class="icon"><use href="#i-bolt"/></svg></div>
+            <h3>العاكسات</h3>
+            <p>بيع وصيانة العاكسات الكهربائية وتقديم حلول مناسبة لتوليد الطاقة.</p>
+            <ul class="feature-list">
+              <li><svg class="icon"><use href="#i-check"/></svg> أجهزة عاكسة بقدرات مختلفة</li>
+              <li><svg class="icon"><use href="#i-check"/></svg> صيانة وإصلاح الأعطال</li>
+              <li><svg class="icon"><use href="#i-check"/></svg> تشخيص فني قبل الإصلاح</li>
+            </ul>
+            <button class="btn btn-outline btn-sm" type="button" data-device="عاكس كهربائي (Inverter)">طلب صيانة عاكس</button>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon"><svg class="icon"><use href="#i-plug"/></svg></div>
+            <h3>الشاحنات</h3>
+            <p>توريد وصيانة الشاحنات والشواحن الإلكترونية بكفاءة وموثوقية.</p>
+            <ul class="feature-list">
+              <li><svg class="icon"><use href="#i-check"/></svg> شواحن إلكترونية</li>
+              <li><svg class="icon"><use href="#i-check"/></svg> إصلاح مشاكل الشحن</li>
+              <li><svg class="icon"><use href="#i-check"/></svg> فحص المخارج والبطاريات</li>
+            </ul>
+            <button class="btn btn-outline btn-sm" type="button" data-device="شاحن / شاحنة إلكترونية (Charger)">طلب صيانة شاحن</button>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon"><svg class="icon"><use href="#i-activity"/></svg></div>
+            <h3>رافعات القدرة</h3>
+            <p>خدمات البيع والصيانة لرافعات القدرة ومنظمات الفولتية.</p>
+            <ul class="feature-list">
+              <li><svg class="icon"><use href="#i-check"/></svg> رافعات قدرة أوتوماتيكية</li>
+              <li><svg class="icon"><use href="#i-check"/></svg> تنظيم الجهد الكهربائي</li>
+              <li><svg class="icon"><use href="#i-check"/></svg> صيانة المراوح والدوائر</li>
+            </ul>
+            <button class="btn btn-outline btn-sm" type="button" data-device="رافعة قدرة / منظم فولتية (Stabilizer)">طلب صيانة رافعة</button>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon"><svg class="icon"><use href="#i-battery"/></svg></div>
+            <h3>أجهزة UPS</h3>
+            <p>حلول أجهزة UPS لحماية الأجهزة والمعدات من انقطاع التيار الكهربائي.</p>
+            <ul class="feature-list">
+              <li><svg class="icon"><use href="#i-check"/></svg> أجهزة UPS بموجة نقية</li>
+              <li><svg class="icon"><use href="#i-check"/></svg> صيانة البطاريات والدوائر</li>
+              <li><svg class="icon"><use href="#i-check"/></svg> اختبار زمن التشغيل</li>
+            </ul>
+            <button class="btn btn-outline btn-sm" type="button" data-device="جهاز UPS">طلب صيانة UPS</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Products -->
+    <section class="section" id="products">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="kicker">معرض المنتجات</span>
+          <h2>صور حقيقية من منتجاتنا داخل الورشة</h2>
+          <p>أجهزة عاكسة، شواحن، أجهزة UPS ورافعات قدرة أوتوماتيكية — جاهزة للبيع مع خدمة الصيانة المتخصصة. اضغط على «عرض التفاصيل» لمشاهدة المواصفات.</p>
+        </div>
+
+        <div class="filter-bar reveal" role="tablist" aria-label="تصفية المنتجات">
+          <button class="filter-btn active" type="button" data-filter="all" aria-pressed="true">الكل</button>
+          <button class="filter-btn" type="button" data-filter="inverter" aria-pressed="false">عاكسات وشواحن</button>
+          <button class="filter-btn" type="button" data-filter="ups" aria-pressed="false">أجهزة UPS</button>
+          <button class="filter-btn" type="button" data-filter="stabilizer" aria-pressed="false">رافعات قدرة</button>
+        </div>
+
+        <div class="products-grid" id="productsGrid">
+          <article class="product-card reveal" data-category="inverter">
+            <div class="product-media">
+              <span class="product-badge">عاكسات</span>
+              <img src="inverters-ups.jpg" style="object-position:26% 52%" alt="عاكس موجة جيب نقية 1500W من رائد للصناعات الإلكترونية" loading="lazy" />
+            </div>
+            <div class="product-body">
+              <h3>عاكس موجة جيب نقية 1500W</h3>
+              <p>عاكس إلكتروني بقدرة 1500W وشاشة عرض رقمية، مناسب لتشغيل الأجهزة المنزلية والمكتبية الحساسة.</p>
+              <div class="spec-pills">
+                <span class="spec-pill">1500W</span>
+                <span class="spec-pill">Pure Sine Wave</span>
+                <span class="spec-pill">12V / 220V</span>
+              </div>
+              <div class="product-actions">
+                <button class="btn btn-outline btn-sm" type="button" data-product="inverter1500">عرض التفاصيل</button>
+                <a class="btn btn-whatsapp btn-sm" href="https://wa.me/9647801276019?text=مرحبا%20أرغب%20بالاستفسار%20عن%20عاكس%201500W" target="_blank" rel="noopener">استفسر عبر واتساب</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card reveal" data-category="ups">
+            <div class="product-media">
+              <span class="product-badge">أجهزة UPS</span>
+              <img src="inverters-ups.jpg" style="object-position:78% 42%" alt="جهاز UPS عمودي بشاشة LCD من رائد للصناعات الإلكترونية" loading="lazy" />
+            </div>
+            <div class="product-body">
+              <h3>جهاز UPS عمودي بشاشة LCD</h3>
+              <p>جهاز UPS بموجة جيب نقية وتصميم عمودي أنيق، يوفر حماية للأجهزة من انقطاع التيار وتقلبات الفولتية.</p>
+              <div class="spec-pills">
+                <span class="spec-pill">Pure Sine Wave</span>
+                <span class="spec-pill">شاشة LCD</span>
+                <span class="spec-pill">220V</span>
+              </div>
+              <div class="product-actions">
+                <button class="btn btn-outline btn-sm" type="button" data-product="upsVertical">عرض التفاصيل</button>
+                <a class="btn btn-whatsapp btn-sm" href="https://wa.me/9647801276019?text=مرحبا%20أرغب%20بالاستفسار%20عن%20جهاز%20UPS" target="_blank" rel="noopener">استفسر عبر واتساب</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card reveal" data-category="stabilizer">
+            <div class="product-media">
+              <span class="product-badge">رافعات قدرة</span>
+              <img src="stabilizers.jpg" style="object-position:78% 50%" alt="رافعة قدرة أوتوماتيكية من رائد للصناعات الإلكترونية" loading="lazy" />
+            </div>
+            <div class="product-body">
+              <h3>رافعة قدرة أوتوماتيكية</h3>
+              <p>رافعة قدرة (Automatic Voltage Stabilizer) لتنظيم الجهد الكهربائي وحماية الأجهزة من تقلبات التيار مع تبريد بمراوح.</p>
+              <div class="spec-pills">
+                <span class="spec-pill">Input 140V</span>
+                <span class="spec-pill">Output 220V</span>
+                <span class="spec-pill">تبريد بمراوح</span>
+              </div>
+              <div class="product-actions">
+                <button class="btn btn-outline btn-sm" type="button" data-product="stabilizerAuto">عرض التفاصيل</button>
+                <a class="btn btn-whatsapp btn-sm" href="https://wa.me/9647801276019?text=مرحبا%20أرغب%20بالاستفسار%20عن%20رافعة%20قدرة%20أوتوماتيكية" target="_blank" rel="noopener">استفسر عبر واتساب</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card reveal" data-category="stabilizer">
+            <div class="product-media">
+              <span class="product-badge">منظمات فولتية</span>
+              <img src="stabilizers.jpg" style="object-position:26% 52%" alt="منظم فولتية رقمي من رائد للصناعات الإلكترونية" loading="lazy" />
+            </div>
+            <div class="product-body">
+              <h3>منظم فولتية رقمي</h3>
+              <p>منظم فولتية بشاشة رقمية لمراقبة الجهد الكهربائي وحماية الأجهزة الحساسة من الارتفاع والانخفاض.</p>
+              <div class="spec-pills">
+                <span class="spec-pill">شاشة رقمية</span>
+                <span class="spec-pill">حماية الجهد</span>
+                <span class="spec-pill">قدرات متنوعة</span>
+              </div>
+              <div class="product-actions">
+                <button class="btn btn-outline btn-sm" type="button" data-product="stabilizerDigital">عرض التفاصيل</button>
+                <a class="btn btn-whatsapp btn-sm" href="https://wa.me/9647801276019?text=مرحبا%20أرغب%20بالاستفسار%20عن%20منظم%20فولتية%20رقمي" target="_blank" rel="noopener">استفسر عبر واتساب</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Calculator -->
+    <section class="section alt" id="calculator">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="kicker">حاسبة الطاقة الذكية</span>
+          <h2>احسب احتياجك من العاكس / UPS والبطارية</h2>
+          <p>حدد الأجهزة التي تريد تشغيلها وعددها ومدة التشغيل المطلوبة، وسنقوم بتقدير الحمل والقدرة المطلوبة وسعة البطارية التقريبية.</p>
+        </div>
+
+        <div class="calc-layout">
+          <div class="calc-card reveal">
+            <h3 class="calc-section-title"><svg class="icon"><use href="#i-cpu"/></svg> اختر الأجهزة</h3>
+            <div class="appliance-list" id="applianceList"></div>
+
+            <div class="calc-controls">
+              <div class="field full">
+                <label for="customLoad">حمل إضافي (W) — اختياري</label>
+                <input type="number" id="customLoad" min="0" step="10" value="0" placeholder="مثال: 300" />
+                <span class="hint">أضف أي جهاز غير موجود في القائمة بقدرته بالواط.</span>
+              </div>
+
+              <div class="field">
+                <label for="backupHours">مدة التشغيل المطلوبة: <span id="hoursValue">4 ساعات</span></label>
+                <input type="range" id="backupHours" min="1" max="24" value="4" step="1" />
+                <span class="hint">من ساعة إلى 24 ساعة.</span>
+              </div>
+
+              <div class="field">
+                <label for="batteryVoltage">فولتية البطارية</label>
+                <select id="batteryVoltage">
+                  <option value="12" selected>12V</option>
+                  <option value="24">24V</option>
+                  <option value="48">48V</option>
+                </select>
+                <span class="hint">تُستخدم لتقدير سعة البطارية (Ah).</span>
+              </div>
+            </div>
+
+            <div class="calc-actions">
+              <button class="btn btn-whatsapp" type="button" id="calcWhatsAppBtn">
+                <svg class="icon"><use href="#i-send"/></svg>
+                إرسال النتيجة عبر واتساب
+              </button>
+              <button class="btn btn-outline" type="button" id="calcResetBtn">
+                <svg class="icon"><use href="#i-refresh"/></svg>
+                إعادة تعيين
+              </button>
+            </div>
+          </div>
+
+          <aside class="calc-results reveal" aria-label="نتائج الحاسبة">
+            <h3 class="calc-section-title"><svg class="icon"><use href="#i-activity"/></svg> النتيجة التقديرية</h3>
+
+            <div class="result-cards">
+              <div class="result-card">
+                <span>إجمالي الحمل</span>
+                <strong id="resWatts">0 W</strong>
+              </div>
+              <div class="result-card">
+                <span>القدرة المطلوبة</span>
+                <strong id="resVA">0 VA</strong>
+              </div>
+              <div class="result-card">
+                <span>سعة البطارية</span>
+                <strong id="resAh">0 Ah</strong>
+                <small id="resAhNote">4 ساعات / 12V</small>
+              </div>
+            </div>
+
+            <div class="gauge-row">
+              <div class="gauge" id="calcGauge" style="--p:0">
+                <div class="gauge-inner">
+                  <strong id="gaugePercent">0%</strong>
+                  <span id="gaugeLabel">من 3000VA</span>
+                </div>
+              </div>
+              <div class="recommendation" id="resRecommendation">
+                <strong>أضف أحمالاً لحساب التوصية</strong>
+                <p>اختر الأجهزة وعددها من القائمة للحصول على توصية مناسبة.</p>
+              </div>
+            </div>
+
+            <p class="calc-note">
+              * النتائج تقديرية وتعتمد على كفاءة العاكس وعمق تفريغ البطارية ونوع الأحمال. يُفضل استشارة فنية قبل الشراء.
+            </p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Repair -->
+    <section class="section" id="repair">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="kicker">خدمة الصيانة الإلكترونية</span>
+          <h2>أضف معلومات جهازك وطلب الصيانة</h2>
+          <p>
+            املأ الخطوات التالية بمعلومات جهازك الذي يحتاج إلى صيانة (عاكس، شاحن، رافعة قدرة، جهاز UPS...).
+            يتم حفظ الطلب على جهازك وتوليد رقم طلب فوري يمكن إرساله إلى واتساب الشركة أو طباعته.
+          </p>
+        </div>
+
+        <div class="repair-layout">
+          <div class="wizard-card reveal">
+            <div class="stepper" aria-label="خطوات طلب الصيانة">
+              <div class="step active" data-step="1">
+                <div class="step-circle">1</div>
+                <div class="step-label">بيانات العميل</div>
+              </div>
+              <div class="step" data-step="2">
+                <div class="step-circle">2</div>
+                <div class="step-label">بيانات الجهاز</div>
+              </div>
+              <div class="step" data-step="3">
+                <div class="step-circle">3</div>
+                <div class="step-label">وصف العطل</div>
+              </div>
+            </div>
+
+            <form id="repairForm" novalidate>
+              <!-- Step 1 -->
+              <div class="wizard-step active" data-step="1">
+                <div class="form-grid">
+                  <div class="field">
+                    <label for="customerName">اسم العميل <span class="req">*</span></label>
+                    <input type="text" id="customerName" placeholder="مثال: أحمد محمد" autocomplete="name" required />
+                  </div>
+                  <div class="field">
+                    <label for="customerPhone">رقم الهاتف <span class="req">*</span></label>
+                    <input type="tel" id="customerPhone" placeholder="07XXXXXXXXX" inputmode="tel" autocomplete="tel" required />
+                  </div>
+                </div>
+              </div>
+
+              <!-- Step 2 -->
+              <div class="wizard-step" data-step="2">
+                <div class="form-grid">
+                  <div class="field full">
+                    <label for="deviceType">نوع الجهاز الذي يحتاج صيانة <span class="req">*</span></label>
+                    <select id="deviceType" required>
+                      <option value="">— اختر نوع الجهاز —</option>
+                      <option value="عاكس كهربائي (Inverter)">عاكس كهربائي (Inverter)</option>
+                      <option value="شاحن / شاحنة إلكترونية (Charger)">شاحن / شاحنة إلكترونية (Charger)</option>
+                      <option value="رافعة قدرة / منظم فولتية (Stabilizer)">رافعة قدرة / منظم فولتية (Stabilizer)</option>
+                      <option value="جهاز UPS">جهاز UPS</option>
+                      <option value="جهاز آخر">جهاز آخر</option>
+                    </select>
+                  </div>
+
+                  <div class="field">
+                    <label for="deviceBrand">الماركة / الشركة المصنعة</label>
+                    <input type="text" id="deviceBrand" placeholder="مثال: ماركة الجهاز" />
+                  </div>
+
+                  <div class="field">
+                    <label for="deviceModel">الموديل / القدرة</label>
+                    <input type="text" id="deviceModel" placeholder="مثال: 1500W / 220V" />
+                  </div>
+
+                  <div class="field">
+                    <label for="serialNumber">الرقم التسلسلي (اختياري)</label>
+                    <input type="text" id="serialNumber" placeholder="إن وجد" />
+                  </div>
+
+                  <div class="field">
+                    <label for="serviceType">نوع الخدمة المطلوبة</label>
+                    <select id="serviceType">
+                      <option value="صيانة وإصلاح عطل" selected>صيانة وإصلاح عطل</option>
+                      <option value="فحص وتشخيص فقط">فحص وتشخيص فقط</option>
+                      <option value="صيانة دورية / تنظيف">صيانة دورية / تنظيف</option>
+                      <option value="استفسار عن قطع غيار">استفسار عن قطع غيار</option>
+                    </select>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Step 3 -->
+              <div class="wizard-step" data-step="3">
+                <div class="form-grid">
+                  <div class="field full">
+                    <label for="issueDescription">وصف العطل أو المشكلة <span class="req">*</span></label>
+                    <textarea id="issueDescription" placeholder="اشرح المشكلة بالتفصيل: مثل عدم إقلاع الجهاز، صوت صفير، انخفاض الفولتية، توقف الشحن..." required></textarea>
+                  </div>
+
+                  <div class="field full">
+                    <label for="extraNotes">ملاحظات إضافية / طريقة الاستلام</label>
+                    <input type="text" id="extraNotes" placeholder="مثال: سأحضر الجهاز إلى الفرع، أو أرغب بالتواصل هاتفياً" />
+                    <span class="hint">موقع الشركة: النجف، شارع المدينة، عمود 16، داخل الفرع.</span>
+                  </div>
+
+                  <div class="field full">
+                    <label>صورة الجهاز (اختياري)</label>
+                    <div class="upload-box" id="uploadBox">
+                      <input type="file" id="deviceImage" accept="image/*" hidden />
+                      <label for="deviceImage" class="upload-label">
+                        <svg class="icon"><use href="#i-upload"/></svg>
+                        <span>اضغط لإضافة صورة للجهاز</span>
+                        <small>JPG / PNG — حتى 5MB</small>
+                      </label>
+                      <div class="upload-preview" id="uploadPreview" hidden>
+                        <img id="previewImg" alt="معاينة صورة الجهاز" />
+                        <div class="file-info" id="imageName"></div>
+                        <button type="button" class="btn btn-danger btn-sm" id="removeImageBtn">
+                          <svg class="icon"><use href="#i-x"/></svg> إزالة
+                        </button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="form-error" id="wizardError" role="alert"></div>
+
+              <div class="wizard-actions">
+                <button type="button" class="btn btn-outline" id="prevStepBtn" disabled>السابق</button>
+                <button type="button" class="btn btn-primary" id="nextStepBtn">التالي</button>
+                <button type="button" class="btn btn-primary" id="saveRequestBtn" hidden>
+                  <svg class="icon"><use href="#i-check"/></svg>
+                  حفظ الطلب
+                </button>
+                <button type="button" class="btn btn-whatsapp" id="saveWhatsAppBtn" hidden>
+                  <svg class="icon"><use href="#i-send"/></svg>
+                  حفظ وإرسال عبر واتساب
+                </button>
+                <button type="button" class="btn btn-danger btn-sm" id="resetWizardBtn">
+                  <svg class="icon"><use href="#i-refresh"/></svg>
+                  تفريغ
+                </button>
+              </div>
+            </form>
+          </div>
+
+          <aside class="ticket-card reveal" aria-label="بطاقة طلب الصيانة">
+            <div class="ticket-head">
+              <h3>بطاقة طلب الصيانة</h3>
+              <span class="ticket-id" id="liveTicketId">RAED-NEW</span>
+            </div>
+
+            <div class="ticket-rows">
+              <div class="ticket-row"><span>اسم العميل</span><span id="liveName">—</span></div>
+              <div class="ticket-row"><span>رقم الهاتف</span><span id="livePhone" class="ltr">—</span></div>
+              <div class="ticket-row"><span>نوع الجهاز</span><span id="liveDeviceType">—</span></div>
+              <div class="ticket-row"><span>الماركة / الموديل</span><span id="liveModel">—</span></div>
+              <div class="ticket-row"><span>نوع الخدمة</span><span id="liveService">—</span></div>
+              <div class="ticket-row"><span>وصف العطل</span><span id="liveIssue">—</span></div>
+              <div class="ticket-row"><span>ملاحظات</span><span id="liveNotes">—</span></div>
+            </div>
+
+            <div class="ticket-image" id="ticketImageWrap" hidden>
+              <img id="ticketImage" alt="صورة الجهاز المرفقة" />
+            </div>
+
+            <p class="ticket-note">
+              يتم تحديث هذه البطاقة تلقائياً أثناء إدخال البيانات. عند الحفظ ستحصل على رقم طلب وتُحفظ في سجل الطلبات بالأسفل.
+            </p>
+          </aside>
+        </div>
+
+        <!-- Saved & Tracking -->
+        <div class="saved-card reveal">
+          <h3 class="calc-section-title"><svg class="icon"><use href="#i-search"/></svg> تتبع طلب الصيانة</h3>
+          <div class="track-box">
+            <input type="text" id="trackInput" placeholder="أدخل رقم الطلب (RAED-...) أو رقم الهاتف" />
+            <button type="button" class="btn btn-primary" id="trackBtn">تتبع</button>
+          </div>
+          <p class="track-hint">التتبع متاح للطلبات المحفوظة على هذا المتصفح. يمكنك أيضاً البحث برقم الهاتف.</p>
+          <div id="trackResult"></div>
+
+          <div class="saved-head">
+            <h3>
+              <svg class="icon"><use href="#i-wrench"/></svg>
+              الطلبات المحفوظة على هذا الجهاز
+              <span class="count-badge" id="requestsCount">0</span>
+            </h3>
+            <button class="btn btn-danger btn-sm" id="clearAllBtn" type="button">مسح كل الطلبات</button>
+          </div>
+
+          <div class="saved-tools">
+            <input type="search" id="savedSearch" placeholder="ابحث بالاسم، الهاتف، نوع الجهاز..." aria-label="بحث في الطلبات" />
+            <select id="savedStatusFilter" aria-label="تصفية حسب الحالة">
+              <option value="all">كل الحالات</option>
+              <option value="تم الاستلام">تم الاستلام</option>
+              <option value="قيد الفحص">قيد الفحص</option>
+              <option value="قيد الصيانة">قيد الصيانة</option>
+              <option value="جاهز للاستلام">جاهز للاستلام</option>
+              <option value="تم التسليم">تم التسليم</option>
+            </select>
+          </div>
+
+          <div class="saved-list" id="savedList">
+            <div class="empty-state">لا توجد طلبات صيانة محفوظة حالياً. أضف معلومات جهازك في النموذج أعلاه واضغط «حفظ الطلب».</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Process -->
+    <section class="section alt" id="process">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="kicker">آلية العمل</span>
+          <h2>خطوات صيانة جهازك</h2>
+          <p>نتبع خطوات واضحة لضمان تشخيص دقيق وإصلاح مناسب وتسليم الجهاز بحالة جيدة.</p>
+        </div>
+
+        <div class="process-grid">
+          <div class="process-card reveal">
+            <div class="process-num">1</div>
+            <h3>استلام الجهاز</h3>
+            <p>تسجيل بيانات الجهاز ووصف العطل وفتح طلب صيانة.</p>
+          </div>
+          <div class="process-card reveal">
+            <div class="process-num">2</div>
+            <h3>التشخيص</h3>
+            <p>فحص فني لتحديد سبب المشكلة وتقدير العمل المطلوب.</p>
+          </div>
+          <div class="process-card reveal">
+            <div class="process-num">3</div>
+            <h3>الإصلاح</h3>
+            <p>تنفيذ الصيانة باستخدام قطع مناسبة والإجراء الصحيح.</p>
+          </div>
+          <div class="process-card reveal">
+            <div class="process-num">4</div>
+            <h3>الاختبار</h3>
+            <p>تشغيل الجهاز واختباره للتأكد من زوال العطل.</p>
+          </div>
+          <div class="process-card reveal">
+            <div class="process-num">5</div>
+            <h3>التسليم</h3>
+            <p>إبلاغ العميل وتسليم الجهاز مع توضيح العمل المنفذ.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section" id="faq">
+      <div class="container">
+        <div class="section-head reveal" style="text-align:center; margin-inline:auto;">
+          <span class="kicker">الأسئلة الشائعة</span>
+          <h2>إجابات سريعة على استفساراتكم</h2>
+          <p>إذا لم تجد إجابة سؤالك، تواصل معنا مباشرة عبر الهاتف أو الواتساب.</p>
+        </div>
+
+        <div class="faq-wrap">
+          <div class="faq-item reveal">
+            <button class="faq-btn" type="button" aria-expanded="false">
+              ما هي مجالات تخصص الشركة؟
+              <svg class="icon"><use href="#i-chevron"/></svg>
+            </button>
+            <div class="faq-panel"><div class="faq-panel-inner"><p>الشركة متخصصة في العاكسات والشاحنات ورافعات القدرة وأجهزة UPS، وتقدم خدمات البيع والصيانة لهذه الأجهزة.</p></div></div>
+          </div>
+
+          <div class="faq-item reveal">
+            <button class="faq-btn" type="button" aria-expanded="false">
+              هل توفرون خدمة الصيانة للأجهزة التي لم تُشترَ منكم؟
+              <svg class="icon"><use href="#i-chevron"/></svg>
+            </button>
+            <div class="faq-panel"><div class="faq-panel-inner"><p>نعم، يمكن استقبال الأجهزة للصيانة بعد التشخيص. يُفضل التواصل أولاً لوصف نوع الجهاز والمشكلة.</p></div></div>
+          </div>
+
+          <div class="faq-item reveal">
+            <button class="faq-btn" type="button" aria-expanded="false">
+              كم تستغرق مدة الصيانة؟
+              <svg class="icon"><use href="#i-chevron"/></svg>
+            </button>
+            <div class="faq-panel"><div class="faq-panel-inner"><p>تختلف المدة حسب نوع العطل وتوفر قطع الغيار. يتم إبلاغ العميل بالمدة المتوقعة بعد التشخيص.</p></div></div>
+          </div>
+
+          <div class="faq-item reveal">
+            <button class="faq-btn" type="button" aria-expanded="false">
+              هل يوجد ضمان على الصيانة؟
+              <svg class="icon"><use href="#i-chevron"/></svg>
+            </button>
+            <div class="faq-panel"><div class="faq-panel-inner"><p>تُحدد شروط الضمان حسب نوع الجهاز والعمل المنفذ. يرجى الاستفسار عند استلام الجهاز أو قبل تنفيذ الصيانة.</p></div></div>
+          </div>
+
+          <div class="faq-item reveal">
+            <button class="faq-btn" type="button" aria-expanded="false">
+              أين يقع فرع الشركة؟
+              <svg class="icon"><use href="#i-chevron"/></svg>
+            </button>
+            <div class="faq-panel"><div class="faq-panel-inner"><p>النجف، شارع المدينة، عمود 16، داخل الفرع. يمكنك الاتصال على 07801276019 لمعرفة أقرب نقطة وصول.</p></div></div>
+          </div>
+
+          <div class="faq-item reveal">
+            <button class="faq-btn" type="button" aria-expanded="false">
+              كيف أطلب صيانة؟
+              <svg class="icon"><use href="#i-chevron"/></svg>
+            </button>
+            <div class="faq-panel"><div class="faq-panel-inner"><p>يمكنك تعبئة نموذج «طلب صيانة» في الموقع، أو الاتصال بنا مباشرة، أو مراسلتنا عبر الواتساب مع وصف الجهاز والمشكلة.</p></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section alt" id="contact">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="kicker">تواصل معنا</span>
+          <h2>نحن هنا لخدمتك</h2>
+          <p>للاستفسار عن البيع أو الصيانة، يمكنك الاتصال بنا أو مراسلتنا عبر الواتساب.</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-card reveal">
+            <h3 style="margin:0 0 8px; font-size:1.2rem;">معلومات التواصل</h3>
+            <p style="margin:0; color:var(--muted); font-size:.9rem;">يسعدنا استقبال استفساراتكم خلال أوقات العمل.</p>
+
+            <div class="contact-list">
+              <div class="contact-item">
+                <span class="ico"><svg class="icon"><use href="#i-phone"/></svg></span>
+                <div>
+                  <strong>رقم الهاتف</strong>
+                  <a href="tel:+9647801276019" class="ltr">07801276019</a>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <span class="ico"><svg class="icon"><use href="#i-message"/></svg></span>
+                <div>
+                  <strong>واتساب</strong>
+                  <a href="https://wa.me/9647801276019" target="_blank" rel="noopener">مراسلة عبر الواتساب</a>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <span class="ico"><svg class="icon"><use href="#i-map"/></svg></span>
+                <div>
+                  <strong>العنوان</strong>
+                  <span>النجف، شارع المدينة، عمود 16، داخل الفرع</span>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <span class="ico"><svg class="icon"><use href="#i-users"/></svg></span>
+                <div>
+                  <strong>الشركة</strong>
+                  <span>رائد للصناعات الإلكترونية — بإدارة رائد عبد الأمير الخاقاني</span>
+                </div>
+              </div>
+            </div>
+
+            <div style="display:flex; flex-wrap:wrap; gap:9px; margin-top:16px;">
+              <a class="btn btn-primary" href="tel:+9647801276019">
+                <svg class="icon"><use href="#i-phone"/></svg> اتصل الآن
+              </a>
+              <a class="btn btn-whatsapp" href="https://wa.me/9647801276019?text=مرحبا%20أرغب%20بالاستفسار%20عن%20خدماتكم" target="_blank" rel="noopener">
+                <svg class="icon"><use href="#i-message"/></svg> واتساب
+              </a>
+            </div>
+          </div>
+
+          <aside class="map-card reveal">
+            <div>
+              <h3>موقع الشركة</h3>
+              <p>النجف، شارع المدينة، عمود 16، داخل الفرع. يمكنك فتح الموقع في خرائط Google للوصول.</p>
+              <div class="map-visual">
+                <div class="map-pin-big"><svg class="icon"><use href="#i-map"/></svg></div>
+                <span>النجف — شارع المدينة — عمود 16</span>
+              </div>
+            </div>
+
+            <div class="actions">
+              <a class="btn btn-primary" href="https://www.google.com/maps/search/?api=1&query=%D8%B4%D8%A7%D8%B1%D8%B9+%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9+%D8%B9%D9%85%D9%88%D8%AF+16+%D8%A7%D9%84%D9%86%D8%AC%D9%81" target="_blank" rel="noopener">
+                <svg class="icon"><use href="#i-map"/></svg> فتح في خرائط Google
+              </a>
+              <a class="btn btn-outline" href="tel:+9647801276019">
+                <svg class="icon"><use href="#i-phone"/></svg> 07801276019
+              </a>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>رائد للصناعات الإلكترونية</h4>
+          <p>بيع وصيانة العاكسات والشاحنات ورافعات القدرة وأجهزة UPS — خبرة منذ عام 1995 بإدارة رائد عبد الأمير الخاقاني.</p>
+        </div>
+
+        <div>
+          <h4>روابط سريعة</h4>
+          <ul class="footer-links">
+            <li><a href="#home">الرئيسية</a></li>
+            <li><a href="#about">من نحن</a></li>
+            <li><a href="#services">الخدمات</a></li>
+            <li><a href="#products">المنتجات</a></li>
+            <li><a href="#faq">الأسئلة الشائعة</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>خدماتنا</h4>
+          <ul class="footer-links">
+            <li><a href="#services">العاكسات</a></li>
+            <li><a href="#services">الشاحنات</a></li>
+            <li><a href="#services">رافعات القدرة</a></li>
+            <li><a href="#services">أجهزة UPS</a></li>
+            <li><a href="#repair">طلب صيانة</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>تواصل معنا</h4>
+          <div class="footer-contact">
+            <a href="tel:+9647801276019"><svg class="icon"><use href="#i-phone"/></svg> <span class="ltr">07801276019</span></a>
+            <a href="https://wa.me/9647801276019" target="_blank" rel="noopener"><svg class="icon"><use href="#i-message"/></svg> واتساب</a>
+            <span style="display:flex; gap:8px; align-items:flex-start;"><svg class="icon"><use href="#i-map"/></svg> النجف، شارع المدينة، عمود 16، داخل الفرع</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© <span id="year"></span> رائد للصناعات الإلكترونية — جميع الحقوق محفوظة.</span>
+        <span>النجف — العراق</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- FAB -->
+  <div class="fab-stack">
+    <a class="fab fab-wa" href="https://wa.me/9647801276019?text=مرحبا%20أرغب%20بالاستفسار%20عن%20خدمات%20رائد%20للصناعات%20الإلكترونية" target="_blank" rel="noopener" aria-label="واتساب" title="واتساب">
+      <svg class="icon"><use href="#i-message"/></svg>
+    </a>
+    <a class="fab fab-call" href="tel:+9647801276019" aria-label="اتصال" title="اتصال">
+      <svg class="icon"><use href="#i-phone"/></svg>
+    </a>
+    <button class="fab fab-top" id="backToTop" type="button" aria-label="العودة للأعلى" title="العودة للأعلى">
+      <svg class="icon"><use href="#i-arrow-up"/></svg>
+    </button>
+  </div>
+
+  <!-- Product Modal -->
+  <div class="modal product-modal" id="productModal" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="modal-backdrop"></div>
+    <div class="modal-dialog">
+      <button class="modal-close" type="button" data-close-modal aria-label="إغلاق">
+        <svg class="icon"><use href="#i-x"/></svg>
+      </button>
+      <div id="productModalContent"></div>
+    </div>
+  </div>
+
+  <!-- Success Modal -->
+  <div class="modal" id="successModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="successTitle">
+    <div class="modal-backdrop"></div>
+    <div class="modal-dialog success-dialog">
+      <button class="modal-close" type="button" data-close-modal aria-label="إغلاق">
+        <svg class="icon"><use href="#i-x"/></svg>
+      </button>
+      <div id="successContent"></div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    (function(){
+      'use strict';
+
+      /* ===== Helpers ===== */
+      const $ = (s, ctx) => (ctx || document).querySelector(s);
+      const $$ = (s, ctx) => Array.from((ctx || document).querySelectorAll(s));
+      const WHATSAPP = '9647801276019';
+      const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+      function escapeHtml(str){
+        return String(str == null ? '' : str)
+          .replaceAll('&','&amp;')
+          .replaceAll('<','&lt;')
+          .replaceAll('>','&gt;')
+          .replaceAll('"','&quot;')
+          .replaceAll("'",'&#039;');
+      }
+
+      function truncate(str, n){
+        str = String(str || '');
+        return str.length > n ? str.slice(0, n - 1) + '…' : str;
+      }
+
+      /* ===== Toast ===== */
+      const toast = $('#toast');
+      let toastTimer = null;
+      function showToast(msg){
+        toast.textContent = msg;
+        toast.classList.add('show');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => toast.classList.remove('show'), 3000);
+      }
+
+      /* ===== Theme ===== */
+      const themeMeta = $('#themeColorMeta');
+      const savedTheme = localStorage.getItem('raed_theme');
+      const prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+      let currentTheme = savedTheme || (prefersDark ? 'dark' : 'light');
+      document.documentElement.setAttribute('data-theme', currentTheme);
+      let darkMode = currentTheme === 'dark';
+
+      function applyTheme(theme){
+        currentTheme = theme;
+        document.documentElement.setAttribute('data-theme', theme);
+        darkMode = theme === 'dark';
+        localStorage.setItem('raed_theme', theme);
+        if(themeMeta) themeMeta.setAttribute('content', darkMode ? '#060F1E' : '#0B63F6');
+        if(reduceMotion && typeof drawCanvasOnce === 'function') drawCanvasOnce();
+      }
+      $('#themeToggle').addEventListener('click', () => {
+        applyTheme(document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark');
+      });
+      if(themeMeta) themeMeta.setAttribute('content', darkMode ? '#060F1E' : '#0B63F6');
+
+      /* ===== Preloader ===== */
+      const preloader = $('#preloader');
+      function hidePreloader(){ preloader.classList.add('hidden'); }
+      window.addEventListener('load', () => setTimeout(hidePreloader, 450));
+      setTimeout(hidePreloader, 2600);
+
+      /* ===== Header / Mobile Nav / Scroll ===== */
+      const header = $('#siteHeader');
+      const nav = $('#mainNav');
+      const menuBtn = $('#menuBtn');
+      const backToTop = $('#backToTop');
+      const scrollProgress = $('#scrollProgress');
+
+      menuBtn.addEventListener('click', () => {
+        const open = nav.classList.toggle('open');
+        menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      });
+
+      $$('.nav a').forEach(a => {
+        a.addEventListener('click', () => {
+          nav.classList.remove('open');
+          menuBtn.setAttribute('aria-expanded', 'false');
+        });
+      });
+
+      document.addEventListener('click', (e) => {
+        if(nav.classList.contains('open') && !e.target.closest('.header-inner')){
+          nav.classList.remove('open');
+          menuBtn.setAttribute('aria-expanded', 'false');
+        }
+      });
+
+      let ticking = false;
+      function onScroll(){
+        if(ticking) return;
+        ticking = true;
+        requestAnimationFrame(() => {
+          const y = window.scrollY || window.pageYOffset;
+          const docH = document.documentElement.scrollHeight - window.innerHeight;
+          const p = docH > 0 ? (y / docH) * 100 : 0;
+          scrollProgress.style.width = p + '%';
+          header.classList.toggle('scrolled', y > 10);
+          backToTop.classList.toggle('show', y > 620);
+          ticking = false;
+        });
+      }
+      window.addEventListener('scroll', onScroll, { passive:true });
+      onScroll();
+      backToTop.addEventListener('click', () => window.scrollTo({ top:0, behavior:'smooth' }));
+
+      /* ===== Canvas Particles ===== */
+      const canvas = $('#energyCanvas');
+      const hero = $('#home');
+      let ctx = null, particles = [], cw = 0, ch = 0, rafId = null, canvasVisible = true;
+
+      function resizeCanvas(){
+        if(!canvas || !hero) return;
+        const rect = hero.getBoundingClientRect();
+        const dpr = Math.min(window.devicePixelRatio || 1, 2);
+        cw = Math.max(1, rect.width);
+        ch = Math.max(1, rect.height);
+        canvas.width = Math.floor(cw * dpr);
+        canvas.height = Math.floor(ch * dpr);
+        ctx = canvas.getContext('2d');
+        if(!ctx) return;
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        const count = Math.min(70, Math.max(24, Math.floor((cw * ch) / 22000)));
+        particles = Array.from({ length: count }, () => ({
+          x: Math.random() * cw,
+          y: Math.random() * ch,
+          vx: (Math.random() - 0.5) * 0.35,
+          vy: (Math.random() - 0.5) * 0.35,
+          r: Math.random() * 1.8 + 0.7
+        }));
+      }
+
+      function drawCanvas(){
+        if(!ctx) return;
+        ctx.clearRect(0, 0, cw, ch);
+        const base = darkMode ? '22,199,245' : '11,99,246';
+        for(let i = 0; i < particles.length; i++){
+          const p = particles[i];
+          if(!reduceMotion){
+            p.x += p.vx; p.y += p.vy;
+            if(p.x < 0 || p.x > cw) p.vx *= -1;
+            if(p.y < 0 || p.y > ch) p.vy *= -1;
+          }
+          ctx.beginPath();
+          ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+          ctx.fillStyle = `rgba(${base},${darkMode ? 0.55 : 0.35})`;
+          ctx.fill();
+
+          for(let j = i + 1; j < particles.length; j++){
+            const q = particles[j];
+            const dx = p.x - q.x, dy = p.y - q.y;
+            const d = Math.sqrt(dx * dx + dy * dy);
+            if(d < 130){
+              ctx.beginPath();
+              ctx.moveTo(p.x, p.y);
+              ctx.lineTo(q.x, q.y);
+              ctx.strokeStyle = `rgba(${base},${(1 - d / 130) * (darkMode ? 0.22 : 0.14)})`;
+              ctx.lineWidth = 1;
+              ctx.stroke();
+            }
+          }
+        }
+      }
+
+      function drawCanvasOnce(){ if(ctx) drawCanvas(); }
+
+      function canvasLoop(){
+        if(!canvasVisible) return;
+        drawCanvas();
+        rafId = requestAnimationFrame(canvasLoop);
+      }
+
+      function startCanvas(){
+        resizeCanvas();
+        if(reduceMotion){ drawCanvasOnce(); return; }
+        cancelAnimationFrame(rafId);
+        canvasLoop();
+      }
+
+      if(canvas){
+        startCanvas();
+        let resizeTimer = null;
+        window.addEventListener('resize', () => {
+          clearTimeout(resizeTimer);
+          resizeTimer = setTimeout(() => {
+            resizeCanvas();
+            if(reduceMotion) drawCanvasOnce();
+          }, 180);
+        });
+        document.addEventListener('visibilitychange', () => {
+          canvasVisible = !document.hidden;
+          if(canvasVisible && !reduceMotion){ cancelAnimationFrame(rafId); canvasLoop(); }
+          else cancelAnimationFrame(rafId);
+        });
+      }
+
+      /* ===== Tilt ===== */
+      const tiltEl = $('.tilt');
+      if(tiltEl && !reduceMotion && window.matchMedia && window.matchMedia('(hover: hover)').matches){
+        tiltEl.addEventListener('mousemove', (e) => {
+          const r = tiltEl.getBoundingClientRect();
+          const px = (e.clientX - r.left) / r.width - 0.5;
+          const py = (e.clientY - r.top) / r.height - 0.5;
+          tiltEl.style.transition = 'transform .1s ease-out';
+          tiltEl.style.transform = `perspective(900px) rotateY(${px * 7}deg) rotateX(${-py * 7}deg)`;
+        });
+        tiltEl.addEventListener('mouseleave', () => {
+          tiltEl.style.transition = 'transform .5s ease';
+          tiltEl.style.transform = '';
+        });
+      }
+
+      /* ===== Reveal & Counters ===== */
+      const revealEls = $$('.reveal');
+      if('IntersectionObserver' in window && !reduceMotion){
+        const revealObs = new IntersectionObserver((entries) => {
+          entries.forEach(entry => {
+            if(entry.isIntersecting){
+              entry.target.classList.add('visible');
+              revealObs.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.10, rootMargin: '0px 0px -30px 0px' });
+        revealEls.forEach(el => revealObs.observe(el));
+      } else {
+        revealEls.forEach(el => el.classList.add('visible'));
+      }
+
+      function animateCounter(el){
+        const target = parseFloat(el.dataset.count || '0');
+        const start = parseFloat(el.dataset.start || '0');
+        const suffix = el.dataset.suffix || '';
+        const duration = 1300;
+        const t0 = performance.now();
+        function tick(t){
+          const p = Math.min(1, (t - t0) / duration);
+          const ease = 1 - Math.pow(1 - p, 3);
+          const val = Math.round(start + (target - start) * ease);
+          el.textContent = val + suffix;
+          if(p < 1) requestAnimationFrame(tick);
+          else el.textContent = target + suffix;
+        }
+        requestAnimationFrame(tick);
+      }
+
+      const counters = $$('[data-count]');
+      if(counters.length){
+        if('IntersectionObserver' in window && !reduceMotion){
+          const cObs = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+              if(entry.isIntersecting){
+                animateCounter(entry.target);
+                cObs.unobserve(entry.target);
+              }
+            });
+          }, { threshold: 0.5 });
+          counters.forEach(el => cObs.observe(el));
+        } else {
+          counters.forEach(el => el.textContent = (el.dataset.count || '') + (el.dataset.suffix || ''));
+        }
+      }
+
+      /* ===== Active Nav ===== */
+      const navLinks = $$('.nav a');
+      const sectionIds = navLinks.map(a => a.getAttribute('href')).filter(h => h && h.startsWith('#')).map(h => h.slice(1));
+      const sections = sectionIds.map(id => document.getElementById(id)).filter(Boolean);
+      if('IntersectionObserver' in window && sections.length){
+        const navObs = new IntersectionObserver((entries) => {
+          entries.forEach(entry => {
+            if(entry.isIntersecting){
+              const id = entry.target.id;
+              navLinks.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + id));
+            }
+          });
+        }, { rootMargin: '-42% 0px -52% 0px', threshold: 0 });
+        sections.forEach(sec => navObs.observe(sec));
+      }
+
+      /* ===== Modals ===== */
+      const productModal = $('#productModal');
+      const successModal = $('#successModal');
+
+      function openModal(modal){
+        modal.classList.add('open');
+        modal.setAttribute('aria-hidden', 'false');
+        document.body.style.overflow = 'hidden';
+        const closeBtn = modal.querySelector('[data-close-modal]');
+        if(closeBtn) setTimeout(() => closeBtn.focus(), 60);
+      }
+      function closeModal(modal){
+        modal.classList.remove('open');
+        modal.setAttribute('aria-hidden', 'true');
+        if(!document.querySelector('.modal.open')) document.body.style.overflow = '';
+      }
+
+      $$('.modal-backdrop').forEach(b => b.addEventListener('click', () => closeModal(b.closest('.modal'))));
+      $$('[data-close-modal]').forEach(b => b.addEventListener('click', () => closeModal(b.closest('.modal'))));
+
+      document.addEventListener('keydown', (e) => {
+        if(e.key === 'Escape'){
+          const open = document.querySelector('.modal.open');
+          if(open){ closeModal(open); return; }
+          if(nav.classList.contains('open')){
+            nav.classList.remove('open');
+            menuBtn.setAttribute('aria-expanded', 'false');
+          }
+        }
+      });
+
+      /* ===== Products ===== */
+      const products = {
+        inverter1500: {
+          title: 'عاكس موجة جيب نقية 1500W',
+          category: 'عاكسات وشواحن',
+          image: 'inverters-ups.jpg',
+          pos: '26% 52%',
+          desc: 'عاكس إلكتروني بقدرة 1500W وشاشة عرض رقمية، مناسب لتشغيل الأجهزة المنزلية والمكتبية الحساسة بموجة جيب نقية.',
+          specs: [
+            ['القدرة', '1500W'],
+            ['الفولتية', '12V / 220V'],
+            ['الموجة', 'Pure Sine Wave'],
+            ['الشاشة', 'LCD'],
+            ['الاستخدام', 'منازل، محلات، مكاتب']
+          ],
+          features: ['حماية من الحمل الزائد', 'تبريد فعال', 'مناسبة للأجهزة الحساسة', 'خدمة صيانة متخصصة'],
+          deviceOption: 'عاكس كهربائي (Inverter)'
+        },
+        upsVertical: {
+          title: 'جهاز UPS عمودي بشاشة LCD',
+          category: 'أجهزة UPS',
+          image: 'inverters-ups.jpg',
+          pos: '78% 42%',
+          desc: 'جهاز UPS بموجة جيب نقية وتصميم عمودي أنيق، يوفر حماية للأجهزة من انقطاع التيار وتقلبات الفولتية.',
+          specs: [
+            ['النوع', 'UPS / Inverter'],
+            ['الموجة', 'Pure Sine Wave'],
+            ['الفولتية', '220V'],
+            ['الشاشة', 'LCD'],
+            ['الاستخدام', 'حماية الأجهزة الحساسة']
+          ],
+          features: ['حماية من انقطاع التيار', 'شاشة عرض واضحة', 'تصميم عمودي موفر للمساحة', 'صيانة متخصصة'],
+          deviceOption: 'جهاز UPS'
+        },
+        stabilizerAuto: {
+          title: 'رافعة قدرة أوتوماتيكية',
+          category: 'رافعات قدرة',
+          image: 'stabilizers.jpg',
+          pos: '78% 50%',
+          desc: 'رافعة قدرة (Automatic Voltage Stabilizer) لتنظيم الجهد الكهربائي وحماية الأجهزة من تقلبات التيار مع تبريد بمراوح.',
+          specs: [
+            ['المدخل', '140V AC'],
+            ['المخرج', '220V AC'],
+            ['التردد', '50Hz'],
+            ['التبريد', 'مراوح تبريد'],
+            ['النوع', 'Automatic Voltage Stabilizer']
+          ],
+          features: ['تنظيم الجهد الكهربائي', 'حماية من الارتفاع والانخفاض', 'شاشة عرض رقمية', 'تبريد فعال'],
+          deviceOption: 'رافعة قدرة / منظم فولتية (Stabilizer)'
+        },
+        stabilizerDigital: {
+          title: 'منظم فولتية رقمي',
+          category: 'رافعات قدرة',
+          image: 'stabilizers.jpg',
+          pos: '26% 52%',
+          desc: 'منظم فولتية بشاشة رقمية لمراقبة الجهد الكهربائي وحماية الأجهزة الحساسة من الارتفاع والانخفاض.',
+          specs: [
+            ['النوع', 'منظم فولتية'],
+            ['الشاشة', 'رقمية'],
+            ['الحماية', 'ضد تقلبات الجهد'],
+            ['القدرة', 'قدرات متنوعة'],
+            ['الاستخدام', 'أجهزة منزلية ومكتبية']
+          ],
+          features: ['عرض رقمي للفولتية', 'حماية الأجهزة الحساسة', 'تصميم متين', 'صيانة متخصصة'],
+          deviceOption: 'رافعة قدرة / منظم فولتية (Stabilizer)'
+        }
+      };
+
+      const productModalContent = $('#productModalContent');
+      function openProductModal(id){
+        const p = products[id];
+        if(!p) return;
+        const waMsg = encodeURIComponent(`مرحبا، أرغب بالاستفسار عن: ${p.title}`);
+        productModalContent.innerHTML = `
+          <div class="product-modal-grid">
+            <div class="product-modal-media">
+              <img src="${p.image}" style="object-position:${p.pos}" alt="${escapeHtml(p.title)}" />
+            </div>
+            <div class="product-modal-content">
+              <span class="kicker">${escapeHtml(p.category)}</span>
+              <h3>${escapeHtml(p.title)}</h3>
+              <p>${escapeHtml(p.desc)}</p>
+
+              <table class="spec-table">
+                <tbody>
+                  ${p.specs.map(([k,v]) => `<tr><th>${escapeHtml(k)}</th><td>${escapeHtml(v)}</td></tr>`).join('')}
+                </tbody>
+              </table>
+
+              <ul class="modal-features">
+                ${p.features.map(f => `<li><svg class="icon"><use href="#i-check"/></svg> ${escapeHtml(f)}</li>`).join('')}
+              </ul>
+
+              <div class="modal-actions">
+                <a class="btn btn-whatsapp" href="https://wa.me/${WHATSAPP}?text=${waMsg}" target="_blank" rel="noopener">
+                  <svg class="icon"><use href="#i-message"/></svg> استفسر عبر واتساب
+                </a>
+                <a class="btn btn-primary" href="tel:+9647801276019">
+                  <svg class="icon"><use href="#i-phone"/></svg> اتصل الآن
+                </a>
+                <button class="btn btn-outline" type="button" data-device="${escapeHtml(p.deviceOption)}">
+                  <svg class="icon"><use href="#i-wrench"/></svg> طلب صيانة
+                </button>
+              </div>
+            </div>
+          </div>
+        `;
+        openModal(productModal);
+      }
+
+      $$('[data-product]').forEach(btn => {
+        btn.addEventListener('click', () => openProductModal(btn.dataset.product));
+      });
+
+      /* Filter */
+      const filterBtns = $$('.filter-btn');
+      const productCards = $$('.product-card');
+      filterBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+          const f = btn.dataset.filter;
+          filterBtns.forEach(b => {
+            const active = b === btn;
+            b.classList.toggle('active', active);
+            b.setAttribute('aria-pressed', active ? 'true' : 'false');
+          });
+          productCards.forEach(card => {
+            const show = f === 'all' || card.dataset.category === f;
+            card.classList.toggle('hide', !show);
+            if(show) card.classList.add('visible');
+          });
+        });
+      });
+
+      /* ===== Service device delegation ===== */
+      const fields = {
+        name: $('#customerName'),
+        phone: $('#customerPhone'),
+        deviceType: $('#deviceType'),
+        brand: $('#deviceBrand'),
+        model: $('#deviceModel'),
+        serial: $('#serialNumber'),
+        serviceType: $('#serviceType'),
+        issue: $('#issueDescription'),
+        notes: $('#extraNotes')
+      };
+
+      document.addEventListener('click', (e) => {
+        const btn = e.target.closest('[data-device]');
+        if(!btn) return;
+        const val = btn.getAttribute('data-device');
+        if(!val) return;
+        if(!Array.from(fields.deviceType.options).some(o => o.value === val)) return;
+        fields.deviceType.value = val;
+        if(productModal.classList.contains('open')) closeModal(productModal);
+        showStep(1);
+        clearWizardError();
+        updateLive();
+        document.getElementById('repair').scrollIntoView({ behavior:'smooth', block:'start' });
+        showToast('تم اختيار نوع الجهاز: ' + val);
+      });
+
+      /* ===== Calculator ===== */
+      const defaultAppliances = [
+        { id:'led', name:'مصباح LED', watts:10, emoji:'💡', qty:4 },
+        { id:'tv', name:'تلفزيون', watts:100, emoji:'📺', qty:1 },
+        { id:'fridge', name:'ثلاجة', watts:200, emoji:'🧊', qty:0 },
+        { id:'fan', name:'مروحة', watts:60, emoji:'🌀', qty:0 },
+        { id:'laptop', name:'لابتوب', watts:65, emoji:'💻', qty:1 },
+        { id:'router', name:'راوتر إنترنت', watts:10, emoji:'📶', qty:1 },
+        { id:'ac', name:'مكيف', watts:1500, emoji:'❄️', qty:0 },
+        { id:'pump', name:'مضخة ماء', watts:750, emoji:'💧', qty:0 }
+      ];
+      const defaultQty = {};
+      defaultAppliances.forEach(a => defaultQty[a.id] = a.qty);
+      const appliances = defaultAppliances.map(a => ({ ...a }));
+
+      const calcState = { custom:0, hours:4, voltage:12 };
+      const applianceList = $('#applianceList');
+      const customLoad = $('#customLoad');
+      const backupHours = $('#backupHours');
+      const hoursValue = $('#hoursValue');
+      const batteryVoltage = $('#batteryVoltage');
+      const resWatts = $('#resWatts');
+      const resVA = $('#resVA');
+      const resAh = $('#resAh');
+      const resAhNote = $('#resAhNote');
+      const calcGauge = $('#calcGauge');
+      const gaugePercent = $('#gaugePercent');
+      const gaugeLabel = $('#gaugeLabel');
+      const resRecommendation = $('#resRecommendation');
+
+      function renderAppliances(){
+        applianceList.innerHTML = appliances.map(a => `
+          <div class="appliance-row" data-id="${a.id}">
+            <div class="appliance-info">
+              <span class="appliance-emoji">${a.emoji}</span>
+              <div>
+                <strong>${escapeHtml(a.name)}</strong>
+                <small>${a.watts} W</small>
+              </div>
+            </div>
+            <div class="qty-control">
+              <button type="button" data-action="dec" aria-label="تقليل">−</button>
+              <span class="qty-val">${a.qty}</span>
+              <button type="button" data-action="inc" aria-label="زيادة">+</button>
+            </div>
+          </div>
+        `).join('');
+      }
+
+      function getRecommendation(va, totalW){
+        if(totalW === 0) return { title:'أضف أحمالاً لحساب التوصية', desc:'اختر الأجهزة وعددها من القائمة للحصول على توصية مناسبة.' };
+        if(va <= 600) return { title:'UPS / عاكس صغير', desc:'مناسب للأحمال الخفيفة مثل الراوتر واللابتوب والإضاءة.' };
+        if(va <= 1200) return { title:'عاكس 1000W تقريباً', desc:'مناسب للأجهزة المنزلية الأساسية مع هامش أمان.' };
+        if(va <= 2000) return { title:'عاكس 1500W – 2000W', desc:'مناسب للتلفزيون والثلاجة والمروحة مع هامش أمان.' };
+        if(va <= 3500) return { title:'عاكس 3000W أو أكثر', desc:'يناسب الأحمال المتوسطة مثل المكيفات الصغيرة والمضخات.' };
+        return { title:'حلول قدرة أكبر / رافعة قدرة', desc:'يفضل استشارة فنية لتحديد النظام المناسب.' };
+      }
+
+      function calculate(){
+        const totalW = appliances.reduce((sum, a) => sum + (a.qty * a.watts), 0) + calcState.custom;
+        const va = totalW > 0 ? Math.ceil((totalW / 0.8) * 1.25) : 0;
+        const ah = totalW > 0 ? Math.ceil((totalW * calcState.hours) / (calcState.voltage * 0.85 * 0.8)) : 0;
+        const rec = getRecommendation(va, totalW);
+        const percent = Math.min(100, Math.round((va / 3000) * 100));
+
+        resWatts.textContent = totalW.toLocaleString('en-US') + ' W';
+        resVA.textContent = va.toLocaleString('en-US') + ' VA';
+        resAh.textContent = ah.toLocaleString('en-US') + ' Ah';
+        resAhNote.textContent = `${calcState.hours} ساعات / ${calcState.voltage}V`;
+
+        calcGauge.style.setProperty('--p', percent);
+        gaugePercent.textContent = va > 3000 ? '+100%' : percent + '%';
+        gaugeLabel.textContent = va > 3000 ? 'أكثر من 3000VA' : 'من 3000VA';
+
+        resRecommendation.innerHTML = `<strong>${escapeHtml(rec.title)}</strong><p>${escapeHtml(rec.desc)}</p>`;
+        return { totalW, va, ah, hours: calcState.hours, voltage: calcState.voltage, rec };
+      }
+
+      applianceList.addEventListener('click', (e) => {
+        const btn = e.target.closest('button[data-action]');
+        if(!btn) return;
+        const row = btn.closest('.appliance-row');
+        if(!row) return;
+        const a = appliances.find(x => x.id === row.dataset.id);
+        if(!a) return;
+        if(btn.dataset.action === 'inc') a.qty = Math.min(20, a.qty + 1);
+        if(btn.dataset.action === 'dec') a.qty = Math.max(0, a.qty - 1);
+        row.querySelector('.qty-val').textContent = a.qty;
+        calculate();
+      });
+
+      customLoad.addEventListener('input', () => {
+        calcState.custom = Math.max(0, parseFloat(customLoad.value) || 0);
+        calculate();
+      });
+
+      backupHours.addEventListener('input', () => {
+        calcState.hours = parseInt(backupHours.value, 10) || 1;
+        hoursValue.textContent = `${calcState.hours} ${calcState.hours === 1 ? 'ساعة' : 'ساعات'}`;
+        calculate();
+      });
+
+      batteryVoltage.addEventListener('change', () => {
+        calcState.voltage = parseInt(batteryVoltage.value, 10) || 12;
+        calculate();
+      });
+
+      function resetCalculator(){
+        appliances.forEach(a => a.qty = defaultQty[a.id]);
+        calcState.custom = 0;
+        calcState.hours = 4;
+        calcState.voltage = 12;
+        customLoad.value = 0;
+        backupHours.value = 4;
+        hoursValue.textContent = '4 ساعات';
+        batteryVoltage.value = '12';
+        renderAppliances();
+        calculate();
+        showToast('تمت إعادة تعيين الحاسبة.');
+      }
+
+      $('#calcResetBtn').addEventListener('click', resetCalculator);
+
+      $('#calcWhatsAppBtn').addEventListener('click', () => {
+        const r = calculate();
+        const chosen = appliances.filter(a => a.qty > 0).map(a => `• ${a.name}: ${a.qty} × ${a.watts}W = ${a.qty * a.watts}W`);
+        if(calcState.custom > 0) chosen.push(`• حمل إضافي: ${calcState.custom}W`);
+        const msg =
+          `⚡ *حاسبة الطاقة — رائد للصناعات الإلكترونية*\n\n` +
+          `الأجهزة المختارة:\n${chosen.length ? chosen.join('\n') : '— لا توجد أجهزة —'}\n\n` +
+          `📊 إجمالي الحمل: ${r.totalW} W\n` +
+          `🔌 القدرة المطلوبة: ${r.va} VA\n` +
+          `🔋 سعة البطارية التقديرية: ${r.ah} Ah\n` +
+          `⏱️ مدة التشغيل: ${r.hours} ساعة\n` +
+          `🔌 فولتية البطارية: ${r.voltage}V\n` +
+          `💡 التوصية: ${r.rec.title}\n\n` +
+          `📍 النجف، شارع المدينة، عمود 16، داخل الفرع.`;
+        window.open(`https://wa.me/${WHATSAPP}?text=${encodeURIComponent(msg)}`, '_blank', 'noopener');
+      });
+
+      renderAppliances();
+      calculate();
+
+      /* ===== Repair Wizard ===== */
+      const STORAGE_KEY = 'raed_repair_requests_v2';
+      const statuses = ['تم الاستلام', 'قيد الفحص', 'قيد الصيانة', 'جاهز للاستلام', 'تم التسليم'];
+      const STATUS_CLASS = {
+        'تم الاستلام': 'st-received',
+        'قيد الفحص': 'st-checking',
+        'قيد الصيانة': 'st-repair',
+        'جاهز للاستلام': 'st-ready',
+        'تم التسليم': 'st-delivered'
+      };
+
+      const repairForm = $('#repairForm');
+      const wizardError = $('#wizardError');
+      const prevStepBtn = $('#prevStepBtn');
+      const nextStepBtn = $('#nextStepBtn');
+      const saveRequestBtn = $('#saveRequestBtn');
+      const saveWhatsAppBtn = $('#saveWhatsAppBtn');
+      const resetWizardBtn = $('#resetWizardBtn');
+      const live = {
+        id: $('#liveTicketId'),
+        name: $('#liveName'),
+        phone: $('#livePhone'),
+        deviceType: $('#liveDeviceType'),
+        model: $('#liveModel'),
+        service: $('#liveService'),
+        issue: $('#liveIssue'),
+        notes: $('#liveNotes')
+      };
+      const ticketImageWrap = $('#ticketImageWrap');
+      const ticketImage = $('#ticketImage');
+      const uploadBox = $('#uploadBox');
+      const deviceImage = $('#deviceImage');
+      const uploadPreview = $('#uploadPreview');
+      const previewImg = $('#previewImg');
+      const imageName = $('#imageName');
+      const removeImageBtn = $('#removeImageBtn');
+
+      const savedList = $('#savedList');
+      const requestsCount = $('#requestsCount');
+      const clearAllBtn = $('#clearAllBtn');
+      const savedSearch = $('#savedSearch');
+      const savedStatusFilter = $('#savedStatusFilter');
+      const trackInput = $('#trackInput');
+      const trackBtn = $('#trackBtn');
+      const trackResult = $('#trackResult');
+      const successContent = $('#successContent');
+
+      const repairState = { step: 1, imageData: '', imageStore: '', imageName: '' };
+
+      function getRequests(){
+        try{ return JSON.parse(localStorage.getItem(STORAGE_KEY) || '[]'); }
+        catch(e){ return []; }
+      }
+      function saveRequests(list){
+        try{ localStorage.setItem(STORAGE_KEY, JSON.stringify(list)); return true; }
+        catch(e){ return false; }
+      }
+
+      function generateTicketId(){
+        const year = new Date().getFullYear();
+        const existing = getRequests();
+        let id = '';
+        for(let i = 0; i < 20; i++){
+          const rand = Math.floor(1000 + Math.random() * 9000);
+          id = `RAED-${year}-${rand}`;
+          if(!existing.some(r => r.id === id)) break;
+        }
+        return id;
+      }
+
+      function showStep(n){
+        repairState.step = Math.max(1, Math.min(3, n));
+        $$('.wizard-step').forEach(el => el.classList.toggle('active', Number(el.dataset.step) === repairState.step));
+        $$('.step').forEach(el => {
+          const s = Number(el.dataset.step);
+          el.classList.toggle('active', s === repairState.step);
+          el.classList.toggle('done', s < repairState.step);
+        });
+        prevStepBtn.disabled = repairState.step === 1;
+        nextStepBtn.hidden = repairState.step === 3;
+        saveRequestBtn.hidden = repairState.step !== 3;
+        saveWhatsAppBtn.hidden = repairState.step !== 3;
+      }
+
+      function updateLive(){
+        live.name.textContent = fields.name.value.trim() || '—';
+        live.phone.textContent = fields.phone.value.trim() || '—';
+        live.deviceType.textContent = fields.deviceType.value || '—';
+        const bm = [fields.brand.value.trim(), fields.model.value.trim(), fields.serial.value.trim()].filter(Boolean).join(' / ');
+        live.model.textContent = bm || '—';
+        live.service.textContent = fields.serviceType.value || '—';
+        const issueFull = fields.issue.value.trim();
+        live.issue.textContent = truncate(issueFull, 90) || '—';
+        live.issue.title = issueFull;
+        live.notes.textContent = truncate(fields.notes.value.trim(), 70) || '—';
+      }
+
+      Object.values(fields).forEach(el => {
+        el.addEventListener('input', updateLive);
+        el.addEventListener('change', updateLive);
+      });
+
+      function showWizardError(msg){
+        wizardError.textContent = msg;
+        wizardError.classList.add('show');
+      }
+      function clearWizardError(){
+        wizardError.textContent = '';
+        wizardError.classList.remove('show');
+      }
+
+      function validateStep1(){
+        const name = fields.name.value.trim();
+        const phone = fields.phone.value.trim();
+        if(name.length < 2) return { ok:false, msg:'يرجى إدخال اسم العميل (حرفين على الأقل).', field: fields.name };
+        const digits = phone.replace(/[^0-9]/g, '');
+        if(digits.length < 7) return { ok:false, msg:'يرجى إدخال رقم هاتف صحيح.', field: fields.phone };
+        return { ok:true };
+      }
+      function validateStep2(){
+        if(!fields.deviceType.value) return { ok:false, msg:'يرجى اختيار نوع الجهاز الذي يحتاج إلى صيانة.', field: fields.deviceType };
+        if(!fields.serviceType.value) return { ok:false, msg:'يرجى اختيار نوع الخدمة المطلوبة.', field: fields.serviceType };
+        return { ok:true };
+      }
+      function validateStep3(){
+        const issue = fields.issue.value.trim();
+        if(issue.length < 5) return { ok:false, msg:'يرجى كتابة وصف العطل أو المشكلة (5 أحرف على الأقل).', field: fields.issue };
+        return { ok:true };
+      }
+
+      function validateCurrent(){
+        const res = repairState.step === 1 ? validateStep1() : repairState.step === 2 ? validateStep2() : validateStep3();
+        if(!res.ok){
+          showWizardError(res.msg);
+          if(res.field) res.field.focus();
+          return false;
+        }
+        clearWizardError();
+        return true;
+      }
+
+      function validateAll(){
+        const r1 = validateStep1();
+        if(!r1.ok){ showStep(1); showWizardError(r1.msg); if(r1.field) r1.field.focus(); return false; }
+        const r2 = validateStep2();
+        if(!r2.ok){ showStep(2); showWizardError(r2.msg); if(r2.field) r2.field.focus(); return false; }
+        const r3 = validateStep3();
+        if(!r3.ok){ showStep(3); showWizardError(r3.msg); if(r3.field) r3.field.focus(); return false; }
+        clearWizardError();
+        return true;
+      }
+
+      prevStepBtn.addEventListener('click', () => {
+        clearWizardError();
+        showStep(repairState.step - 1);
+      });
+      nextStepBtn.addEventListener('click', () => {
+        if(validateCurrent()) showStep(repairState.step + 1);
+      });
+      repairForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        if(repairState.step < 3){ if(validateCurrent()) showStep(repairState.step + 1); }
+        else saveCurrent(false);
+      });
+
+      function compressImage(file, maxW, quality){
+        maxW = maxW || 900; quality = quality || 0.68;
+        return new Promise((resolve, reject) => {
+          const reader = new FileReader();
+          reader.onload = () => {
+            const img = new Image();
+            img.onload = () => {
+              let w = img.width, h = img.height;
+              if(w > maxW){ h = Math.round(h * maxW / w); w = maxW; }
+              const c = document.createElement('canvas');
+              c.width = w; c.height = h;
+              const cx = c.getContext('2d');
+              cx.fillStyle = '#fff';
+              cx.fillRect(0, 0, w, h);
+              cx.drawImage(img, 0, 0, w, h);
+              resolve(c.toDataURL('image/jpeg', quality));
+            };
+            img.onerror = () => reject(new Error('img'));
+            img.src = reader.result;
+          };
+          reader.onerror = () => reject(new Error('read'));
+          reader.readAsDataURL(file);
+        });
+      }
+
+      deviceImage.addEventListener('change', async () => {
+        const file = deviceImage.files && deviceImage.files[0];
+        if(!file) return;
+        if(!file.type.startsWith('image/')){
+          showWizardError('يرجى اختيار ملف صورة صالح.');
+          deviceImage.value = '';
+          return;
+        }
+        if(file.size > 5 * 1024 * 1024){
+          showWizardError('حجم الصورة أكبر من 5MB.');
+          deviceImage.value = '';
+          return;
+        }
+        try{
+          const data = await compressImage(file);
+          repairState.imageData = data;
+          repairState.imageStore = data.length <= 600000 ? data : '';
+          repairState.imageName = file.name;
+          previewImg.src = data;
+          imageName.textContent = file.name;
+          uploadPreview.hidden = false;
+          uploadBox.classList.add('has-image');
+          ticketImage.src = data;
+          ticketImageWrap.hidden = false;
+          clearWizardError();
+          if(!repairState.imageStore) showToast('الصورة كبيرة؛ ستظهر للمعاينة لكن لن تُحفظ مع الطلب.');
+        }catch(err){
+          showWizardError('تعذر معالجة الصورة، حاول مرة أخرى.');
+        }
+      });
+
+      removeImageBtn.addEventListener('click', () => {
+        repairState.imageData = '';
+        repairState.imageStore = '';
+        repairState.imageName = '';
+        deviceImage.value = '';
+        previewImg.removeAttribute('src');
+        imageName.textContent = '';
+        uploadPreview.hidden = true;
+        uploadBox.classList.remove('has-image');
+        ticketImage.removeAttribute('src');
+        ticketImageWrap.hidden = true;
+        updateLive();
+        showToast('تمت إزالة الصورة.');
+      });
+
+      function buildRequest(){
+        return {
+          id: generateTicketId(),
+          createdAt: new Date().toISOString(),
+          createdAtLabel: new Date().toLocaleString('ar-IQ'),
+          name: fields.name.value.trim(),
+          phone: fields.phone.value.trim(),
+          deviceType: fields.deviceType.value,
+          brand: fields.brand.value.trim(),
+          model: fields.model.value.trim(),
+          serial: fields.serial.value.trim(),
+          serviceType: fields.serviceType.value,
+          issue: fields.issue.value.trim(),
+          notes: fields.notes.value.trim(),
+          image: repairState.imageStore || '',
+          status: statuses[0],
+          history: [{ status: statuses[0], at: new Date().toISOString() }]
+        };
+      }
+
+      function persistRequest(req){
+        let list = getRequests();
+        list.unshift(req);
+        let ok = saveRequests(list);
+        if(!ok && req.image){
+          req.image = '';
+          list = getRequests();
+          list.unshift(req);
+          ok = saveRequests(list);
+          if(ok) showToast('تم حفظ الطلب بدون الصورة لامتلاء مساحة التخزين.');
+        }
+        if(!ok) showToast('تعذر الحفظ: مساحة التخزين ممتلئة.');
+        return ok;
+      }
+
+      function buildWhatsAppMessage(req){
+        const bm = [req.brand, req.model].filter(Boolean).join(' / ');
+        return (
+          `🛠️ *طلب صيانة — رائد للصناعات الإلكترونية*\n` +
+          `رقم الطلب: ${req.id}\n` +
+          `التاريخ: ${req.createdAtLabel || ''}\n\n` +
+          `👤 الاسم: ${req.name}\n` +
+          `📞 الهاتف: ${req.phone}\n` +
+          `⚡ نوع الجهاز: ${req.deviceType}\n` +
+          (bm ? `🏷️ الماركة/الموديل: ${bm}\n` : '') +
+          (req.serial ? `🔢 الرقم التسلسلي: ${req.serial}\n` : '') +
+          `🛠️ نوع الخدمة: ${req.serviceType}\n` +
+          `📝 وصف العطل: ${req.issue}\n` +
+          (req.notes ? `📌 ملاحظات: ${req.notes}\n` : '') +
+          (req.status ? `📊 الحالة: ${req.status}\n` : '') +
+          `\n📍 الموقع: النجف، شارع المدينة، عمود 16، داخل الفرع.`
+        );
+      }
+
+      function openWhatsAppForRequest(req){
+        window.open(`https://wa.me/${WHATSAPP}?text=${encodeURIComponent(buildWhatsAppMessage(req))}`, '_blank', 'noopener');
+      }
+
+      function saveCurrent(sendWhatsApp){
+        if(!validateAll()) return;
+        const req = buildRequest();
+        if(!persistRequest(req)) return;
+        resetRepairForm();
+        renderSaved();
+        if(sendWhatsApp) openWhatsAppForRequest(req);
+        openSuccessModal(req);
+      }
+
+      saveRequestBtn.addEventListener('click', () => saveCurrent(false));
+      saveWhatsAppBtn.addEventListener('click', () => saveCurrent(true));
+
+      function resetRepairForm(){
+        repairForm.reset();
+        repairState.imageData = '';
+        repairState.imageStore = '';
+        repairState.imageName = '';
+        deviceImage.value = '';
+        previewImg.removeAttribute('src');
+        imageName.textContent = '';
+        uploadPreview.hidden = true;
+        uploadBox.classList.remove('has-image');
+        ticketImage.removeAttribute('src');
+        ticketImageWrap.hidden = true;
+        clearWizardError();
+        showStep(1);
+        live.id.textContent = 'RAED-NEW';
+        updateLive();
+      }
+      resetWizardBtn.addEventListener('click', () => {
+        resetRepairForm();
+        showToast('تم تفريغ النموذج.');
+      });
+
+      /* ===== Success Modal ===== */
+      function openSuccessModal(req){
+        const bm = [req.brand, req.model].filter(Boolean).join(' / ');
+        successContent.innerHTML = `
+          <div class="success-icon"><svg class="icon"><use href="#i-check"/></svg></div>
+          <h3 id="successTitle">تم حفظ طلب الصيانة بنجاح</h3>
+          <p class="success-sub">احتفظ برقم الطلب لمتابعة حالة جهازك.</p>
+          <div class="success-id">${escapeHtml(req.id)}</div>
+          <div class="success-rows">
+            <div class="success-row"><span>اسم العميل</span><span>${escapeHtml(req.name)}</span></div>
+            <div class="success-row"><span>رقم الهاتف</span><span class="ltr">${escapeHtml(req.phone)}</span></div>
+            <div class="success-row"><span>نوع الجهاز</span><span>${escapeHtml(req.deviceType)}</span></div>
+            ${bm ? `<div class="success-row"><span>الماركة / الموديل</span><span>${escapeHtml(bm)}</span></div>` : ''}
+            <div class="success-row"><span>نوع الخدمة</span><span>${escapeHtml(req.serviceType)}</span></div>
+            <div class="success-row"><span>الحالة</span><span>${escapeHtml(req.status)}</span></div>
+          </div>
+          <div class="success-actions">
+            <button class="btn btn-primary" type="button" data-success="print"><svg class="icon"><use href="#i-print"/></svg> طباعة البطاقة</button>
+            <button class="btn btn-whatsapp" type="button" data-success="wa"><svg class="icon"><use href="#i-send"/></svg> إرسال عبر واتساب</button>
+            <button class="btn btn-outline" type="button" data-success="copy"><svg class="icon"><use href="#i-copy"/></svg> نسخ رقم الطلب</button>
+            <button class="btn btn-outline" type="button" data-success="close">إغلاق</button>
+          </div>
+          <p class="success-note">تم حفظ الطلب محلياً على هذا المتصفح. يمكنك متابعته من قسم «تتبع طلب الصيانة».</p>
+        `;
+        successContent.querySelector('[data-success="print"]').addEventListener('click', () => printTicket(req));
+        successContent.querySelector('[data-success="wa"]').addEventListener('click', () => openWhatsAppForRequest(req));
+        successContent.querySelector('[data-success="copy"]').addEventListener('click', () => copyText(req.id));
+        successContent.querySelector('[data-success="close"]').addEventListener('click', () => closeModal(successModal));
+        openModal(successModal);
+      }
+
+      /* ===== Copy ===== */
+      async function copyText(text){
+        try{
+          if(navigator.clipboard && navigator.clipboard.writeText){
+            await navigator.clipboard.writeText(text);
+            showToast('تم النسخ.');
+            return;
+          }
+          throw new Error('no clipboard');
+        }catch(e){
+          const ta = document.createElement('textarea');
+          ta.value = text;
+          ta.style.position = 'fixed';
+          ta.style.opacity = '0';
+          document.body.appendChild(ta);
+          ta.select();
+          try{ document.execCommand('copy'); showToast('تم النسخ.'); }
+          catch(err){ showToast('تعذر النسخ.'); }
+          ta.remove();
+        }
+      }
+
+      /* ===== Print Ticket ===== */
+      function printTicket(req){
+        const w = window.open('', '_blank', 'width=820,height=920');
+        if(!w){ showToast('يرجى السماح بالنوافذ المنبثقة للطباعة.'); return; }
+        const bm = [req.brand, req.model].filter(Boolean).join(' / ');
+        const rows = [
+          ['اسم العميل', req.name],
+          ['رقم الهاتف', req.phone],
+          ['نوع الجهاز', req.deviceType],
+          ['الماركة / الموديل', bm],
+          ['الرقم التسلسلي', req.serial],
+          ['نوع الخدمة', req.serviceType],
+          ['وصف العطل', req.issue],
+          ['ملاحظات', req.notes]
+        ].filter(r => r[1]).map(([k, v]) => `<tr><th>${escapeHtml(k)}</th><td>${escapeHtml(v)}</td></tr>`).join('');
+
+        const html = `<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>بطاقة صيانة ${escapeHtml(req.id)}</title>
+<style>
+  body{font-family:Tahoma,Arial,sans-serif;background:#fff;color:#0B1B33;margin:0;padding:26px;}
+  .ticket{max-width:720px;margin:auto;border:2px solid #0B63F6;border-radius:18px;padding:24px;}
+  .head{display:flex;justify-content:space-between;align-items:center;gap:12px;border-bottom:2px solid #E2EAF7;padding-bottom:14px;margin-bottom:16px;}
+  h1{font-size:20px;margin:0 0 4px;}
+  .sub{font-size:12px;color:#5A6B85;}
+  .id{background:#0B63F6;color:#fff;padding:6px 12px;border-radius:999px;font-size:13px;font-weight:bold;direction:ltr;white-space:nowrap;}
+  .meta{font-size:13px;margin-bottom:10px;}
+  .status{display:inline-block;background:#EAFBF2;color:#128C4A;padding:3px 10px;border-radius:999px;font-size:12px;font-weight:bold;}
+  table{width:100%;border-collapse:collapse;margin-top:10px;}
+  th,td{padding:10px;border:1px solid #E2EAF7;text-align:right;font-size:14px;vertical-align:top;}
+  th{background:#F4F8FF;width:150px;font-weight:bold;}
+  img{max-width:100%;max-height:180px;border-radius:10px;margin-top:10px;border:1px solid #E2EAF7;}
+  .foot{margin-top:18px;padding-top:12px;border-top:1px dashed #B9CDEA;font-size:12px;color:#5A6B85;line-height:1.9;}
+  @media print{body{padding:0;} .ticket{border-color:#0B63F6;}}
+</style>
+</head>
+<body>
+  <div class="ticket">
+    <div class="head">
+      <div>
+        <h1>رائد للصناعات الإلكترونية</h1>
+        <div class="sub">بيع وصيانة العاكسات والشاحنات ورافعات القدرة وأجهزة UPS — منذ 1995</div>
+      </div>
+      <span class="id">${escapeHtml(req.id)}</span>
+    </div>
+    <div class="meta">
+      تاريخ الطلب: ${escapeHtml(req.createdAtLabel || '')} — الحالة الحالية: <span class="status">${escapeHtml(req.status || '')}</span>
+    </div>
+    <table>${rows}</table>
+    ${req.image ? `<img src="${req.image}" alt="صورة الجهاز">` : ''}
+    <div class="foot">
+      📍 النجف، شارع المدينة، عمود 16، داخل الفرع<br>
+      📞 07801276019 — إدارة: رائد عبد الأمير الخاقاني
+    </div>
+  </div>
+  <script>window.onload=function(){window.print();};<\/script>
+</body>
+</html>`;
+
+        w.document.open();
+        w.document.write(html);
+        w.document.close();
+      }
+
+      /* ===== Saved List ===== */
+      let savedSearchTerm = '';
+      let savedStatus = 'all';
+
+      function renderSaved(){
+        const all = getRequests();
+        requestsCount.textContent = all.length;
+
+        const term = savedSearchTerm.trim().toLowerCase();
+        const list = all.filter(req => {
+          const matchStatus = savedStatus === 'all' || req.status === savedStatus;
+          const bm = [req.brand, req.model, req.serial].filter(Boolean).join(' ').toLowerCase();
+          const hay = [req.id, req.name, req.phone, req.deviceType, req.serviceType, req.issue, req.notes, bm].join(' ').toLowerCase();
+          return matchStatus && (!term || hay.includes(term));
+        });
+
+        if(!list.length){
+          savedList.innerHTML = `<div class="empty-state">${all.length ? 'لا توجد طلبات مطابقة للبحث أو التصفية.' : 'لا توجد طلبات صيانة محفوظة حالياً. أضف معلومات جهازك في النموذج أعلاه واضغط «حفظ الطلب».'}</div>`;
+          return;
+        }
+
+        savedList.innerHTML = list.map(req => {
+          const cls = STATUS_CLASS[req.status] || 'st-received';
+          const bm = [req.brand, req.model].filter(Boolean).join(' / ');
+          return `
+            <div class="saved-item" data-id="${escapeHtml(req.id)}">
+              <div class="saved-item-top">
+                <strong>${escapeHtml(req.name)} — ${escapeHtml(req.deviceType)}</strong>
+                <span class="status-pill ${cls}">${escapeHtml(req.status)}</span>
+              </div>
+              <div class="saved-meta">
+                <span class="ltr">${escapeHtml(req.id)}</span>
+                <span>📞 <span class="ltr">${escapeHtml(req.phone)}</span></span>
+                <span>🕒 ${escapeHtml(req.createdAtLabel || '')}</span>
+                ${bm ? `<span>🏷️ ${escapeHtml(bm)}</span>` : ''}
+                <span>🛠️ ${escapeHtml(req.serviceType)}</span>
+              </div>
+              <div class="saved-desc">
+                <strong>وصف العطل:</strong> ${escapeHtml(req.issue)}
+                ${req.notes ? `<br><strong>ملاحظات:</strong> ${escapeHtml(req.notes)}` : ''}
+              </div>
+              ${req.image ? `<img class="saved-thumb" src="${req.image}" alt="صورة الجهاز" />` : ''}
+              <div class="saved-controls">
+                <label class="status-control">
+                  الحالة:
+                  <select data-action="status" data-id="${escapeHtml(req.id)}" aria-label="تحديث حالة الطلب">
+                    ${statuses.map(s => `<option value="${escapeHtml(s)}" ${s === req.status ? 'selected' : ''}>${escapeHtml(s)}</option>`).join('')}
+                  </select>
+                </label>
+                <div class="saved-actions">
+                  <button class="btn btn-whatsapp btn-sm" type="button" data-action="whatsapp" data-id="${escapeHtml(req.id)}"><svg class="icon"><use href="#i-send"/></svg> واتساب</button>
+                  <button class="btn btn-outline btn-sm" type="button" data-action="copy" data-id="${escapeHtml(req.id)}"><svg class="icon"><use href="#i-copy"/></svg> نسخ</button>
+                  <button class="btn btn-outline btn-sm" type="button" data-action="print" data-id="${escapeHtml(req.id)}"><svg class="icon"><use href="#i-print"/></svg> طباعة</button>
+                  <button class="btn btn-danger btn-sm" type="button" data-action="delete" data-id="${escapeHtml(req.id)}"><svg class="icon"><use href="#i-trash"/></svg> حذف</button>
+                </div>
+              </div>
+            </div>
+          `;
+        }).join('');
+      }
+
+      savedSearch.addEventListener('input', () => {
+        savedSearchTerm = savedSearch.value;
+        renderSaved();
+      });
+      savedStatusFilter.addEventListener('change', () => {
+        savedStatus = savedStatusFilter.value;
+        renderSaved();
+      });
+
+      savedList.addEventListener('click', (e) => {
+        const btn = e.target.closest('button[data-action]');
+        if(!btn) return;
+        const item = btn.closest('.saved-item');
+        if(!item) return;
+        const id = item.dataset.id;
+        let list = getRequests();
+        const req = list.find(r => r.id === id);
+        if(!req) return;
+
+        const action = btn.dataset.action;
+        if(action === 'whatsapp') openWhatsAppForRequest(req);
+        if(action === 'copy') copyText(buildWhatsAppMessage(req));
+        if(action === 'print') printTicket(req);
+        if(action === 'delete'){
+          if(!confirm('هل تريد حذف هذا الطلب؟')){
+            return;
+          }
+          list = list.filter(r => r.id !== id);
+          saveRequests(list);
+          renderSaved();
+          showToast('تم حذف الطلب.');
+          if(trackInput.value.trim()) runTrack();
+        }
+      });
+
+      savedList.addEventListener('change', (e) => {
+        const sel = e.target.closest('select[data-action="status"]');
+        if(!sel) return;
+        const item = sel.closest('.saved-item');
+        if(!item) return;
+        const id = item.dataset.id;
+        const newStatus = sel.value;
+        const list = getRequests();
+        const req = list.find(r => r.id === id);
+        if(!req || req.status === newStatus) return;
+        req.status = newStatus;
+        req.history = Array.isArray(req.history) ? req.history : [];
+        req.history.push({ status: newStatus, at: new Date().toISOString() });
+        if(saveRequests(list)){
+          renderSaved();
+          showToast('تم تحديث حالة الطلب إلى: ' + newStatus);
+          if(trackInput.value.trim()) runTrack();
+        } else {
+          showToast('تعذر حفظ التحديث.');
+        }
+      });
+
+      clearAllBtn.addEventListener('click', () => {
+        const list = getRequests();
+        if(!list.length) return;
+        if(confirm('هل أنت متأكد من مسح جميع طلبات الصيانة المحفوظة على هذا الجهاز؟')){
+          saveRequests([]);
+          renderSaved();
+          trackResult.innerHTML = '';
+          showToast('تم مسح جميع الطلبات.');
+        }
+      });
+
+      /* ===== Tracking ===== */
+      function runTrack(){
+        const term = trackInput.value.trim();
+        if(!term){
+          trackResult.innerHTML = `<div class="track-empty">أدخل رقم الطلب أو رقم الهاتف للمتابعة.</div>`;
+          return;
+        }
+        const norm = term.replace(/\s+/g, '').toLowerCase();
+        const list = getRequests().filter(r => {
+          const idMatch = r.id.toLowerCase() === norm;
+          const phoneMatch = String(r.phone || '').replace(/\s+/g, '').includes(norm);
+          return idMatch || phoneMatch;
+        });
+
+        if(!list.length){
+          trackResult.innerHTML = `<div class="track-empty">لم يتم العثور على طلب مطابق. تأكد من الرقم أو من أن الطلب محفوظ على هذا المتصفح.</div>`;
+          return;
+        }
+
+        trackResult.innerHTML = list.map(r => {
+          const cur = statuses.indexOf(r.status);
+          const steps = statuses.map((s, i) => {
+            const state = i < cur ? 'done' : i === cur ? 'active' : '';
+            const hist = (r.history || []).find(h => h.status === s);
+            let dateStr = '';
+            if(hist && hist.at){
+              try{ dateStr = new Date(hist.at).toLocaleString('ar-IQ'); }catch(e){ dateStr = ''; }
+            }
+            return `<div class="track-step ${state}">
+              <span class="dot"></span>
+              <div><strong>${escapeHtml(s)}</strong>${dateStr ? `<small>${escapeHtml(dateStr)}</small>` : ''}</div>
+            </div>`;
+          }).join('');
+          return `
+            <div class="track-card">
+              <div class="track-card-head">
+                <strong class="ltr">${escapeHtml(r.id)}</strong>
+                <span class="status-pill ${STATUS_CLASS[r.status] || ''}">${escapeHtml(r.status)}</span>
+              </div>
+              <p>${escapeHtml(r.name)} — ${escapeHtml(r.deviceType)}</p>
+              <div class="track-steps">${steps}</div>
+            </div>
+          `;
+        }).join('');
+      }
+      trackBtn.addEventListener('click', runTrack);
+      trackInput.addEventListener('keydown', (e) => { if(e.key === 'Enter') runTrack(); });
+
+      /* ===== FAQ ===== */
+      $$('.faq-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const item = btn.closest('.faq-item');
+          const isOpen = item.classList.contains('open');
+          $$('.faq-item').forEach(i => {
+            i.classList.remove('open');
+            const b = i.querySelector('.faq-btn');
+            if(b) b.setAttribute('aria-expanded', 'false');
+          });
+          if(!isOpen){
+            item.classList.add('open');
+            btn.setAttribute('aria-expanded', 'true');
+          }
+        });
+      });
+
+      /* ===== Init ===== */
+      showStep(1);
+      updateLive();
+      renderSaved();
+      const yearEl = $('#year');
+      if(yearEl) yearEl.textContent = new Date().getFullYear();
+
+      // Fallback if fonts/images slow
+      setTimeout(hidePreloader, 3500);
+
+    })();
+  </script>
+</body>
+</html>
