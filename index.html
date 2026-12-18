@@ -1,0 +1,2008 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>ذاكرلي Pro — محمد رائد عبد الأمير عبد النبي</title>
+<style>
+:root{
+  --bg:#060912; --bg2:#0a1226; --card:rgba(17,26,48,.85); --card2:rgba(28,39,70,.85);
+  --border:rgba(148,163,184,.16); --text:#f1f5f9; --text2:#cbd5e1; --muted:#7a89a5;
+  --cyan:#38bdf8; --violet:#8b5cf6; --green:#22c55e; --amber:#f59e0b; --red:#ef4444; --pink:#ec4899;
+  --shadow:0 12px 35px rgba(0,0,0,.55);
+}
+body.light{
+  --bg:#f1f5f9; --bg2:#e2e8f0; --card:rgba(255,255,255,.94); --card2:rgba(241,245,249,.95);
+  --border:rgba(71,85,105,.18); --text:#0f172a; --text2:#334155; --muted:#64748b;
+  --shadow:0 8px 24px rgba(15,23,42,.12);
+}
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',Tahoma,Arial,sans-serif;-webkit-tap-highlight-color:transparent}
+html,body{height:100%}
+body{
+  background:
+    radial-gradient(1000px 500px at 90% -10%, rgba(139,92,246,.18), transparent 60%),
+    radial-gradient(800px 500px at -10% 100%, rgba(56,189,248,.14), transparent 55%),
+    var(--bg);
+  color:var(--text);min-height:100vh;overflow-x:hidden;transition:background .3s;
+}
+body.light{background:var(--bg)}
+.app{max-width:720px;margin:0 auto;padding:12px 14px 40px}
+
+.header{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;gap:10px}
+.brand{display:flex;align-items:center;gap:10px;min-width:0}
+.logo{
+  width:44px;height:44px;border-radius:14px;display:flex;align-items:center;justify-content:center;
+  font-size:1.4rem;background:linear-gradient(135deg,var(--cyan),var(--violet));
+  box-shadow:0 6px 18px rgba(56,189,248,.35);flex-shrink:0;
+}
+.brand-text{min-width:0}
+.brand-text h1{font-size:1rem;font-weight:800;line-height:1.25}
+.brand-text p{font-size:.64rem;color:var(--cyan);margin-top:2px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.brand-text small{display:block;font-size:.6rem;color:var(--muted);margin-top:1px}
+.header-btns{display:flex;gap:6px;flex-shrink:0}
+.icon-btn{
+  width:36px;height:36px;border-radius:11px;border:1px solid var(--border);
+  background:var(--card);backdrop-filter:blur(10px);color:var(--text);
+  font-size:.95rem;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:.2s;
+}
+.icon-btn:active{transform:scale(.92)}
+
+.credit-bar{
+  background:linear-gradient(135deg,rgba(56,189,248,.12),rgba(139,92,246,.12));
+  border:1px solid rgba(56,189,248,.25);border-radius:12px;
+  padding:8px 12px;margin-bottom:12px;font-size:.72rem;color:var(--text2);
+  display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;
+}
+.credit-bar b{color:var(--cyan)}
+.credit-bar span{font-weight:700}
+
+.tabs{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-bottom:14px;
+  background:var(--card);border:1px solid var(--border);border-radius:14px;padding:5px;
+}
+.tab{
+  padding:9px 4px;border:none;border-radius:10px;background:transparent;color:var(--text2);
+  font-weight:700;font-size:.76rem;cursor:pointer;transition:.2s;
+}
+.tab.active{background:linear-gradient(135deg,var(--cyan),var(--violet));color:#fff;box-shadow:0 4px 12px rgba(56,189,248,.3)}
+.tab-content{display:none;animation:fade .25s}
+.tab-content.active{display:block}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+
+.study-header{margin-bottom:10px}
+.chips{display:flex;gap:6px;overflow-x:auto;padding:2px 0 8px;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chip{
+  flex-shrink:0;padding:6px 12px;border-radius:20px;font-size:.74rem;font-weight:700;
+  background:var(--card);border:1px solid var(--border);color:var(--text2);cursor:pointer;
+}
+.chip.active{background:linear-gradient(135deg,var(--cyan),var(--violet));color:#fff;border-color:transparent}
+
+.mode-bar{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-bottom:10px}
+.mode-btn{
+  padding:8px 4px;border-radius:10px;border:1px solid var(--border);background:var(--card);
+  color:var(--text2);font-weight:700;font-size:.76rem;cursor:pointer;transition:.2s;
+}
+.mode-btn.active{background:rgba(56,189,248,.18);color:var(--cyan);border-color:rgba(56,189,248,.5)}
+
+.session-bar{display:flex;justify-content:space-between;align-items:center;margin-bottom:6px}
+.session-info{font-size:.78rem;color:var(--muted);font-weight:700}
+.session-info b{color:var(--cyan);font-size:.92rem}
+.session-actions{display:flex;gap:6px}
+.mini-btn{
+  width:32px;height:32px;border-radius:10px;border:1px solid var(--border);background:var(--card);
+  color:var(--text2);cursor:pointer;font-size:.92rem;display:flex;align-items:center;justify-content:center;
+}
+.mini-btn.active{background:var(--amber);color:#000;border-color:var(--amber)}
+.mini-btn:disabled{opacity:.35;cursor:not-allowed}
+.progress-track{height:6px;border-radius:4px;background:rgba(148,163,184,.15);overflow:hidden;margin-bottom:14px}
+.progress-fill{height:100%;width:0%;border-radius:4px;background:linear-gradient(90deg,var(--cyan),var(--violet));transition:width .3s}
+
+.card-wrap{perspective:1400px;margin-bottom:14px}
+.card-face{
+  position:relative;min-height:300px;border-radius:22px;padding:22px 20px 46px;
+  background:linear-gradient(160deg,rgba(30,41,59,.95),rgba(15,23,42,.98));
+  border:1px solid rgba(148,163,184,.25);box-shadow:var(--shadow);
+  display:flex;flex-direction:column;transition:transform .5s cubic-bezier(.4,.2,.2,1);
+}
+body.light .card-face{background:linear-gradient(160deg,#fff,#f8fafc);border-color:rgba(71,85,105,.25)}
+.card-face.answer{background:linear-gradient(160deg,rgba(49,46,129,.9),rgba(15,23,42,.98));border-color:rgba(139,92,246,.45)}
+body.light .card-face.answer{background:linear-gradient(160deg,#eef2ff,#e0e7ff);border-color:rgba(139,92,246,.4)}
+.card-face.correct{background:linear-gradient(160deg,rgba(22,101,52,.85),rgba(15,23,42,.98));border-color:rgba(34,197,94,.5)}
+.card-face.wrong{background:linear-gradient(160deg,rgba(127,29,29,.85),rgba(15,23,42,.98));border-color:rgba(239,68,68,.5)}
+
+.card-meta{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px;gap:8px}
+.deck-badge{
+  font-size:.7rem;font-weight:800;padding:3px 10px;border-radius:12px;
+  background:rgba(56,189,248,.18);color:var(--cyan);border:1px solid rgba(56,189,248,.35);
+}
+.state-badge{font-size:.66rem;font-weight:700;padding:3px 9px;border-radius:12px;background:rgba(148,163,184,.15);color:var(--muted)}
+.state-badge.new{background:rgba(56,189,248,.15);color:var(--cyan)}
+.state-badge.learning,.state-badge.relearning{background:rgba(245,158,11,.15);color:var(--amber)}
+.state-badge.review{background:rgba(34,197,94,.15);color:var(--green)}
+.state-badge.leech{background:rgba(239,68,68,.15);color:var(--red)}
+.state-badge.suspended{background:rgba(148,163,184,.2);color:var(--muted)}
+
+.card-content{flex:1;display:flex;flex-direction:column;justify-content:center;text-align:center;direction:rtl}
+.card-q{font-size:1.15rem;font-weight:800;line-height:1.7}
+.card-a{font-size:1rem;font-weight:700;line-height:1.75;color:#e0e7ff;margin-top:6px}
+body.light .card-a{color:#3730a3}
+.card-note{font-size:.78rem;color:var(--muted);margin-top:12px;padding-top:10px;border-top:1px solid var(--border);text-align:right;line-height:1.6}
+.cloze-blank{
+  display:inline-block;min-width:70px;padding:2px 10px;border-radius:8px;
+  background:rgba(250,204,21,.2);color:var(--amber);font-weight:800;border-bottom:2px dashed var(--amber);
+}
+.cloze-answer{color:var(--green);font-weight:800;background:rgba(34,197,94,.15);padding:1px 8px;border-radius:6px}
+
+.card-hint{position:absolute;bottom:14px;left:0;right:0;text-align:center;font-size:.72rem;color:var(--muted);pointer-events:none}
+.tts-btn{
+  position:absolute;top:14px;left:14px;width:34px;height:34px;border-radius:50%;
+  border:1px solid var(--border);background:var(--card2);color:var(--text);
+  cursor:pointer;font-size:.9rem;display:flex;align-items:center;justify-content:center;
+}
+.tts-btn:active{transform:scale(.92)}
+
+.quiz-opts{display:flex;flex-direction:column;gap:8px;margin-top:14px}
+.quiz-opt{
+  padding:11px 14px;border-radius:12px;border:1.5px solid var(--border);background:var(--card2);
+  color:var(--text);font-weight:700;font-size:.86rem;cursor:pointer;text-align:right;
+  transition:.15s;line-height:1.5;
+}
+.quiz-opt:hover{border-color:var(--cyan)}
+.quiz-opt.correct{background:rgba(34,197,94,.22);border-color:var(--green);color:#86efac}
+.quiz-opt.wrong{background:rgba(239,68,68,.22);border-color:var(--red);color:#fca5a5}
+.quiz-opt:disabled{cursor:default}
+
+.type-input{
+  width:100%;padding:11px 14px;border-radius:12px;border:2px solid var(--border);
+  background:var(--card2);color:var(--text);font-size:.9rem;font-family:inherit;margin-top:12px;
+}
+.type-input:focus{outline:none;border-color:var(--cyan)}
+.type-feedback{margin-top:10px;padding:8px 12px;border-radius:10px;font-weight:700;font-size:.86rem;text-align:center}
+.type-feedback.ok{background:rgba(34,197,94,.2);color:#86efac;border:1px solid rgba(34,197,94,.4)}
+.type-feedback.bad{background:rgba(239,68,68,.2);color:#fca5a5;border:1px solid rgba(239,68,68,.4)}
+
+.rating-row{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-bottom:10px}
+.rate-btn{
+  position:relative;padding:9px 3px 26px;border:none;border-radius:13px;
+  color:#fff;cursor:pointer;font-weight:800;font-size:.72rem;text-align:center;
+  transition:.15s;display:flex;flex-direction:column;gap:2px;align-items:center;justify-content:center;min-height:78px;
+}
+.rate-btn:active{transform:scale(.95)}
+.rate-btn:disabled{opacity:.35;cursor:not-allowed}
+.rate-btn.again{background:linear-gradient(135deg,#b91c1c,#ef4444)}
+.rate-btn.hard{background:linear-gradient(135deg,#c2410c,#f97316)}
+.rate-btn.good{background:linear-gradient(135deg,#0284c7,#3b82f6)}
+.rate-btn.easy{background:linear-gradient(135deg,#15803d,#22c55e)}
+.rate-label{font-size:.78rem;font-weight:800}
+.rate-interval{font-size:.7rem;opacity:.92;font-weight:700;direction:ltr}
+.rate-key{position:absolute;bottom:4px;left:50%;transform:translateX(-50%);font-size:.6rem;background:rgba(0,0,0,.35);padding:1px 6px;border-radius:6px;opacity:.85}
+
+.empty-state{text-align:center;padding:32px 20px;background:var(--card);border:1px solid var(--border);border-radius:20px;margin-top:10px}
+.empty-icon{font-size:3rem;margin-bottom:8px}
+.empty-state h2{font-size:1.05rem;margin-bottom:6px}
+.empty-state p{font-size:.82rem;color:var(--muted);margin-bottom:14px}
+.empty-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:14px}
+.empty-stat{background:var(--card2);border-radius:10px;padding:10px 4px;border:1px solid var(--border)}
+.empty-stat b{display:block;font-size:1.05rem;color:var(--cyan)}
+.empty-stat span{font-size:.66rem;color:var(--muted)}
+
+.browse-bar{display:flex;flex-direction:column;gap:8px;margin-bottom:12px}
+.search-input{
+  width:100%;padding:11px 14px;border-radius:12px;border:1px solid var(--border);
+  background:var(--card);color:var(--text);font-size:.88rem;font-family:inherit;
+}
+.search-input:focus{outline:none;border-color:var(--cyan)}
+.filter-row{display:flex;gap:6px;overflow-x:auto;padding:2px 0;scrollbar-width:none}
+.filter-row::-webkit-scrollbar{display:none}
+.filter-btn{
+  flex-shrink:0;padding:5px 11px;border-radius:16px;font-size:.72rem;font-weight:700;
+  background:var(--card);border:1px solid var(--border);color:var(--text2);cursor:pointer;
+}
+.filter-btn.active{background:var(--cyan);color:#04131f;border-color:var(--cyan)}
+
+.browse-actions{display:flex;gap:6px;margin-bottom:10px}
+.browse-actions button{
+  flex:1;padding:8px 10px;border-radius:10px;border:1px solid var(--border);background:var(--card);
+  color:var(--text2);font-weight:700;font-size:.74rem;cursor:pointer;
+}
+.browse-actions button.primary{background:linear-gradient(135deg,var(--cyan),var(--violet));color:#fff;border-color:transparent}
+
+.card-list{display:flex;flex-direction:column;gap:8px}
+.list-card{
+  background:var(--card);border:1px solid var(--border);border-radius:14px;padding:12px 14px;
+  cursor:pointer;transition:.15s;
+}
+.list-card:hover{border-color:var(--cyan)}
+.list-card.suspended{opacity:.55}
+.list-card.leech{border-color:rgba(239,68,68,.4)}
+.lc-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;gap:8px;flex-wrap:wrap}
+.lc-deck{font-size:.68rem;font-weight:800;padding:2px 8px;border-radius:8px;background:rgba(56,189,248,.15);color:var(--cyan)}
+.lc-state{font-size:.66rem;padding:2px 8px;border-radius:8px;font-weight:700}
+.lc-state.new{background:rgba(56,189,248,.15);color:var(--cyan)}
+.lc-state.learning,.lc-state.relearning{background:rgba(245,158,11,.15);color:var(--amber)}
+.lc-state.review{background:rgba(34,197,94,.15);color:var(--green)}
+.lc-state.leech{background:rgba(239,68,68,.15);color:var(--red)}
+.lc-state.suspended{background:rgba(148,163,184,.2);color:var(--muted)}
+.lc-q{font-size:.86rem;font-weight:700;line-height:1.5;margin-bottom:4px}
+.lc-a{font-size:.74rem;color:var(--muted);line-height:1.5;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+.lc-meta{font-size:.68rem;color:var(--muted);margin-top:6px;direction:ltr;text-align:left}
+.empty-list{text-align:center;color:var(--muted);padding:24px;font-size:.86rem}
+
+.stats-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-bottom:12px}
+.stat-box{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:13px;text-align:center}
+.stat-box b{display:block;font-size:1.4rem;font-weight:800;color:var(--cyan)}
+.stat-box span{font-size:.7rem;color:var(--muted)}
+.stat-box.streak b{color:var(--amber)}
+.stat-box.mastered b{color:var(--green)}
+.stat-box.leech b{color:var(--red)}
+
+.stat-section{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:15px;margin-bottom:12px}
+.stat-section h3{font-size:.9rem;font-weight:800;margin-bottom:10px;display:flex;justify-content:space-between;align-items:center}
+.stat-section h3 small{font-size:.68rem;color:var(--muted);font-weight:600}
+
+.goal-row{display:flex;align-items:center;gap:14px}
+.goal-ring{width:78px;height:78px;flex-shrink:0;position:relative}
+.goal-ring svg{width:100%;height:100%;transform:rotate(-90deg)}
+.goal-ring circle{fill:none;stroke-width:8;stroke-linecap:round}
+.goal-ring .bgc{stroke:rgba(148,163,184,.15)}
+.goal-ring .fg{stroke:url(#goalGrad);transition:stroke-dashoffset .5s}
+.goal-ring .lbl{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:.65rem;color:var(--muted)}
+.goal-ring .lbl b{font-size:1.1rem;color:var(--cyan);font-weight:800;line-height:1}
+.goal-text{flex:1}
+.goal-text h4{font-size:.9rem;font-weight:800;margin-bottom:4px}
+.goal-text p{font-size:.76rem;color:var(--muted);line-height:1.5}
+
+.heatmap{display:grid;grid-template-columns:repeat(15,1fr);gap:3px;margin-top:8px}
+.heat-cell{aspect-ratio:1/1;border-radius:4px;background:rgba(148,163,184,.1);cursor:pointer;transition:.15s}
+.heat-cell.l1{background:rgba(56,189,248,.25)}
+.heat-cell.l2{background:rgba(56,189,248,.45)}
+.heat-cell.l3{background:rgba(56,189,248,.68)}
+.heat-cell.l4{background:rgba(56,189,248,.95)}
+.heat-legend{display:flex;gap:4px;align-items:center;font-size:.66rem;color:var(--muted);margin-top:6px;justify-content:flex-end}
+.heat-legend i{width:12px;height:12px;border-radius:3px;display:inline-block}
+.chart-canvas{width:100%;height:auto;border-radius:12px;background:#0a1020;display:block;margin-top:6px}
+body.light .chart-canvas{background:#f8fafc}
+
+.subj-bar{margin-bottom:8px}
+.subj-bar .lbl{display:flex;justify-content:space-between;font-size:.76rem;margin-bottom:4px;font-weight:700}
+.subj-bar .lbl span:last-child{color:var(--muted);font-size:.7rem}
+.subj-bar .track{height:8px;border-radius:5px;background:rgba(148,163,184,.15);overflow:hidden}
+.subj-bar .fill{height:100%;border-radius:5px;background:linear-gradient(90deg,var(--cyan),var(--violet));transition:width .4s}
+
+.setting-row{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:11px 4px;border-bottom:1px solid var(--border)}
+.setting-row:last-child{border-bottom:none}
+.setting-row label{font-size:.82rem;font-weight:700;flex:1}
+.setting-row .hint{font-size:.7rem;color:var(--muted);font-weight:500;display:block;margin-top:2px}
+.setting-row input[type=number],.setting-row input[type=text]{
+  width:88px;padding:7px 10px;border-radius:9px;border:1px solid var(--border);
+  background:var(--card2);color:var(--text);font-size:.86rem;font-family:inherit;text-align:center;
+}
+.setting-row input:focus{outline:none;border-color:var(--cyan)}
+.switch{position:relative;width:44px;height:24px;flex-shrink:0}
+.switch input{opacity:0;width:0;height:0}
+.switch .slider{position:absolute;inset:0;background:rgba(148,163,184,.3);border-radius:24px;cursor:pointer;transition:.25s}
+.switch .slider::before{content:'';position:absolute;width:18px;height:18px;left:3px;top:3px;background:#fff;border-radius:50%;transition:.25s}
+.switch input:checked + .slider{background:var(--cyan)}
+.switch input:checked + .slider::before{transform:translateX(20px)}
+
+.danger-zone{background:rgba(239,68,68,.08);border:1px solid rgba(239,68,68,.3);border-radius:14px;padding:12px;margin-top:12px}
+.danger-zone h4{font-size:.86rem;color:#fca5a5;margin-bottom:8px;font-weight:800}
+.danger-zone button{width:100%;padding:9px;border-radius:10px;border:1px solid rgba(239,68,68,.4);background:rgba(239,68,68,.15);color:#fca5a5;font-weight:700;font-size:.78rem;cursor:pointer;margin-bottom:6px}
+.danger-zone button:last-child{margin-bottom:0}
+.danger-zone button:active{transform:scale(.98)}
+
+.btn{padding:10px 16px;border:none;border-radius:12px;font-weight:800;font-size:.86rem;background:linear-gradient(135deg,var(--cyan),var(--violet));color:#fff;cursor:pointer;transition:.15s}
+.btn:active{transform:scale(.97)}
+.btn.sec{background:var(--card2);border:1px solid var(--border);color:var(--text)}
+.btn.full{width:100%}
+
+.add-card-form{display:flex;flex-direction:column;gap:8px}
+.add-card-form select,.add-card-form input,.add-card-form textarea{
+  width:100%;padding:9px 12px;border-radius:10px;border:1px solid var(--border);
+  background:var(--card2);color:var(--text);font-size:.86rem;font-family:inherit;
+}
+.add-card-form textarea{min-height:60px;resize:vertical}
+.add-card-form input:focus,.add-card-form textarea:focus,.add-card-form select:focus{outline:none;border-color:var(--cyan)}
+
+.modal{position:fixed;inset:0;background:rgba(0,0,0,.7);z-index:100;display:flex;align-items:center;justify-content:center;padding:16px;backdrop-filter:blur(4px)}
+.modal.hidden{display:none}
+.modal-content{background:var(--card);border:1px solid var(--border);border-radius:18px;max-width:520px;width:100%;max-height:82vh;overflow-y:auto;box-shadow:0 20px 60px rgba(0,0,0,.7)}
+.modal-header{display:flex;justify-content:space-between;align-items:center;padding:14px 16px;border-bottom:1px solid var(--border);position:sticky;top:0;background:var(--card);z-index:1}
+.modal-header h3{font-size:1rem;font-weight:800}
+.modal-close{width:32px;height:32px;border-radius:9px;border:1px solid var(--border);background:transparent;color:var(--text);cursor:pointer;font-size:.9rem}
+#modalBody{padding:16px}
+
+#toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%) translateY(20px);background:#1e293b;border:1px solid rgba(148,163,184,.4);color:#f1f5f9;padding:9px 18px;border-radius:24px;font-size:.8rem;font-weight:700;opacity:0;transition:.25s;z-index:200;pointer-events:none;white-space:nowrap;box-shadow:0 8px 22px rgba(0,0,0,.5)}
+#toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+body.light #toast{background:#0f172a;color:#f1f5f9}
+
+.history-item{display:grid;grid-template-columns:auto 1fr auto;gap:10px;align-items:center;padding:8px 4px;border-bottom:1px solid var(--border);font-size:.78rem}
+.history-item:last-child{border-bottom:none}
+.history-rating{font-size:.72rem;font-weight:800;padding:2px 8px;border-radius:8px;text-transform:capitalize}
+.history-rating.again{background:rgba(239,68,68,.2);color:#fca5a5}
+.history-rating.hard{background:rgba(245,158,11,.2);color:#fcd34d}
+.history-rating.good{background:rgba(56,189,248,.2);color:#7dd3fc}
+.history-rating.easy{background:rgba(34,197,94,.2);color:#86efac}
+.history-date{color:var(--muted);font-size:.7rem;direction:ltr;text-align:left}
+
+.project-card{display:grid;gap:10px}
+.pc-row{display:flex;justify-content:space-between;gap:10px;padding:8px 10px;background:var(--card2);border-radius:10px;border:1px solid var(--border);font-size:.82rem}
+.pc-row span:first-child{color:var(--muted);font-weight:700}
+.pc-row span:last-child{font-weight:800;text-align:left}
+.pc-badge{display:inline-block;padding:2px 8px;border-radius:6px;background:rgba(56,189,248,.15);color:var(--cyan);font-size:.72rem;font-weight:700;margin:2px}
+
+@media(max-width:480px){
+  .brand-text h1{font-size:.9rem}
+  .card-face{min-height:270px;padding:18px 16px 42px}
+  .card-q{font-size:1.05rem}
+  .rate-btn{font-size:.68rem}
+  .rate-label{font-size:.72rem}
+  .stats-grid{grid-template-columns:1fr 1fr}
+  .modal-content{max-height:90vh}
+}
+</style>
+</head>
+<body>
+
+<div class="app">
+  <header class="header">
+    <div class="brand">
+      <div class="logo">🧠</div>
+      <div class="brand-text">
+        <h1>ذاكرلي Pro</h1>
+        <p>محمد رائد عبد الأمير عبد النبي</p>
+        <small>المرحلة الثانية • تقنيات الذكاء الاصطناعي</small>
+      </div>
+    </div>
+    <div class="header-btns">
+      <button class="icon-btn" id="aboutBtn" title="بطاقة المشروع">ℹ️</button>
+      <button class="icon-btn" id="themeToggle" title="تبديل المظهر">🌙</button>
+    </div>
+  </header>
+
+  <div class="credit-bar">
+    <span>🎓 <b>الجامعة الإسلامية</b> • قسم تقنيات الذكاء الاصطناعي</span>
+    <span>إعداد الطالب: <b>محمد رائد عبد الأمير عبد النبي</b></span>
+  </div>
+
+  <nav class="tabs">
+    <button class="tab active" data-tab="study">📚 الدراسة</button>
+    <button class="tab" data-tab="browse">🗂️ البطاقات</button>
+    <button class="tab" data-tab="stats">📊 الإحصائيات</button>
+    <button class="tab" data-tab="settings">⚙️ الإعدادات</button>
+  </nav>
+
+  <main>
+    <section class="tab-content active" id="tab-study">
+      <div class="study-header">
+        <div class="chips" id="deckChips"></div>
+        <div class="mode-bar">
+          <button class="mode-btn active" data-mode="flashcard">🃏 بطاقة</button>
+          <button class="mode-btn" data-mode="quiz">❓ اختبار</button>
+          <button class="mode-btn" data-mode="type">⌨️ كتابة</button>
+        </div>
+      </div>
+
+      <div class="session-bar">
+        <div class="session-info">اليوم: <b id="sessionDone">0</b> / <span id="dailyGoal">20</span> بطاقة</div>
+        <div class="session-actions">
+          <button class="mini-btn" id="cramBtn" title="وضع المذاكرة السريعة">⚡</button>
+          <button class="mini-btn" id="undoBtn" title="تراجع (Z)">↶</button>
+        </div>
+      </div>
+      <div class="progress-track"><div class="progress-fill" id="sessionProgress"></div></div>
+
+      <div id="studyArea">
+        <div class="card-wrap">
+          <div class="card-face" id="cardFace">
+            <div class="card-meta">
+              <span class="deck-badge" id="deckBadge">—</span>
+              <span class="state-badge" id="stateBadge">—</span>
+            </div>
+            <button class="tts-btn" id="ttsBtn" title="نطق">🔊</button>
+            <div class="card-content" id="cardContent"></div>
+            <div class="card-hint" id="cardHint">👆 اضغط لقلب البطاقة</div>
+          </div>
+        </div>
+
+        <div class="rating-row" id="ratingRow">
+          <button class="rate-btn again" data-rating="again" disabled>
+            <span class="rate-label">Again</span>
+            <span class="rate-interval" id="prevAgain">—</span>
+            <span class="rate-key">1</span>
+          </button>
+          <button class="rate-btn hard" data-rating="hard" disabled>
+            <span class="rate-label">Hard</span>
+            <span class="rate-interval" id="prevHard">—</span>
+            <span class="rate-key">2</span>
+          </button>
+          <button class="rate-btn good" data-rating="good" disabled>
+            <span class="rate-label">Good</span>
+            <span class="rate-interval" id="prevGood">—</span>
+            <span class="rate-key">3</span>
+          </button>
+          <button class="rate-btn easy" data-rating="easy" disabled>
+            <span class="rate-label">Easy</span>
+            <span class="rate-interval" id="prevEasy">—</span>
+            <span class="rate-key">4</span>
+          </button>
+        </div>
+      </div>
+
+      <div id="emptyState" class="empty-state" style="display:none">
+        <div class="empty-icon">🎉</div>
+        <h2 id="emptyTitle">أحسنت! انتهت البطاقات</h2>
+        <p id="emptyMsg">لا توجد بطاقات مستحقة للمراجعة الآن</p>
+        <div class="empty-stats" id="emptyStats"></div>
+      </div>
+    </section>
+
+    <section class="tab-content" id="tab-browse">
+      <div class="browse-bar">
+        <input type="text" class="search-input" id="searchInput" placeholder="🔍 ابحث في البطاقات...">
+        <div class="filter-row" id="filterRow">
+          <button class="filter-btn active" data-filter="all">الكل</button>
+          <button class="filter-btn" data-filter="new">جديدة</button>
+          <button class="filter-btn" data-filter="learning">تعلّم</button>
+          <button class="filter-btn" data-filter="review">مراجعة</button>
+          <button class="filter-btn" data-filter="leech">عنيدة</button>
+          <button class="filter-btn" data-filter="suspended">موقوفة</button>
+        </div>
+      </div>
+
+      <div class="browse-actions">
+        <button class="primary" id="addCardBtn">➕ بطاقة جديدة</button>
+        <button id="exportBtn">📤 تصدير</button>
+        <button id="importBtn">📥 استيراد</button>
+      </div>
+
+      <div class="card-list" id="cardList"></div>
+    </section>
+
+    <section class="tab-content" id="tab-stats">
+      <div class="stats-grid">
+        <div class="stat-box streak"><b id="statStreak">0</b><span>🔥 سلسلة أيام</span></div>
+        <div class="stat-box"><b id="statTotalReviews">0</b><span>📊 إجمالي المراجعات</span></div>
+        <div class="stat-box mastered"><b id="statMastered">0</b><span>🏆 بطاقات متقنة</span></div>
+        <div class="stat-box leech"><b id="statLeech">0</b><span>⚠️ بطاقات عنيدة</span></div>
+      </div>
+
+      <div class="stat-section">
+        <h3>🎯 الهدف اليومي</h3>
+        <div class="goal-row">
+          <div class="goal-ring">
+            <svg viewBox="0 0 100 100">
+              <defs>
+                <linearGradient id="goalGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#38bdf8"/>
+                  <stop offset="100%" stop-color="#8b5cf6"/>
+                </linearGradient>
+              </defs>
+              <circle class="bgc" cx="50" cy="50" r="42"/>
+              <circle class="fg" cx="50" cy="50" r="42" stroke-dasharray="263.9" stroke-dashoffset="263.9" id="goalRing"/>
+            </svg>
+            <div class="lbl"><b id="goalPct">0%</b></div>
+          </div>
+          <div class="goal-text">
+            <h4 id="goalTitle">0 / 20 بطاقة</h4>
+            <p>واصل التقدم — كل مراجعة تقربك من إتقان المادة</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="stat-section">
+        <h3>📅 خريطة النشاط (آخر 90 يوم) <small id="heatSummary"></small></h3>
+        <div class="heatmap" id="heatmap"></div>
+        <div class="heat-legend">
+          أقل <i style="background:rgba(148,163,184,.1)"></i>
+          <i style="background:rgba(56,189,248,.25)"></i>
+          <i style="background:rgba(56,189,248,.45)"></i>
+          <i style="background:rgba(56,189,248,.68)"></i>
+          <i style="background:rgba(56,189,248,.95)"></i> أكثر
+        </div>
+      </div>
+
+      <div class="stat-section">
+        <h3>📈 المراجعات (آخر 30 يوم)</h3>
+        <canvas class="chart-canvas" id="reviewsChart" width="600" height="200"></canvas>
+      </div>
+
+      <div class="stat-section">
+        <h3>📊 توزيع البطاقات حسب المادة</h3>
+        <div id="subjectBars"></div>
+      </div>
+
+      <div class="stat-section">
+        <h3>🎯 توزيع حالات البطاقات</h3>
+        <div id="stateDonut"></div>
+      </div>
+
+      <div class="stat-section">
+        <h3>🧠 منحنى الاحتفاظ المتوقع (Ebbinghaus)</h3>
+        <canvas class="chart-canvas" id="curveCanvas" width="600" height="220"></canvas>
+        <p style="font-size:.72rem;color:var(--muted);text-align:center;margin-top:8px" id="curveInfo">—</p>
+      </div>
+    </section>
+
+    <section class="tab-content" id="tab-settings">
+      <div class="stat-section">
+        <h3>🎯 الحدود اليومية</h3>
+        <div class="setting-row">
+          <label>الهدف اليومي<span class="hint">عدد البطاقات التي تريد مراجعتها يومياً</span></label>
+          <input type="number" id="setDailyGoal" min="5" max="500">
+        </div>
+        <div class="setting-row">
+          <label>البطاقات الجديدة/يوم<span class="hint">كم بطاقة جديدة تدخل يومياً</span></label>
+          <input type="number" id="setNewPerDay" min="0" max="200">
+        </div>
+        <div class="setting-row">
+          <label>المراجعات/يوم<span class="hint">حد أقصى للمراجعات يومياً</span></label>
+          <input type="number" id="setReviewsPerDay" min="10" max="2000">
+        </div>
+      </div>
+
+      <div class="stat-section">
+        <h3>🧮 إعدادات SM-2</h3>
+        <div class="setting-row">
+          <label>خطوات التعلم (دقائق)<span class="hint">مفصولة بفاصلة: 1, 10</span></label>
+          <input type="text" id="setLearningSteps" style="width:120px">
+        </div>
+        <div class="setting-row">
+          <label>فترة التخرج (أيام)<span class="hint">بعد إتمام خطوات التعلم</span></label>
+          <input type="number" id="setGraduatingInterval" min="1" max="30">
+        </div>
+        <div class="setting-row">
+          <label>فترة "Easy" (أيام)<span class="hint">عند اختيار سهل لأول مرة</span></label>
+          <input type="number" id="setEasyInterval" min="1" max="60">
+        </div>
+        <div class="setting-row">
+          <label>معامل السهولة الابتدائي<span class="hint">Ease Factor (2.5 افتراضي)</span></label>
+          <input type="number" id="setStartingEase" min="1.3" max="3.5" step="0.05">
+        </div>
+      </div>
+
+      <div class="stat-section">
+        <h3>🎨 المظهر والصوت</h3>
+        <div class="setting-row">
+          <label>الوضع الليلي</label>
+          <label class="switch"><input type="checkbox" id="setDark"><span class="slider"></span></label>
+        </div>
+        <div class="setting-row">
+          <label>تنبيهات صوتية<span class="hint">نغمة عند صح/خطأ</span></label>
+          <label class="switch"><input type="checkbox" id="setSound"><span class="slider"></span></label>
+        </div>
+        <div class="setting-row">
+          <label>الاهتزاز<span class="hint">رد فعل لمسي على الجوال</span></label>
+          <label class="switch"><input type="checkbox" id="setHaptic"><span class="slider"></span></label>
+        </div>
+      </div>
+
+      <div class="danger-zone">
+        <h4>⚠️ منطقة الخطر</h4>
+        <button id="btnResetProgress">↺ إعادة تعيين تقدم كل البطاقات</button>
+        <button id="btnResetAll">🗑 مسح كل البيانات والبدء من جديد</button>
+      </div>
+
+      <p style="text-align:center;font-size:.68rem;color:var(--muted);margin-top:16px;line-height:1.8">
+        <b>ذاكرلي Pro v2</b><br>
+        إعداد الطالب: <b>محمد رائد عبد الأمير عبد النبي</b><br>
+        المرحلة الثانية • قسم تقنيات الذكاء الاصطناعي<br>
+        الجامعة الإسلامية — النجف الأشرف<br>
+        مبني بـ HTML5 + CSS3 + Vanilla JavaScript (بدون مكتبات خارجية)
+      </p>
+    </section>
+  </main>
+</div>
+
+<div id="toast"></div>
+
+<div class="modal hidden" id="modal">
+  <div class="modal-content">
+    <div class="modal-header">
+      <h3 id="modalTitle"></h3>
+      <button class="modal-close" id="modalClose">✕</button>
+    </div>
+    <div id="modalBody"></div>
+  </div>
+</div>
+
+<script>
+(function(){
+  'use strict';
+
+  const STORAGE_KEY = 'zakirli_pro_v2_mohammed';
+  const DAY = 24 * 60 * 60 * 1000;
+  const MIN = 60 * 1000;
+
+  const DEFAULT_CARDS = [
+    {id:'c1', deck:'Data Structure', type:'basic', q:'ما هو التعقيد الزمني لخوارزمية البحث الثنائي Binary Search؟', a:'O(log n) — لأنها تقسم المصفوفة إلى نصفين في كل خطوة.'},
+    {id:'c2', deck:'Data Structure', type:'basic', q:'ما الفرق الجوهري بين Stack و Queue؟', a:'Stack: LIFO (آخر داخل أول خارج). Queue: FIFO (أول داخل أول خارج).'},
+    {id:'c3', deck:'Data Structure', type:'basic', q:'ما تعقيد Bubble Sort في أسوأ حالة؟', a:'O(n²) — بسبب المقارنات المتداخلة بين كل زوج من العناصر.'},
+    {id:'c4', deck:'Data Structure', type:'cloze', q:'خوارزمية {{c1::Quick Sort}} متوسط تعقيدها O(n log n) وأسرع من Bubble Sort.', a:''},
+    {id:'c5', deck:'Data Structure', type:'basic', q:'ما هو الـ Hash Table؟', a:'بنية بيانات تربط المفاتيح بالقيم عبر دالة Hash، وتوفر وصولاً بمتوسط O(1).'},
+    {id:'c6', deck:'Microprocessor', type:'basic', q:'ما وظيفة وحدة ALU داخل المعالج؟', a:'وحدة الحساب والمنطق: تنفذ العمليات الحسابية (جمع، طرح) والمنطقية (AND, OR, XOR).'},
+    {id:'c7', deck:'Microprocessor', type:'basic', q:'متى يتفعل Zero Flag (ZF) في المعالج؟', a:'عندما تكون نتيجة العملية الحسابية أو المنطقية تساوي صفراً.'},
+    {id:'c8', deck:'Microprocessor', type:'basic', q:'ما مدى القيم في مسجل 8-Bit غير مؤشر؟', a:'من 0 إلى 255 (2^8 - 1).'},
+    {id:'c9', deck:'Microprocessor', type:'cloze', q:'المسجل {{c1::8-bit}} يخزن 256 قيمة مختلفة.', a:''},
+    {id:'c10', deck:'Microprocessor', type:'basic', q:'ما هو المبدأ المخزون (Stored Program)؟', a:'فكرة أن التعليمات والبيانات تُخزن في نفس الذاكرة — أساس معمارية Von Neumann.'},
+    {id:'c11', deck:'OOP', type:'basic', q:'ما هو التغليف Encapsulation؟', a:'إخفاء البيانات الداخلية للكائن وإتاحة الوصول إليها فقط عبر الدوال العامة.'},
+    {id:'c12', deck:'OOP', type:'basic', q:'اذكر نوعي تعدد الأشكال Polymorphism؟', a:'Compile-time (Overloading) وRun-time (Overriding).'},
+    {id:'c13', deck:'OOP', type:'basic', q:'ما هو الـ Constructor؟', a:'دالة خاصة تُنفذ تلقائياً عند إنشاء كائن جديد لتهيئة خصائصه.'},
+    {id:'c14', deck:'OOP', type:'cloze', q:'الوراثة {{c1::Inheritance}} تسمح للصنف المشتق بإعادة استخدام خصائص الصنف الأساسي.', a:''},
+    {id:'c15', deck:'Sensors', type:'basic', q:'ما الفرق بين Sensor و Transducer؟', a:'Sensor يحس بالكمية الفيزيائية، Transducer يحولها من شكل لآخر (كإشارة كهربائية).'},
+    {id:'c16', deck:'Sensors', type:'basic', q:'اذكر مثالاً على مستشعر قرب؟', a:'Ultrasonic Sensor أو Infrared Sensor.'},
+    {id:'c17', deck:'Sensors', type:'basic', q:'ما هو LVDT؟', a:'مستشعر إزاحة خطي (Linear Variable Differential Transformer) يحول الحركة الميكانيكية إلى إشارة كهربائية متناسبة.'},
+    {id:'c18', deck:'Math', type:'basic', q:'ما هو المشتق Derivative هندسياً؟', a:'معدل التغير اللحظي للدالة = ميل خط المماس عند نقطة.'},
+    {id:'c19', deck:'Math', type:'basic', q:'ما هو التكامل Integral؟', a:'المساحة تحت المنحنى، وهو العملية العكسية للاشتقاق.'},
+    {id:'c20', deck:'عام', type:'basic', q:'ما هو التكرار المتباعد (Spaced Repetition)؟', a:'أسلوب مراجعة يعتمد على زيادة الفترات بين المراجعات تدريجياً لتحسين الاحتفاظ بالمعلومة.'},
+    {id:'c21', deck:'عام', type:'basic', q:'من هو Hermann Ebbinghaus؟', a:'عالم نفس ألماني، رائد دراسة منحنى النسيان (1885).'},
+    {id:'c22', deck:'عام', type:'basic', q:'ما هي خوارزمية SM-2؟', a:'خوارزمية SuperMemo الثانية، تحسب الفترة التالية بناءً على Ease Factor وجودة التقييم.'}
+  ];
+
+  let state = null;
+  let currentCard = null;
+  let cardPhase = 'question';
+  let cardStartTime = 0;
+  let undoStack = [];
+  let cramMode = false;
+  let currentFilter = 'all';
+  let currentSearch = '';
+  let currentMode = 'flashcard';
+  let currentQuizAnswer = null;
+
+  const memStore = {};
+
+  function dateStr(d){
+    const dd = d instanceof Date ? d : new Date(d);
+    return dd.getFullYear() + '-' + String(dd.getMonth()+1).padStart(2,'0') + '-' + String(dd.getDate()).padStart(2,'0');
+  }
+
+  function normalizeCard(c, startingEase){
+    const ease = startingEase || 2.5;
+    if (typeof c.ease !== 'number') c.ease = ease;
+    if (typeof c.interval !== 'number') c.interval = 0;
+    if (typeof c.reps !== 'number') c.reps = 0;
+    if (typeof c.lapses !== 'number') c.lapses = 0;
+    if (typeof c.step !== 'number') c.step = 0;
+    if (!c.state) c.state = 'new';
+    if (typeof c.due !== 'number') c.due = c.state === 'new' ? 0 : Date.now();
+    if (!c.tags) c.tags = [];
+    if (!c.type) c.type = 'basic';
+    if (!c.deck) c.deck = 'عام';
+    if (typeof c.isLeech !== 'boolean') c.isLeech = false;
+    if (typeof c.suspended !== 'boolean') c.suspended = false;
+    if (!c.reviewHistory) c.reviewHistory = [];
+    if (!c.createdAt) c.createdAt = Date.now();
+    return c;
+  }
+
+  function loadState(){
+    let loaded = null;
+    try {
+      const raw = localStorage.getItem(STORAGE_KEY);
+      if (raw) loaded = JSON.parse(raw);
+    } catch(e){}
+    if (!loaded && memStore[STORAGE_KEY]) {
+      try { loaded = JSON.parse(memStore[STORAGE_KEY]); } catch(e){}
+    }
+    if (!loaded) loaded = {};
+    const defaults = {
+      version: 2,
+      cards: JSON.parse(JSON.stringify(DEFAULT_CARDS)),
+      reviews: 0,
+      streak: {current:0, longest:0, lastDate:null},
+      dailyGoal: 20,
+      newToday: 0,
+      reviewsToday: 0,
+      today: dateStr(new Date()),
+      deckFilter: 'الكل',
+      settings: {
+        newPerDay: 20,
+        reviewsPerDay: 200,
+        learningSteps: [1, 10],
+        graduatingInterval: 1,
+        easyInterval: 4,
+        startingEase: 2.5,
+        theme: 'dark',
+        sound: true,
+        haptic: true
+      },
+      reviewLog: {},
+      currentMode: 'flashcard'
+    };
+    const merged = Object.assign({}, defaults, loaded);
+    merged.settings = Object.assign({}, defaults.settings, loaded.settings || {});
+    merged.streak = Object.assign({}, defaults.streak, loaded.streak || {});
+    if (!Array.isArray(merged.cards) || !merged.cards.length) merged.cards = defaults.cards;
+    merged.cards.forEach(function(c){ normalizeCard(c, merged.settings.startingEase); });
+    return merged;
+  }
+
+  function saveState(){
+    try {
+      const raw = JSON.stringify(state);
+      memStore[STORAGE_KEY] = raw;
+      try { localStorage.setItem(STORAGE_KEY, raw); } catch(e){}
+    } catch(e){}
+  }
+
+  function checkDayChange(){
+    const today = dateStr(new Date());
+    if (state.today !== today) {
+      state.today = today;
+      state.newToday = 0;
+      state.reviewsToday = 0;
+      saveState();
+    }
+  }
+
+  function $(id){ return document.getElementById(id); }
+
+  let toastTimer;
+  function toast(msg){
+    const t = $('toast');
+    t.textContent = msg;
+    t.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ t.classList.remove('show'); }, 1700);
+  }
+
+  function escapeHtml(s){
+    return String(s).replace(/[&<>"']/g, function(m){
+      return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m];
+    });
+  }
+
+  function formatInterval(val, isMin){
+    if (isMin) {
+      if (val < 1) return '<1د';
+      if (val < 60) return val + ' د';
+      if (val < 1440) return Math.round(val/60) + ' س';
+      return Math.round(val/1440) + ' يوم';
+    }
+    if (val < 1) return '<يوم';
+    if (val === 1) return 'يوم';
+    if (val < 30) return val + ' يوم';
+    if (val < 365) return Math.round(val/30) + ' شهر';
+    return Math.round(val/365) + ' سنة';
+  }
+
+  let audioCtx = null;
+  function beep(freq, duration){
+    if (!state.settings.sound) return;
+    try {
+      if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+      const o = audioCtx.createOscillator();
+      const g = audioCtx.createGain();
+      o.type = 'sine';
+      o.frequency.value = freq;
+      g.gain.setValueAtTime(0.08, audioCtx.currentTime);
+      g.gain.exponentialRampToValueAtTime(0.001, audioCtx.currentTime + duration/1000);
+      o.connect(g);
+      g.connect(audioCtx.destination);
+      o.start();
+      o.stop(audioCtx.currentTime + duration/1000);
+    } catch(e){}
+  }
+  function haptic(ms){
+    if (!state.settings.haptic) return;
+    if (navigator.vibrate) try { navigator.vibrate(ms); } catch(e){}
+  }
+  function speak(text){
+    try {
+      if (!window.speechSynthesis) { toast('المتصفح لا يدعم النطق'); return; }
+      window.speechSynthesis.cancel();
+      const u = new SpeechSynthesisUtterance(text);
+      u.lang = /[\u0600-\u06FF]/.test(text) ? 'ar-SA' : 'en-US';
+      u.rate = 0.95;
+      window.speechSynthesis.speak(u);
+    } catch(e){}
+  }
+
+  function getSteps(card){ return state.settings.learningSteps; }
+
+  function previewInterval(card, rating){
+    const S = state.settings;
+    const steps = getSteps(card);
+    const isNew = card.state === 'new';
+    const isLearning = card.state === 'learning' || card.state === 'relearning';
+    const isReview = card.state === 'review';
+
+    if (isNew || isLearning) {
+      if (rating === 'again') return {val: steps[0], unit:'min'};
+      if (rating === 'hard') {
+        const curStep = steps[Math.min(card.step || 0, steps.length-1)] || 1;
+        return {val: Math.round(curStep * 1.5), unit:'min'};
+      }
+      if (rating === 'good') {
+        const nextStepIdx = (card.step || 0) + 1;
+        if (nextStepIdx >= steps.length) {
+          return {val: (card.state === 'relearning') ? Math.max(1, Math.round((card.interval||1)*0.5)) : S.graduatingInterval, unit:'day'};
+        }
+        return {val: steps[nextStepIdx], unit:'min'};
+      }
+      if (rating === 'easy') {
+        if (card.state === 'relearning') return {val: Math.max(1, Math.round((card.interval||1)*0.5)) + 1, unit:'day'};
+        return {val: S.easyInterval, unit:'day'};
+      }
+    }
+    if (isReview) {
+      if (rating === 'again') return {val: steps[0], unit:'min'};
+      if (rating === 'hard') return {val: Math.max(1, Math.round((card.interval||1) * 1.2)), unit:'day'};
+      if (rating === 'good') return {val: Math.max(1, Math.round((card.interval||1) * (card.ease || S.startingEase))), unit:'day'};
+      if (rating === 'easy') return {val: Math.max(1, Math.round((card.interval||1) * (card.ease || S.startingEase) * 1.3)), unit:'day'};
+    }
+    return {val: 1, unit:'day'};
+  }
+
+  function applySchedule(card, rating){
+    const now = Date.now();
+    const S = state.settings;
+    const steps = getSteps(card);
+    const wasNew = card.state === 'new';
+    const wasLearning = card.state === 'learning' || card.state === 'relearning';
+    const wasReview = card.state === 'review';
+
+    if (wasNew || wasLearning) {
+      if (rating === 'again') {
+        if (wasNew) card.state = 'learning';
+        card.step = 0;
+        card.due = now + steps[0] * MIN;
+      } else if (rating === 'hard') {
+        if (wasNew) card.state = 'learning';
+        const curStep = steps[Math.min(card.step || 0, steps.length-1)] || 1;
+        card.due = now + Math.round(curStep * 1.5) * MIN;
+      } else if (rating === 'good') {
+        if (wasNew) card.state = 'learning';
+        card.step = (card.step || 0) + 1;
+        if (card.step >= steps.length) {
+          if (card.state === 'relearning') {
+            card.interval = Math.max(1, Math.round((card.interval || 1) * 0.5));
+          } else {
+            card.interval = S.graduatingInterval;
+          }
+          card.state = 'review';
+          if (wasNew) card.ease = S.startingEase;
+          card.due = now + card.interval * DAY;
+          card.reps = (card.reps || 0) + 1;
+          card.step = 0;
+        } else {
+          card.due = now + steps[card.step] * MIN;
+        }
+      } else if (rating === 'easy') {
+        if (card.state === 'relearning') {
+          card.interval = Math.max(1, Math.round((card.interval || 1) * 0.5)) + 1;
+        } else {
+          card.interval = S.easyInterval;
+          card.ease = S.startingEase + 0.15;
+        }
+        card.state = 'review';
+        card.due = now + card.interval * DAY;
+        card.reps = (card.reps || 0) + 1;
+        card.step = 0;
+      }
+    } else if (wasReview) {
+      if (rating === 'again') {
+        card.lapses = (card.lapses || 0) + 1;
+        card.state = 'relearning';
+        card.step = 0;
+        card.ease = Math.max(1.3, (card.ease || S.startingEase) - 0.2);
+        card.due = now + steps[0] * MIN;
+        if (card.lapses >= 8) card.isLeech = true;
+      } else if (rating === 'hard') {
+        card.interval = Math.max(1, Math.round((card.interval || 1) * 1.2));
+        card.ease = Math.max(1.3, (card.ease || S.startingEase) - 0.15);
+        card.due = now + card.interval * DAY;
+        card.reps = (card.reps || 0) + 1;
+      } else if (rating === 'good') {
+        card.interval = Math.max(1, Math.round((card.interval || 1) * (card.ease || S.startingEase)));
+        card.due = now + card.interval * DAY;
+        card.reps = (card.reps || 0) + 1;
+      } else if (rating === 'easy') {
+        card.interval = Math.max(1, Math.round((card.interval || 1) * (card.ease || S.startingEase) * 1.3));
+        card.ease = (card.ease || S.startingEase) + 0.15;
+        card.due = now + card.interval * DAY;
+        card.reps = (card.reps || 0) + 1;
+      }
+    }
+
+    card.lastReview = now;
+    card.reviewHistory = card.reviewHistory || [];
+    card.reviewHistory.push({ t: now, r: rating, interval: card.interval, ease: card.ease, state: card.state });
+    if (card.reviewHistory.length > 50) card.reviewHistory.shift();
+  }
+
+  function updateStreak(){
+    const today = dateStr(new Date());
+    const last = state.streak.lastDate;
+    if (last === today) return;
+    const yesterday = dateStr(new Date(Date.now() - DAY));
+    if (last === yesterday) state.streak.current++;
+    else state.streak.current = 1;
+    state.streak.lastDate = today;
+    if (state.streak.current > state.streak.longest) state.streak.longest = state.streak.current;
+  }
+
+  function getDecks(){
+    const set = {'الكل': true};
+    state.cards.forEach(function(c){ set[c.deck] = true; });
+    return Object.keys(set);
+  }
+
+  function renderDeckChips(){
+    const box = $('deckChips');
+    box.innerHTML = '';
+    if (!state.deckFilter) state.deckFilter = 'الكل';
+    getDecks().forEach(function(deck){
+      const b = document.createElement('button');
+      b.className = 'chip' + (state.deckFilter === deck ? ' active' : '');
+      b.textContent = deck === 'الكل' ? '📚 الكل' : deck;
+      b.addEventListener('click', function(){
+        state.deckFilter = deck;
+        saveState();
+        renderDeckChips();
+        pickNext();
+      });
+      box.appendChild(b);
+    });
+  }
+
+  function getDueCards(){
+    const now = Date.now();
+    const deck = state.deckFilter || 'الكل';
+    let cards = state.cards.filter(function(c){ return !c.suspended; });
+    if (deck !== 'الكل') cards = cards.filter(function(c){ return c.deck === deck; });
+    if (cramMode) return cards.slice().sort(function(a,b){ return a.due - b.due; });
+
+    const learning = cards.filter(function(c){ return (c.state === 'learning' || c.state === 'relearning') && c.due <= now; });
+    const reviews = cards.filter(function(c){ return c.state === 'review' && c.due <= now; });
+    const newCards = cards.filter(function(c){ return c.state === 'new'; });
+    const newRemain = Math.max(0, state.settings.newPerDay - state.newToday);
+    const revRemain = Math.max(0, state.settings.reviewsPerDay - state.reviewsToday);
+
+    return [].concat(
+      learning.sort(function(a,b){ return a.due - b.due; }),
+      reviews.sort(function(a,b){ return a.due - b.due; }).slice(0, revRemain),
+      newCards.slice(0, newRemain)
+    );
+  }
+
+  function parseCloze(text){
+    return text.replace(/\{\{c\d+::([^}]+)\}\}/g, function(m, ans){
+      return '<span class="cloze-blank">[ ___ ]</span>';
+    });
+  }
+  function parseClozeAnswer(text){
+    return text.replace(/\{\{c\d+::([^}]+)\}\}/g, function(m, ans){
+      return '<span class="cloze-answer">' + escapeHtml(ans) + '</span>';
+    });
+  }
+  function getCardQuestion(card){
+    if (card.type === 'cloze') return parseCloze(card.q);
+    return escapeHtml(card.q);
+  }
+  function getCardAnswer(card){
+    if (card.type === 'cloze') return parseClozeAnswer(card.q);
+    return escapeHtml(card.a);
+  }
+  function getCardPlainAnswer(card){
+    if (card.type === 'cloze') {
+      const m = card.q.match(/\{\{c\d+::([^}]+)\}\}/);
+      return m ? m[1] : '';
+    }
+    return card.a;
+  }
+
+  function renderCard(){
+    if (!currentCard) return;
+    const face = $('cardFace');
+    const content = $('cardContent');
+    const hint = $('cardHint');
+    const deckBadge = $('deckBadge');
+    const stateBadge = $('stateBadge');
+
+    face.className = 'card-face';
+    deckBadge.textContent = currentCard.deck;
+
+    let stateText = currentCard.state, stateClass = currentCard.state;
+    if (currentCard.suspended) { stateText = 'موقوفة'; stateClass = 'suspended'; }
+    else if (currentCard.isLeech) { stateText = '⚠️ عنيدة'; stateClass = 'leech'; }
+    else if (currentCard.state === 'new') stateText = 'جديدة';
+    else if (currentCard.state === 'learning') stateText = 'تعلّم ' + (currentCard.step+1);
+    else if (currentCard.state === 'relearning') stateText = 'إعادة تعلّم';
+    else if (currentCard.state === 'review') stateText = 'مراجعة • ' + currentCard.interval + 'ي';
+    stateBadge.textContent = stateText;
+    stateBadge.className = 'state-badge ' + stateClass;
+
+    if (cardPhase === 'question') {
+      hint.style.display = 'block';
+      if (currentMode === 'flashcard') {
+        content.innerHTML = '<div class="card-q">' + getCardQuestion(currentCard) + '</div>';
+        hint.textContent = '👆 اضغط لقلب البطاقة';
+      } else if (currentMode === 'quiz') {
+        renderQuizCard(content, hint);
+      } else if (currentMode === 'type') {
+        renderTypeCard(content, hint);
+      }
+    } else {
+      hint.style.display = 'none';
+      face.classList.add('answer');
+      let html = '';
+      html += '<div class="card-q" style="font-size:1rem;opacity:.85">' + getCardQuestion(currentCard) + '</div>';
+      html += '<div class="card-a">' + getCardAnswer(currentCard) + '</div>';
+      if (currentCard.note) html += '<div class="card-note">📝 ' + escapeHtml(currentCard.note) + '</div>';
+      content.innerHTML = html;
+    }
+    updateRatingButtons();
+  }
+
+  function renderQuizCard(content, hint){
+    hint.style.display = 'none';
+    const correctAnswer = getCardPlainAnswer(currentCard);
+    const pool = state.cards.filter(function(c){
+      return c.id !== currentCard.id && c.deck === currentCard.deck && getCardPlainAnswer(c);
+    }).map(getCardPlainAnswer);
+    const shuffled = pool.slice().sort(function(){ return Math.random() - 0.5; });
+    const options = [correctAnswer];
+    for (let i = 0; i < shuffled.length && options.length < 4; i++) {
+      if (options.indexOf(shuffled[i]) === -1) options.push(shuffled[i]);
+    }
+    while (options.length < 4) options.push('خيار عشوائي ' + (options.length + 1));
+    const shuffledOptions = options.slice().sort(function(){ return Math.random() - 0.5; });
+
+    let html = '<div class="card-q">' + getCardQuestion(currentCard) + '</div><div class="quiz-opts">';
+    shuffledOptions.forEach(function(opt, i){
+      html += '<button class="quiz-opt" data-opt="' + i + '">' + escapeHtml(opt) + '</button>';
+    });
+    html += '</div>';
+    content.innerHTML = html;
+
+    content.querySelectorAll('.quiz-opt').forEach(function(btn){
+      btn.addEventListener('click', function(){
+        const chosen = btn.textContent;
+        const isCorrect = chosen === correctAnswer;
+        content.querySelectorAll('.quiz-opt').forEach(function(b){
+          b.disabled = true;
+          if (b.textContent === correctAnswer) b.classList.add('correct');
+          else if (b === btn) b.classList.add('wrong');
+        });
+        beep(isCorrect ? 880 : 300, isCorrect ? 100 : 200);
+        haptic(isCorrect ? 30 : 80);
+        currentQuizAnswer = isCorrect ? 'good' : 'again';
+        cardPhase = 'answer';
+        setTimeout(function(){
+          const face = $('cardFace');
+          face.className = 'card-face answer' + (isCorrect ? ' correct' : ' wrong');
+          let ansHtml = '<div class="card-q" style="font-size:.95rem;opacity:.85">' + getCardQuestion(currentCard) + '</div>';
+          ansHtml += '<div class="card-a">' + getCardAnswer(currentCard) + '</div>';
+          if (currentCard.note) ansHtml += '<div class="card-note">📝 ' + escapeHtml(currentCard.note) + '</div>';
+          content.innerHTML = ansHtml;
+          updateRatingButtons();
+          if (currentQuizAnswer) preSelectRating(currentQuizAnswer);
+        }, 900);
+      });
+    });
+  }
+
+  function renderTypeCard(content, hint){
+    hint.style.display = 'none';
+    let html = '<div class="card-q">' + getCardQuestion(currentCard) + '</div>';
+    html += '<input type="text" class="type-input" id="typeInput" placeholder="اكتب إجابتك هنا..." autocomplete="off">';
+    html += '<button class="btn full" id="typeSubmit" style="margin-top:8px">✓ تحقق</button>';
+    html += '<div id="typeFeedback"></div>';
+    content.innerHTML = html;
+
+    const input = $('typeInput');
+    const submit = $('typeSubmit');
+    setTimeout(function(){ if (input) input.focus(); }, 100);
+
+    function check(){
+      const typed = (input.value || '').trim();
+      if (!typed) { toast('اكتب إجابتك أولاً'); return; }
+      const correct = getCardPlainAnswer(currentCard);
+      const isCorrect = fuzzyMatch(typed, correct);
+      const fb = $('typeFeedback');
+      if (isCorrect) {
+        fb.innerHTML = '<div class="type-feedback ok">✓ إجابة صحيحة!</div>';
+        $('cardFace').classList.add('correct');
+        currentQuizAnswer = 'good';
+        beep(880, 100); haptic(30);
+      } else {
+        fb.innerHTML = '<div class="type-feedback bad">✗ الإجابة الصحيحة: ' + escapeHtml(correct) + '</div>';
+        $('cardFace').classList.add('wrong');
+        currentQuizAnswer = 'again';
+        beep(300, 200); haptic(80);
+      }
+      input.disabled = true;
+      submit.disabled = true;
+      cardPhase = 'answer';
+      updateRatingButtons();
+      if (currentQuizAnswer) preSelectRating(currentQuizAnswer);
+    }
+
+    submit.addEventListener('click', check);
+    input.addEventListener('keydown', function(e){
+      if (e.key === 'Enter') { e.preventDefault(); check(); }
+    });
+  }
+
+  function fuzzyMatch(typed, correct){
+    const norm = function(s){
+      return s.trim().toLowerCase().replace(/[أإآا]/g,'ا').replace(/ة/g,'ه').replace(/ى/g,'ي')
+        .replace(/[^\w\u0600-\u06FF\s]/g,'').replace(/\s+/g,' ');
+    };
+    const t = norm(typed), c = norm(correct);
+    if (!t || !c) return false;
+    if (t === c) return true;
+    if (c.indexOf(t) !== -1 && t.length >= Math.min(3, c.length * 0.5)) return true;
+    if (t.indexOf(c) !== -1 && c.length >= 3) return true;
+    const tTokens = t.split(' ').filter(function(x){ return x.length > 1; });
+    const cTokens = c.split(' ').filter(function(x){ return x.length > 1; });
+    if (!tTokens.length || !cTokens.length) return false;
+    let matches = 0;
+    tTokens.forEach(function(tk){
+      if (cTokens.some(function(ck){ return ck === tk || ck.indexOf(tk) !== -1 || tk.indexOf(ck) !== -1; })) matches++;
+    });
+    return matches / Math.max(tTokens.length, cTokens.length) >= 0.6;
+  }
+
+  function preSelectRating(rating){
+    document.querySelectorAll('.rate-btn').forEach(function(b){ b.style.boxShadow = ''; });
+    const btn = document.querySelector('.rate-btn[data-rating="' + rating + '"]');
+    if (btn) btn.style.boxShadow = '0 0 0 3px rgba(255,255,255,.5)';
+  }
+
+  function updateRatingButtons(){
+    const enabled = cardPhase === 'answer';
+    document.querySelectorAll('.rate-btn').forEach(function(b){ b.disabled = !enabled; });
+    if (currentCard && enabled) {
+      ['again','hard','good','easy'].forEach(function(r){
+        const p = previewInterval(currentCard, r);
+        const el = $('prev' + r.charAt(0).toUpperCase() + r.slice(1));
+        if (el) el.textContent = formatInterval(p.val, p.unit === 'min');
+      });
+    }
+  }
+
+  function pickNext(){
+    checkDayChange();
+    const queue = getDueCards();
+    if (!queue.length) {
+      currentCard = null;
+      renderEmpty();
+      updateSessionProgress();
+      return;
+    }
+    currentCard = queue[0];
+    cardPhase = 'question';
+    currentQuizAnswer = null;
+    cardStartTime = Date.now();
+    $('studyArea').style.display = 'block';
+    $('emptyState').style.display = 'none';
+    renderCard();
+    updateSessionProgress();
+  }
+
+  function renderEmpty(){
+    $('studyArea').style.display = 'none';
+    $('emptyState').style.display = 'block';
+    const doneToday = state.newToday + state.reviewsToday;
+    $('emptyTitle').textContent = doneToday > 0 ? '🎉 أحسنت! انتهت بطاقات اليوم' : '📚 لا توجد بطاقات مستحقة';
+    $('emptyMsg').textContent = doneToday > 0
+      ? 'أنجزت ' + doneToday + ' بطاقة اليوم — سلسلة ' + state.streak.current + ' يوم 🔥'
+      : 'كل البطاقات مؤجلة لمواعيد قادمة حسب خوارزمية SM-2';
+
+    const statsEl = $('emptyStats');
+    statsEl.innerHTML = '';
+    const items = [
+      {n: doneToday, l:'بطاقات اليوم'},
+      {n: state.streak.current, l:'🔥 سلسلة'},
+      {n: state.cards.filter(function(c){ return c.state === 'review'; }).length, l:'قيد المراجعة'}
+    ];
+    items.forEach(function(it){
+      const d = document.createElement('div');
+      d.className = 'empty-stat';
+      d.innerHTML = '<b>' + it.n + '</b><span>' + it.l + '</span>';
+      statsEl.appendChild(d);
+    });
+  }
+
+  function updateSessionProgress(){
+    const done = state.newToday + state.reviewsToday;
+    const goal = state.dailyGoal;
+    $('sessionDone').textContent = done;
+    $('dailyGoal').textContent = goal;
+    const pct = Math.min(100, (done / goal) * 100);
+    $('sessionProgress').style.width = pct + '%';
+    $('undoBtn').disabled = undoStack.length === 0;
+    $('cramBtn').classList.toggle('active', cramMode);
+  }
+
+  function flipCard(){
+    if (!currentCard || currentMode !== 'flashcard') return;
+    if (cardPhase === 'question') {
+      cardPhase = 'answer';
+      renderCard();
+    }
+  }
+
+  function pushUndo(card){
+    undoStack.push({
+      cardId: card.id,
+      snapshot: JSON.parse(JSON.stringify(card)),
+      newToday: state.newToday,
+      reviewsToday: state.reviewsToday
+    });
+    if (undoStack.length > 20) undoStack.shift();
+  }
+
+  function undoLast(){
+    if (!undoStack.length) { toast('لا يوجد شيء للتراجع عنه'); return; }
+    const last = undoStack.pop();
+    const idx = state.cards.findIndex(function(c){ return c.id === last.cardId; });
+    if (idx >= 0) {
+      state.cards[idx] = last.snapshot;
+      state.newToday = last.newToday;
+      state.reviewsToday = last.reviewsToday;
+      const today = dateStr(new Date());
+      if (state.reviewLog[today] && state.reviewLog[today].count > 0) state.reviewLog[today].count--;
+      saveState();
+      toast('↶ تم التراجع');
+      currentCard = state.cards[idx];
+      cardPhase = 'answer';
+      renderCard();
+      updateSessionProgress();
+    }
+  }
+
+  function rateCurrentCard(rating){
+    if (!currentCard || cardPhase !== 'answer') return;
+    const wasNew = currentCard.state === 'new';
+
+    pushUndo(currentCard);
+
+    const today = dateStr(new Date());
+    if (!state.reviewLog[today]) state.reviewLog[today] = {count:0, correct:0, timeMs:0};
+    state.reviewLog[today].count++;
+    if (rating !== 'again') state.reviewLog[today].correct++;
+    state.reviewLog[today].timeMs += (Date.now() - cardStartTime);
+
+    if (wasNew) state.newToday++;
+    else state.reviewsToday++;
+    state.reviews++;
+
+    applySchedule(currentCard, rating);
+    updateStreak();
+
+    if (rating === 'again') { beep(300, 180); haptic(70); }
+    else if (rating === 'easy') { beep(1000, 90); haptic(20); }
+    else { beep(700, 90); haptic(20); }
+
+    saveState();
+    pickNext();
+  }
+
+  function bindStudyEvents(){
+    $('cardFace').addEventListener('click', function(e){
+      if (e.target.closest('.tts-btn')) return;
+      if (e.target.closest('.quiz-opt')) return;
+      if (e.target.closest('.type-input') || e.target.closest('#typeSubmit')) return;
+      if (currentMode === 'flashcard') flipCard();
+    });
+
+    document.querySelectorAll('.rate-btn').forEach(function(b){
+      b.addEventListener('click', function(){ rateCurrentCard(b.dataset.rating); });
+    });
+
+    $('undoBtn').addEventListener('click', undoLast);
+
+    $('cramBtn').addEventListener('click', function(){
+      cramMode = !cramMode;
+      updateSessionProgress();
+      pickNext();
+      toast(cramMode ? '⚡ وضع المذاكرة السريعة' : '✓ وضع الجدولة العادي');
+    });
+
+    document.querySelectorAll('.mode-btn').forEach(function(b){
+      b.addEventListener('click', function(){
+        document.querySelectorAll('.mode-btn').forEach(function(x){ x.classList.remove('active'); });
+        b.classList.add('active');
+        currentMode = b.dataset.mode;
+        state.currentMode = currentMode;
+        saveState();
+        cardPhase = 'question';
+        currentQuizAnswer = null;
+        renderCard();
+      });
+    });
+
+    $('ttsBtn').addEventListener('click', function(e){
+      e.stopPropagation();
+      if (!currentCard) return;
+      const text = cardPhase === 'answer'
+        ? getCardPlainAnswer(currentCard)
+        : currentCard.q.replace(/\{\{c\d+::([^}]+)\}\}/g,'[blank]');
+      speak(text);
+    });
+  }
+
+  function renderBrowse(){
+    const listEl = $('cardList');
+    listEl.innerHTML = '';
+    let cards = state.cards.slice();
+
+    if (currentFilter === 'new') cards = cards.filter(function(c){ return c.state === 'new'; });
+    else if (currentFilter === 'learning') cards = cards.filter(function(c){ return c.state === 'learning' || c.state === 'relearning'; });
+    else if (currentFilter === 'review') cards = cards.filter(function(c){ return c.state === 'review'; });
+    else if (currentFilter === 'leech') cards = cards.filter(function(c){ return c.isLeech; });
+    else if (currentFilter === 'suspended') cards = cards.filter(function(c){ return c.suspended; });
+
+    if (currentSearch) {
+      const q = currentSearch.toLowerCase();
+      cards = cards.filter(function(c){
+        return c.q.toLowerCase().indexOf(q) !== -1 || (c.a || '').toLowerCase().indexOf(q) !== -1 || c.deck.toLowerCase().indexOf(q) !== -1;
+      });
+    }
+
+    if (!cards.length) {
+      listEl.innerHTML = '<div class="empty-list">لا توجد بطاقات تطابق الفلتر</div>';
+      return;
+    }
+
+    cards.slice().reverse().forEach(function(card){
+      const el = document.createElement('div');
+      el.className = 'list-card';
+      if (card.suspended) el.classList.add('suspended');
+      if (card.isLeech) el.classList.add('leech');
+
+      let stateText = card.state, stateClass = card.state;
+      if (card.suspended) { stateText = 'موقوفة'; stateClass = 'suspended'; }
+      else if (card.isLeech) { stateText = '⚠️ عنيدة'; stateClass = 'leech'; }
+      else if (card.state === 'new') stateText = 'جديدة';
+      else if (card.state === 'learning') stateText = 'تعلّم';
+      else if (card.state === 'relearning') stateText = 'إعادة تعلّم';
+      else if (card.state === 'review') stateText = 'مراجعة';
+
+      el.innerHTML =
+        '<div class="lc-head">' +
+          '<span class="lc-deck">' + escapeHtml(card.deck) + '</span>' +
+          '<span class="lc-state ' + stateClass + '">' + stateText + '</span>' +
+        '</div>' +
+        '<div class="lc-q">' + escapeHtml(card.q.replace(/\{\{c\d+::([^}]+)\}\}/g, '[$1]')) + '</div>' +
+        '<div class="lc-a">' + escapeHtml(card.a || '') + '</div>' +
+        '<div class="lc-meta">Ease ' + (card.ease||2.5).toFixed(2) + ' • Int ' + (card.interval||0) + 'd • Reps ' + (card.reps||0) + '</div>';
+
+      el.addEventListener('click', function(){ openCardModal(card); });
+      listEl.appendChild(el);
+    });
+  }
+
+  function openCardModal(card){
+    openModal('تفاصيل البطاقة', buildCardModalBody(card));
+  }
+
+  function buildCardModalBody(card){
+    let html = '';
+    html += '<div style="margin-bottom:12px"><strong>الموضوع:</strong> ' + escapeHtml(card.deck) + '</div>';
+    html += '<div style="margin-bottom:12px"><strong>الحالة:</strong> ' + card.state + '</div>';
+    html += '<div style="margin-bottom:12px"><strong>السؤال:</strong><br>' + escapeHtml(card.q.replace(/\{\{c\d+::([^}]+)\}\}/g, '[$1]')) + '</div>';
+    if (card.a) html += '<div style="margin-bottom:12px"><strong>الإجابة:</strong><br>' + escapeHtml(card.a) + '</div>';
+    html += '<div style="margin-bottom:12px;font-size:.82rem;color:var(--muted)">Ease: ' + (card.ease||2.5).toFixed(2) + ' • Interval: ' + (card.interval||0) + ' يوم • Reps: ' + (card.reps||0) + ' • Lapses: ' + (card.lapses||0) + '</div>';
+
+    html += '<div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:14px">';
+    html += '<button class="btn sec" onclick="window._editCard(\'' + card.id + '\')">✏️ تعديل</button>';
+    html += '<button class="btn sec" onclick="window._suspendCard(\'' + card.id + '\')">' + (card.suspended ? '▶️ استئناف' : '⏸ إيقاف') + '</button>';
+    html += '<button class="btn sec" onclick="window._resetCard(\'' + card.id + '\')">↺ إعادة تعيين</button>';
+    html += '<button class="btn sec" style="background:rgba(239,68,68,.2);color:#fca5a5;border-color:rgba(239,68,68,.4)" onclick="window._deleteCard(\'' + card.id + '\')">🗑 حذف</button>';
+    html += '</div>';
+
+    html += '<div style="margin-top:14px"><strong style="font-size:.86rem">📜 سجل المراجعات (' + card.reviewHistory.length + ')</strong></div>';
+    if (card.reviewHistory.length === 0) {
+      html += '<div style="color:var(--muted);font-size:.8rem;padding:10px 0">لا توجد مراجعات بعد</div>';
+    } else {
+      card.reviewHistory.slice().reverse().forEach(function(h){
+        const d = new Date(h.t);
+        const dateTxt = d.toLocaleDateString('en-GB') + ' ' + d.toLocaleTimeString('en-GB', {hour:'2-digit', minute:'2-digit'});
+        html += '<div class="history-item">' +
+          '<span class="history-rating ' + h.r + '">' + h.r + '</span>' +
+          '<span style="color:var(--muted);font-size:.72rem">Int: ' + (h.interval||0) + 'd • Ease: ' + (h.ease||0).toFixed(2) + '</span>' +
+          '<span class="history-date">' + dateTxt + '</span>' +
+        '</div>';
+      });
+    }
+    return html;
+  }
+
+  window._editCard = function(id){
+    const card = state.cards.find(function(c){ return c.id === id; });
+    if (!card) return;
+    const body =
+      '<div class="add-card-form">' +
+        '<label style="font-size:.78rem;color:var(--muted)">المادة</label>' +
+        '<input type="text" id="editDeck" value="' + escapeHtml(card.deck) + '">' +
+        '<label style="font-size:.78rem;color:var(--muted)">السؤال</label>' +
+        '<textarea id="editQ">' + escapeHtml(card.q) + '</textarea>' +
+        '<label style="font-size:.78rem;color:var(--muted)">الإجابة</label>' +
+        '<textarea id="editA">' + escapeHtml(card.a || '') + '</textarea>' +
+        '<button class="btn full" onclick="window._saveEdit(\'' + id + '\')">💾 حفظ التعديلات</button>' +
+      '</div>';
+    openModal('تعديل البطاقة', body);
+  };
+
+  window._saveEdit = function(id){
+    const card = state.cards.find(function(c){ return c.id === id; });
+    if (!card) return;
+    card.deck = $('editDeck').value.trim() || 'عام';
+    card.q = $('editQ').value.trim();
+    card.a = $('editA').value.trim();
+    saveState();
+    closeModal();
+    toast('✓ تم الحفظ');
+    renderBrowse();
+  };
+
+  window._suspendCard = function(id){
+    const card = state.cards.find(function(c){ return c.id === id; });
+    if (!card) return;
+    card.suspended = !card.suspended;
+    saveState();
+    closeModal();
+    toast(card.suspended ? '⏸ تم الإيقاف' : '▶️ تم الاستئناف');
+    renderBrowse();
+  };
+
+  window._resetCard = function(id){
+    const card = state.cards.find(function(c){ return c.id === id; });
+    if (!card) return;
+    card.state = 'new'; card.due = 0; card.interval = 0; card.reps = 0;
+    card.step = 0; card.ease = state.settings.startingEase;
+    card.lapses = 0; card.isLeech = false; card.reviewHistory = [];
+    saveState();
+    closeModal();
+    toast('↺ تم إعادة تعيين البطاقة');
+    renderBrowse();
+  };
+
+  window._deleteCard = function(id){
+    if (!confirm('حذف البطاقة نهائياً؟')) return;
+    state.cards = state.cards.filter(function(c){ return c.id !== id; });
+    saveState();
+    closeModal();
+    toast('🗑 تم الحذف');
+    renderBrowse();
+  };
+
+  function renderStats(){
+    const now = Date.now();
+    $('statStreak').textContent = state.streak.current;
+    $('statTotalReviews').textContent = state.reviews;
+    $('statMastered').textContent = state.cards.filter(function(c){ return c.reps >= 3; }).length;
+    $('statLeech').textContent = state.cards.filter(function(c){ return c.isLeech; }).length;
+
+    const done = state.newToday + state.reviewsToday;
+    const goal = state.dailyGoal;
+    const pct = Math.min(100, Math.round((done / goal) * 100));
+    $('goalPct').textContent = pct + '%';
+    $('goalTitle').textContent = done + ' / ' + goal + ' بطاقة';
+    const circumference = 2 * Math.PI * 42;
+    $('goalRing').style.strokeDasharray = circumference;
+    $('goalRing').style.strokeDashoffset = circumference * (1 - pct / 100);
+
+    const heat = $('heatmap');
+    heat.innerHTML = '';
+    let totalHeat = 0;
+    const days = [];
+    for (let i = 89; i >= 0; i--) {
+      const d = new Date(now - i * DAY);
+      const k = dateStr(d);
+      const c = state.reviewLog[k] ? state.reviewLog[k].count : 0;
+      days.push({date:d, key:k, count:c});
+      totalHeat += c;
+    }
+    const maxC = Math.max(1, Math.max.apply(null, days.map(function(d){ return d.count; })));
+    days.forEach(function(d){
+      const cell = document.createElement('div');
+      let level = 0;
+      if (d.count > 0) {
+        const ratio = d.count / maxC;
+        if (ratio < 0.25) level = 1;
+        else if (ratio < 0.5) level = 2;
+        else if (ratio < 0.75) level = 3;
+        else level = 4;
+      }
+      cell.className = 'heat-cell' + (level ? ' l' + level : '');
+      cell.title = d.key + ' • ' + d.count + ' مراجعة';
+      heat.appendChild(cell);
+    });
+    $('heatSummary').textContent = 'إجمالي: ' + totalHeat + ' مراجعة';
+
+    drawReviewsChart();
+
+    const subjBars = $('subjectBars');
+    subjBars.innerHTML = '';
+    const subjMap = {};
+    state.cards.forEach(function(c){ subjMap[c.deck] = (subjMap[c.deck] || 0) + 1; });
+    const maxSubj = Math.max(1, Math.max.apply(null, Object.values(subjMap)));
+    Object.keys(subjMap).sort(function(a,b){ return subjMap[b] - subjMap[a]; }).forEach(function(sub){
+      const pct2 = (subjMap[sub] / maxSubj) * 100;
+      const row = document.createElement('div');
+      row.className = 'subj-bar';
+      row.innerHTML =
+        '<div class="lbl"><span>' + escapeHtml(sub) + '</span><span>' + subjMap[sub] + ' بطاقة</span></div>' +
+        '<div class="track"><div class="fill" style="width:' + pct2 + '%"></div></div>';
+      subjBars.appendChild(row);
+    });
+
+    drawStateDonut();
+    drawRetentionCurve();
+  }
+
+  function drawReviewsChart(){
+    const c = $('reviewsChart');
+    const g = c.getContext('2d');
+    const W = c.width, H = c.height;
+    g.fillStyle = state.settings.theme === 'light' ? '#f8fafc' : '#0a1020';
+    g.fillRect(0, 0, W, H);
+    g.strokeStyle = 'rgba(148,163,184,.13)';
+    g.lineWidth = 1;
+    for (let i = 1; i < 4; i++) {
+      g.beginPath(); g.moveTo(0, H * i / 4); g.lineTo(W, H * i / 4); g.stroke();
+    }
+
+    const now = Date.now();
+    const data = [];
+    for (let i = 29; i >= 0; i--) {
+      const d = new Date(now - i * DAY);
+      const k = dateStr(d);
+      data.push({ date: d, count: state.reviewLog[k] ? state.reviewLog[k].count : 0 });
+    }
+    const maxC = Math.max(1, Math.max.apply(null, data.map(function(d){ return d.count; })));
+
+    const barW = (W - 40) / 30;
+    data.forEach(function(d, i){
+      const x = 20 + i * barW;
+      const h = (d.count / maxC) * (H - 40);
+      const grad = g.createLinearGradient(0, H - 20 - h, 0, H - 20);
+      grad.addColorStop(0, '#38bdf8');
+      grad.addColorStop(1, '#8b5cf6');
+      g.fillStyle = grad;
+      g.fillRect(x + 1, H - 20 - h, barW - 2, h);
+      if (d.count > 0 && i % 5 === 0) {
+        g.fillStyle = state.settings.theme === 'light' ? '#334155' : '#cbd5e1';
+        g.font = '600 10px Tahoma';
+        g.textAlign = 'center';
+        g.fillText(d.count, x + barW/2, H - 22 - h);
+      }
+    });
+
+    g.fillStyle = '#64748b';
+    g.font = '600 10px Tahoma';
+    g.textAlign = 'center';
+    data.forEach(function(d, i){
+      if (i % 5 === 0) {
+        const x = 20 + i * barW + barW/2;
+        g.fillText(d.date.getDate() + '/' + (d.date.getMonth()+1), x, H - 4);
+      }
+    });
+  }
+
+  function drawStateDonut(){
+    const wrap = $('stateDonut');
+    const counts = { new:0, learning:0, review:0, leech:0, suspended:0 };
+    state.cards.forEach(function(c){
+      if (c.suspended) counts.suspended++;
+      else if (c.isLeech) counts.leech++;
+      else if (c.state === 'new') counts.new++;
+      else if (c.state === 'learning' || c.state === 'relearning') counts.learning++;
+      else if (c.state === 'review') counts.review++;
+    });
+
+    const total = state.cards.length || 1;
+    const segs = [
+      {key:'new', color:'#38bdf8', label:'جديدة'},
+      {key:'learning', color:'#f59e0b', label:'تعلّم'},
+      {key:'review', color:'#22c55e', label:'مراجعة'},
+      {key:'leech', color:'#ef4444', label:'عنيدة'},
+      {key:'suspended', color:'#94a3b8', label:'موقوفة'}
+    ];
+
+    let conicParts = [];
+    let acc = 0;
+    segs.forEach(function(s){
+      const pct = (counts[s.key] / total) * 100;
+      if (pct > 0) {
+        conicParts.push(s.color + ' ' + acc + '% ' + (acc + pct) + '%');
+        acc += pct;
+      }
+    });
+    if (!conicParts.length) conicParts.push('#334155 0% 100%');
+
+    let html = '<div style="display:flex;align-items:center;gap:16px;flex-wrap:wrap">';
+    html += '<div style="width:130px;height:130px;border-radius:50%;background:conic-gradient(' + conicParts.join(',') + ');display:flex;align-items:center;justify-content:center;flex-shrink:0">';
+    html += '<div style="width:90px;height:90px;border-radius:50%;background:var(--card);display:flex;flex-direction:column;align-items:center;justify-content:center">';
+    html += '<b style="font-size:1.3rem;font-weight:800">' + state.cards.length + '</b>';
+    html += '<span style="font-size:.66rem;color:var(--muted)">بطاقة</span>';
+    html += '</div></div>';
+    html += '<div style="flex:1;min-width:130px">';
+    segs.forEach(function(s){
+      if (counts[s.key] > 0) {
+        html += '<div style="display:flex;justify-content:space-between;padding:4px 0;font-size:.8rem">';
+        html += '<span><span style="display:inline-block;width:10px;height:10px;border-radius:3px;background:' + s.color + ';margin-left:6px"></span>' + s.label + '</span>';
+        html += '<span style="color:var(--muted);font-weight:700">' + counts[s.key] + '</span>';
+        html += '</div>';
+      }
+    });
+    html += '</div></div>';
+    wrap.innerHTML = html;
+  }
+
+  function drawRetentionCurve(){
+    const c = $('curveCanvas');
+    const g = c.getContext('2d');
+    const W = c.width, H = c.height;
+    g.fillStyle = state.settings.theme === 'light' ? '#f8fafc' : '#0a1020';
+    g.fillRect(0, 0, W, H);
+
+    const reviews = state.cards.filter(function(c){ return c.state === 'review'; });
+    let avgInterval = 1, avgEase = 2.5;
+    if (reviews.length) {
+      avgInterval = reviews.reduce(function(s,c){ return s + (c.interval||1); }, 0) / reviews.length;
+      avgEase = reviews.reduce(function(s,c){ return s + (c.ease||2.5); }, 0) / reviews.length;
+    }
+    const stability = Math.max(1, avgInterval * 0.65 * avgEase * 0.62);
+
+    g.strokeStyle = 'rgba(148,163,184,.13)';
+    for (let i = 1; i < 4; i++) {
+      g.beginPath(); g.moveTo(0, H * i / 4); g.lineTo(W, H * i / 4); g.stroke();
+    }
+
+    const days = 30;
+    const curvePts = [];
+    for (let d = 0; d <= days; d++) {
+      const x = 20 + (d / days) * (W - 40);
+      const retention = Math.exp(-d / stability);
+      const y = H - 20 - retention * (H - 44);
+      curvePts.push({x, y, r: retention, d});
+    }
+
+    g.beginPath();
+    curvePts.forEach(function(p, i){ if (i === 0) g.moveTo(p.x, p.y); else g.lineTo(p.x, p.y); });
+    g.lineTo(W - 20, H - 20); g.lineTo(20, H - 20); g.closePath();
+    const fillGrad = g.createLinearGradient(0, 0, W, 0);
+    fillGrad.addColorStop(0, 'rgba(34,197,94,.25)');
+    fillGrad.addColorStop(1, 'rgba(56,189,248,.08)');
+    g.fillStyle = fillGrad; g.fill();
+
+    g.beginPath();
+    curvePts.forEach(function(p, i){ if (i === 0) g.moveTo(p.x, p.y); else g.lineTo(p.x, p.y); });
+    g.strokeStyle = '#22c55e'; g.lineWidth = 2.5; g.stroke();
+
+    g.fillStyle = '#94a3b8';
+    g.font = '600 11px Tahoma';
+    g.textAlign = 'left';
+    g.fillText('100%', 22, 18);
+    g.fillText('0%', 22, H - 6);
+    g.textAlign = 'right';
+    g.fillText('يوم ' + days, W - 20, H - 6);
+
+    $('curveInfo').textContent = 'متوسط الاستقرار: ' + stability.toFixed(1) + ' يوم • متوسط Ease: ' + avgEase.toFixed(2) + ' • بعد ' + stability.toFixed(0) + ' يوم يبقى ~37% من المعلومة';
+  }
+
+  function renderSettings(){
+    $('setDailyGoal').value = state.dailyGoal;
+    $('setNewPerDay').value = state.settings.newPerDay;
+    $('setReviewsPerDay').value = state.settings.reviewsPerDay;
+    $('setLearningSteps').value = state.settings.learningSteps.join(',');
+    $('setGraduatingInterval').value = state.settings.graduatingInterval;
+    $('setEasyInterval').value = state.settings.easyInterval;
+    $('setStartingEase').value = state.settings.startingEase;
+    $('setDark').checked = state.settings.theme === 'dark';
+    $('setSound').checked = state.settings.sound;
+    $('setHaptic').checked = state.settings.haptic;
+  }
+
+  function bindSettings(){
+    $('setDailyGoal').addEventListener('change', function(){
+      state.dailyGoal = Math.max(5, Math.min(500, Number(this.value) || 20));
+      this.value = state.dailyGoal; saveState(); updateSessionProgress();
+    });
+    $('setNewPerDay').addEventListener('change', function(){
+      state.settings.newPerDay = Math.max(0, Math.min(200, Number(this.value) || 0));
+      this.value = state.settings.newPerDay; saveState();
+    });
+    $('setReviewsPerDay').addEventListener('change', function(){
+      state.settings.reviewsPerDay = Math.max(10, Math.min(2000, Number(this.value) || 200));
+      this.value = state.settings.reviewsPerDay; saveState();
+    });
+    $('setLearningSteps').addEventListener('change', function(){
+      const parts = this.value.split(',').map(function(x){ return Number(x.trim()); }).filter(function(x){ return x > 0 && x < 1440; });
+      if (parts.length === 0) { toast('أدخل أرقاماً مفصولة بفاصلة'); return; }
+      state.settings.learningSteps = parts; this.value = parts.join(','); saveState();
+      toast('✓ تم الحفظ');
+    });
+    $('setGraduatingInterval').addEventListener('change', function(){
+      state.settings.graduatingInterval = Math.max(1, Math.min(30, Number(this.value) || 1));
+      this.value = state.settings.graduatingInterval; saveState();
+    });
+    $('setEasyInterval').addEventListener('change', function(){
+      state.settings.easyInterval = Math.max(1, Math.min(60, Number(this.value) || 4));
+      this.value = state.settings.easyInterval; saveState();
+    });
+    $('setStartingEase').addEventListener('change', function(){
+      state.settings.startingEase = Math.max(1.3, Math.min(3.5, Number(this.value) || 2.5));
+      this.value = state.settings.startingEase; saveState();
+    });
+    $('setDark').addEventListener('change', function(){
+      state.settings.theme = this.checked ? 'dark' : 'light';
+      applyTheme(); saveState();
+      if (document.querySelector('.tab.active').dataset.tab === 'stats') renderStats();
+    });
+    $('setSound').addEventListener('change', function(){ state.settings.sound = this.checked; saveState(); });
+    $('setHaptic').addEventListener('change', function(){ state.settings.haptic = this.checked; saveState(); });
+
+    $('btnResetProgress').addEventListener('click', function(){
+      if (!confirm('إعادة تعيين تقدم كل البطاقات؟ (ستُفقد سجلات المراجعة)')) return;
+      state.cards.forEach(function(c){
+        c.state = 'new'; c.due = 0; c.interval = 0; c.reps = 0; c.step = 0;
+        c.ease = state.settings.startingEase; c.lapses = 0; c.isLeech = false; c.reviewHistory = [];
+      });
+      state.newToday = 0; state.reviewsToday = 0; state.reviews = 0; state.reviewLog = {};
+      saveState(); toast('↺ تم إعادة التعيين'); pickNext();
+    });
+
+    $('btnResetAll').addEventListener('click', function(){
+      if (!confirm('مسح كل البيانات والعودة للبداية؟')) return;
+      try { localStorage.removeItem(STORAGE_KEY); } catch(e){}
+      delete memStore[STORAGE_KEY];
+      state = loadState();
+      saveState();
+      toast('🗑 تم المسح الكامل');
+      refreshAll();
+    });
+  }
+
+  function applyTheme(){
+    if (state.settings.theme === 'light') document.body.classList.add('light');
+    else document.body.classList.remove('light');
+    $('themeToggle').textContent = state.settings.theme === 'light' ? '☀️' : '🌙';
+  }
+
+  function exportData(){
+    const data = JSON.stringify(state, null, 2);
+    const blob = new Blob([data], {type:'application/json'});
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = 'zakirli-backup-mohammed-' + dateStr(new Date()) + '.json';
+    a.click();
+    URL.revokeObjectURL(url);
+    toast('📤 تم تصدير الملف');
+  }
+
+  function importData(){
+    const body =
+      '<p style="font-size:.84rem;margin-bottom:10px">الصق محتوى ملف JSON هنا:</p>' +
+      '<textarea id="importText" style="width:100%;min-height:120px;padding:10px;border-radius:10px;border:1px solid var(--border);background:var(--card2);color:var(--text);font-family:monospace;font-size:.78rem" placeholder=\'{"cards":[...]}\'></textarea>' +
+      '<button class="btn full" style="margin-top:10px" onclick="window._doImport()">📥 استيراد</button>' +
+      '<button class="btn sec full" style="margin-top:6px" onclick="window._doMergeImport()">🔀 دمج مع البيانات الحالية</button>';
+    openModal('استيراد البيانات', body);
+  }
+
+  window._doImport = function(){
+    try {
+      const data = JSON.parse($('importText').value);
+      if (!data.cards || !Array.isArray(data.cards)) throw new Error('no cards');
+      data.cards.forEach(function(c){ normalizeCard(c, state.settings.startingEase); });
+      state.cards = data.cards;
+      saveState(); closeModal(); toast('✓ تم الاستيراد'); refreshAll();
+    } catch (e) { toast('✗ الملف غير صالح'); }
+  };
+
+  window._doMergeImport = function(){
+    try {
+      const data = JSON.parse($('importText').value);
+      if (!data.cards || !Array.isArray(data.cards)) throw new Error('no cards');
+      const existingIds = {};
+      state.cards.forEach(function(c){ existingIds[c.id] = true; });
+      let added = 0;
+      data.cards.forEach(function(c){
+        if (!existingIds[c.id]) {
+          c.id = c.id || 'imp-' + Date.now() + '-' + Math.random().toString(36).slice(2,7);
+          normalizeCard(c, state.settings.startingEase);
+          state.cards.push(c); added++;
+        }
+      });
+      saveState(); closeModal(); toast('✓ أضيفت ' + added + ' بطاقة'); refreshAll();
+    } catch (e) { toast('✗ الملف غير صالح'); }
+  };
+
+  function openAddCardModal(){
+    const body =
+      '<div class="add-card-form">' +
+        '<label style="font-size:.78rem;color:var(--muted)">المادة</label>' +
+        '<input type="text" id="newDeck" list="deckList" placeholder="مثال: Data Structure">' +
+        '<datalist id="deckList">' + getDecks().filter(function(d){ return d !== 'الكل'; }).map(function(d){ return '<option value="' + escapeHtml(d) + '">'; }).join('') + '</datalist>' +
+        '<label style="font-size:.78rem;color:var(--muted)">نوع البطاقة</label>' +
+        '<select id="newType">' +
+          '<option value="basic">عادية (سؤال + إجابة)</option>' +
+          '<option value="cloze">Cloze (فراغ: استخدم {{c1::كلمة}})</option>' +
+        '</select>' +
+        '<label style="font-size:.78rem;color:var(--muted)">السؤال</label>' +
+        '<textarea id="newQ" placeholder="اكتب السؤال هنا..."></textarea>' +
+        '<label style="font-size:.78rem;color:var(--muted)">الإجابة (تُترك فارغة في Cloze)</label>' +
+        '<textarea id="newA" placeholder="اكتب الإجابة هنا..."></textarea>' +
+        '<label style="font-size:.78rem;color:var(--muted)">ملاحظة (اختياري)</label>' +
+        '<textarea id="newNote" placeholder="معلومة إضافية..."></textarea>' +
+        '<button class="btn full" onclick="window._doAddCard()">💾 حفظ البطاقة</button>' +
+      '</div>';
+    openModal('بطاقة جديدة', body);
+  }
+
+  window._doAddCard = function(){
+    const deck = $('newDeck').value.trim() || 'عام';
+    const type = $('newType').value;
+    const q = $('newQ').value.trim();
+    const a = $('newA').value.trim();
+    const note = $('newNote').value.trim();
+    if (!q) { toast('اكتب السؤال'); return; }
+    if (type === 'basic' && !a) { toast('اكتب الإجابة'); return; }
+    if (type === 'cloze' && !/\{\{c\d+::[^}]+\}\}/.test(q)) { toast('Cloze يحتاج {{c1::...}}'); return; }
+    state.cards.push(normalizeCard({
+      id: 'new-' + Date.now() + '-' + Math.random().toString(36).slice(2,7),
+      deck: deck, type: type, q: q, a: a, note: note
+    }, state.settings.startingEase));
+    saveState(); closeModal(); toast('✓ أضيفت البطاقة');
+    renderDeckChips(); renderBrowse(); pickNext();
+  };
+
+  function openModal(title, html){
+    $('modalTitle').textContent = title;
+    $('modalBody').innerHTML = html;
+    $('modal').classList.remove('hidden');
+  }
+  function closeModal(){ $('modal').classList.add('hidden'); }
+
+  function openAboutModal(){
+    const html =
+      '<div class="project-card">' +
+        '<div class="pc-row"><span>اسم المشروع</span><span>ذاكرلي Pro — نظام مراجعة ذكي</span></div>' +
+        '<div class="pc-row"><span>إعداد الطالب</span><span>محمد رائد عبد الأمير عبد النبي</span></div>' +
+        '<div class="pc-row"><span>المرحلة</span><span>الثانية — الدراسة الصباحية</span></div>' +
+        '<div class="pc-row"><span>القسم</span><span>تقنيات الذكاء الاصطناعي</span></div>' +
+        '<div class="pc-row"><span>الجامعة</span><span>الجامعة الإسلامية — النجف الأشرف</span></div>' +
+        '<div class="pc-row"><span>السنة الدراسية</span><span>2026 – 2027</span></div>' +
+      '</div>' +
+      '<div style="margin-top:14px;font-size:.82rem;line-height:1.7;color:var(--text2)">' +
+        '<strong style="color:var(--cyan)">🧠 الفكرة:</strong> تطبيق ويب تفاعلي لتنظيم مراجعة المواد الجامعية باستخدام التكرار المتباعد (Spaced Repetition)، يقلل النسيان عبر جدولة كل بطاقة حسب صعوبتها وسهولتها.<br><br>' +
+        '<strong style="color:var(--cyan)">⚙️ الخوارزميات:</strong><br>' +
+        '<span class="pc-badge">SM-2 (SuperMemo-2)</span>' +
+        '<span class="pc-badge">Ease Factor</span>' +
+        '<span class="pc-badge">Learning Steps</span>' +
+        '<span class="pc-badge">Leech Detection</span>' +
+        '<span class="pc-badge">Ebbinghaus Curve</span>' +
+        '<span class="pc-badge">Fuzzy String Matching</span>' +
+        '<span class="pc-badge">Cloze Deletion</span><br><br>' +
+        '<strong style="color:var(--cyan)">🛠️ التقنيات:</strong> HTML5 + CSS3 + Vanilla JavaScript + Canvas 2D + Web Audio API + Web Speech API + LocalStorage (يعمل أوفلاين بدون مكتبات خارجية).<br><br>' +
+        '<strong style="color:var(--cyan)">🎯 المزايا:</strong> 3 أنماط دراسة (بطاقة/اختبار/كتابة) • مسار تعلم متدرج • إحصائيات متقدمة (خريطة 90 يوم + منحنى الاحتفاظ) • تراجع للعمليات • استيراد/تصدير JSON • نطق صوتي • اختصارات لوحة مفاتيح • 22 بطاقة جاهزة من مواد قسمنا.' +
+      '</div>';
+    openModal('ℹ️ بطاقة المشروع', html);
+  }
+
+  function bindTabs(){
+    document.querySelectorAll('.tab').forEach(function(tab){
+      tab.addEventListener('click', function(){
+        document.querySelectorAll('.tab').forEach(function(t){ t.classList.remove('active'); });
+        document.querySelectorAll('.tab-content').forEach(function(c){ c.classList.remove('active'); });
+        tab.classList.add('active');
+        const target = $('tab-' + tab.dataset.tab);
+        if (target) target.classList.add('active');
+        if (tab.dataset.tab === 'stats') renderStats();
+        if (tab.dataset.tab === 'browse') renderBrowse();
+        if (tab.dataset.tab === 'settings') renderSettings();
+      });
+    });
+  }
+
+  document.addEventListener('keydown', function(e){
+    const t = e.target;
+    if (t && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA' || t.isContentEditable)) return;
+    if (!$('modal').classList.contains('hidden')) {
+      if (e.key === 'Escape') closeModal();
+      return;
+    }
+    const activeTab = document.querySelector('.tab.active');
+    if (!activeTab || activeTab.dataset.tab !== 'study') return;
+
+    if (e.key === ' ') { e.preventDefault(); flipCard(); return; }
+    if (e.key === '1') { rateCurrentCard('again'); return; }
+    if (e.key === '2') { rateCurrentCard('hard'); return; }
+    if (e.key === '3') { rateCurrentCard('good'); return; }
+    if (e.key === '4') { rateCurrentCard('easy'); return; }
+    if (e.key === 'z' || e.key === 'Z') { undoLast(); return; }
+    if (e.key === 'c' || e.key === 'C') {
+      cramMode = !cramMode; updateSessionProgress(); pickNext();
+    }
+  });
+
+  function bindSwipe(){
+    let sx = 0, sy = 0, st = 0;
+    const face = $('cardFace');
+    face.addEventListener('touchstart', function(e){
+      const t = e.touches[0];
+      sx = t.clientX; sy = t.clientY; st = Date.now();
+    }, {passive:true});
+    face.addEventListener('touchend', function(e){
+      const t = e.changedTouches[0];
+      const dx = t.clientX - sx, dy = t.clientY - sy, dt = Date.now() - st;
+      if (dt > 600) return;
+      if (Math.abs(dx) > 60 && Math.abs(dx) > Math.abs(dy)) {
+        if (cardPhase === 'answer') {
+          if (dx < 0) rateCurrentCard('again');
+          else rateCurrentCard('good');
+        }
+      }
+    }, {passive:true});
+  }
+
+  function refreshAll(){
+    renderDeckChips();
+    updateSessionProgress();
+    renderBrowse();
+    renderStats();
+    renderSettings();
+    pickNext();
+  }
+
+  function init(){
+    state = loadState();
+    checkDayChange();
+    applyTheme();
+
+    bindTabs();
+    bindStudyEvents();
+    bindSettings();
+    bindSwipe();
+
+    $('themeToggle').addEventListener('click', function(){
+      state.settings.theme = state.settings.theme === 'dark' ? 'light' : 'dark';
+      applyTheme(); saveState();
+      if (document.querySelector('.tab.active').dataset.tab === 'settings') renderSettings();
+      if (document.querySelector('.tab.active').dataset.tab === 'stats') renderStats();
+    });
+
+    $('aboutBtn').addEventListener('click', openAboutModal);
+
+    $('searchInput').addEventListener('input', function(){
+      currentSearch = this.value; renderBrowse();
+    });
+    document.querySelectorAll('.filter-btn').forEach(function(b){
+      b.addEventListener('click', function(){
+        document.querySelectorAll('.filter-btn').forEach(function(x){ x.classList.remove('active'); });
+        b.classList.add('active');
+        currentFilter = b.dataset.filter;
+        renderBrowse();
+      });
+    });
+    $('addCardBtn').addEventListener('click', openAddCardModal);
+    $('exportBtn').addEventListener('click', exportData);
+    $('importBtn').addEventListener('click', importData);
+
+    $('modalClose').addEventListener('click', closeModal);
+    $('modal').addEventListener('click', function(e){ if (e.target === $('modal')) closeModal(); });
+
+    if (state.currentMode) {
+      currentMode = state.currentMode;
+      document.querySelectorAll('.mode-btn').forEach(function(b){
+        b.classList.toggle('active', b.dataset.mode === currentMode);
+      });
+    }
+
+    refreshAll();
+  }
+
+  init();
+})();
+</script>
+</body>
+</html>
